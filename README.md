@@ -1,5 +1,7 @@
 # Project 7 pages
 
+Live: https://b25bb1004-wq.github.io/project7-explained/
+
 Two self-contained web pages. Each is one HTML file with no libraries to install.
 
 - `product/index.html`: what the product is, with a small gene table task you can run and a marker you can fix one hole at a time.
