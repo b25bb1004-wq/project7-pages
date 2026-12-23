@@ -1,0 +1,2 @@
+window.__e=[];addEventListener('error',e=>__e.push(e.message));addEventListener('unhandledrejection',e=>__e.push('rej '+e.reason));
+window.__db={doc:null,sets:0};window.claude={use:async n=>n==='user'?{id:async()=>'u1'}:{doc:p=>{__db.path=p;return{set:async v=>{__db.sets++;__db.doc=JSON.parse(JSON.stringify(v))},onSnapshot:cb=>{setTimeout(()=>cb({exists:true,metadata:{fromCache:false},data:()=>({v:{t3:{x:true,t:5},'a.us':{x:'n',t:5}}})}),300);return()=>{}}}}}};

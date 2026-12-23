@@ -1,0 +1,19 @@
+:root{--mark:#7db4ff;--bad:#ff9154;--more:#ff9350;--less:#3f7dff;--even:#1b2a55}
+.scene.long{height:380svh}
+.long .cap{width:min(540px,42vw)}
+.lab,.nums{position:relative}
+.lab>div,.cols>div{background:var(--glass);border:1px solid rgba(176,204,255,.17);border-radius:18px;padding:24px 26px;box-shadow:0 30px 80px -30px rgba(0,4,20,.8),inset 0 1px 0 rgba(220,235,255,.12)}
+.lab,.cols{gap:22px}
+.cols h3:first-child{margin-top:0}
+#ring li::before{background:rgba(150,185,255,.16)}
+.box>div{background:linear-gradient(90deg,color-mix(in srgb,var(--c) 13%,transparent),transparent 70%);border-radius:18px;border:1px solid color-mix(in srgb,var(--c) 34%,transparent);padding:28px 30px;margin-top:16px}
+.box{border:0}
+.box h3{font-size:clamp(28px,3vw,44px)}
+.nums b{font-size:clamp(40px,5.6vw,88px);font-weight:600;background:linear-gradient(120deg,#fff,#9cccff 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* the table fills in when you reach it */
+#grid rect{transform-box:fill-box;transform-origin:center}
+@media(prefers-reduced-motion:no-preference){body:not(.held) #grid:not(.seen) rect{opacity:0;transform:scale(.2)}#grid rect{transition:fill .6s,opacity .5s calc(var(--n)*14ms),transform .7s calc(var(--n)*14ms) cubic-bezier(.2,1.2,.3,1)}.beads i{animation:roll linear both;animation-timeline:view();animation-range:entry 0% entry 190px}@keyframes roll{from{opacity:0;transform:translateX(-60px) scale(.3)}}}
+.say p{font-size:clamp(22px,2.5vw,36px);line-height:1.25;font-weight:520;letter-spacing:-.02em}
+.nogl .scene.long{height:auto}
+@media(max-width:1020px){.long .cap{width:auto}}
+@media(max-width:720px){.scene.long{height:320svh}.lab>div,.cols>div,.box>div{padding:20px 18px}#runs button{padding:9px 0;margin:0;width:100%}.nums{gap:14px}}

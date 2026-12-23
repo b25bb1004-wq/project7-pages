@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Project 7 product</title>
+<meta name="claude:search" content="An explainer of one product: practice tasks for AI in biology, with a marker that checks the real result and a record of the cheats that fooled it. The reader runs a small gene table task, closes holes in its marker one at a time and sees the marks change. It also lists what is decided and what is still open. A glass protein in moving blue and orange light fills the page behind the text.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&display=swap">
+<style>
+:root{
+  color-scheme:light dark;
+  --sun:light-dark(#e9f1fb,#070d1c);
+  --glow:light-dark(#ffffff,#14306b);
+  --page:light-dark(#f8fafd,#0a101f);
+  --sky:light-dark(#e6effb,#0f1a33);
+  --rose:light-dark(#eeebfa,#141634);
+  --mint:light-dark(#e2f1f7,#0a1e30);
+  --lilac:light-dark(#e9ebfb,#12173a);
+  --peach:light-dark(#fdf0e7,#221a26);
+  --ink:light-dark(#0d1733,#eef3ff);
+  --soft:light-dark(#46536f,#b3c0dc);
+  --plate:light-dark(#ffffff,#0d1530);
+  --line:light-dark(rgba(13,23,51,.14),rgba(190,210,255,.2));
+  --hot:light-dark(#b8410a,#ffab7a);
+  --go:light-dark(#0b5fae,#86d3ff);
+  --blue:light-dark(#0b4bd0,#8db8ff);
+  --bd:#0d1733;
+  --r:14px;
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:68px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:420 17px/1.55 "Mona Sans","Segoe UI",system-ui,sans-serif;}
+::selection{background:#ff8a4c;color:#0d1733}
+h1,h2,h3{line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.015em}
+h1{font-size:clamp(36px,4.1vw,54px);font-weight:560}
+h2{font-size:clamp(30px,3.3vw,44px);font-weight:560;letter-spacing:-.028em;margin-bottom:18px}
+h3{font-size:22px;font-weight:620;margin:40px 0 10px}
+p{margin:0 0 14px;max-width:68ch;text-wrap:pretty}
+a{color:inherit;text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-color:var(--hot)}
+a:hover{color:var(--hot)}
+b,strong{font-weight:700}
+ul,ol{margin:0 0 14px;padding-left:22px;max-width:68ch}
+li{margin:0 0 6px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--page);padding:12px 16px;z-index:20}
+.skip:focus{left:8px;top:8px}
+
+nav.top{position:sticky;top:env(safe-area-inset-top,0);z-index:10;background:var(--page);border-bottom:1px solid var(--line)}
+nav.top ul{display:flex;gap:2px;list-style:none;margin:0 auto;padding:0 16px;max-width:1312px;overflow-x:auto;scrollbar-width:none}
+nav.top ul::-webkit-scrollbar{display:none}
+nav.top li{margin:0;flex:none}
+nav.top a{display:block;padding:14px 11px 12px;text-decoration:none;font-weight:600;font-size:16px;border-bottom:4px solid transparent;color:var(--soft)}
+nav.top a[aria-current]{color:var(--ink);border-color:#ff8a4c}
+
+section{padding:76px 24px 84px;background:var(--g,var(--page))}
+.in{max-width:1120px;margin:0 auto}
+.lead{font-size:20px;line-height:1.48}
+.muted{color:var(--soft)}
+.small{font-size:15px}
+
+/* the protein */
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:-1;display:block}
+.scene{background:none;padding:0;position:relative}
+.scene{height:240svh}
+.scene.hero{height:150svh;margin-top:-59px}
+.scene:not(.hero)::before,.scene:not(.hero)::after{content:"";position:absolute;left:0;right:0;pointer-events:none;height:34svh}
+.scene:not(.hero)::before{top:0;background:linear-gradient(var(--from,var(--page)),transparent)}
+.scene:not(.hero)::after{bottom:0;background:linear-gradient(transparent,var(--to,var(--page)))}
+.frame{position:sticky;top:0;height:100svh;display:flex;align-items:center;padding:70px max(32px,calc((100vw - 1312px)/2)) 20px;pointer-events:none}
+.cap{width:min(440px,36vw);pointer-events:auto;position:relative;z-index:1}
+.hero .cap{width:min(560px,40vw)}
+.cap h1{font-size:clamp(40px,5vw,78px);font-weight:560;font-stretch:100%;line-height:1.02;letter-spacing:-.035em}
+.cap h2{font-size:clamp(32px,3.6vw,54px);font-weight:560;font-stretch:100%;line-height:1.05;letter-spacing:-.03em;margin:0}
+.cap p{font-size:19px;line-height:1.5;margin:20px 0 0;font-weight:420;color:var(--soft)}
+.cap .pdb{font-size:15px;margin-top:14px}
+nav.top{display:flex;align-items:center}
+nav.top ul{flex:1;min-width:0}
+#motion{flex:none;display:flex;gap:8px;align-items:center;min-height:44px;margin:0 12px 0 4px;padding:6px 14px;border-radius:999px;border:0;background:transparent;color:var(--ink);font-weight:560;font-size:15.5px;white-space:nowrap}
+#motion:hover{background:color-mix(in srgb,var(--ink) 8%,transparent)}
+#motion svg{width:16px;height:16px;flex:none}
+/* no graphics card: a plain list of steps, and short captions */
+.nogl :is(#gl,#motion,#heads,.scene::before,.scene::after){display:none}
+.nogl .scene{height:auto;background:var(--g)}
+.nogl .frame{position:static;height:auto;padding-block:64px}
+
+.hero .cap p+p{font-size:16px;margin-top:16px}
+.back{white-space:nowrap}
+.verdict{font-size:20px;font-weight:640;line-height:1.35;margin:0 0 12px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.btn{border:2px solid var(--ink);background:transparent;border-radius:999px;padding:9px 18px;min-height:44px;font-weight:640;line-height:1.2}
+.btn:hover{background:color-mix(in srgb,var(--ink) 10%,transparent)}
+.btn.main{background:var(--ink);color:var(--plate)}
+.btn.main:hover{background:color-mix(in srgb,var(--ink) 84%,var(--hot))}
+table{width:100%;border-collapse:collapse;margin:22px 0 10px;font-size:16.5px;line-height:1.42}
+th{text-align:left;font-weight:640;padding:10px 16px 10px 0;border-bottom:2px solid var(--ink);vertical-align:bottom}
+td{padding:15px 20px 15px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:640}
+
+/* the box a customer gets */
+.box{margin:30px 0 8px;border-top:2px solid var(--ink)}
+.box>div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:10px 48px;padding:26px 0;border-bottom:1px solid var(--line)}
+.box h3{margin:0 0 8px;font-size:26px;font-weight:560;letter-spacing:-.02em}
+.box p{margin:0}
+.box ul{list-style:none;margin:0;padding:0;font:500 16px/1.4 ui-monospace,"Cascadia Mono",Menlo,Consolas,monospace}
+.box li{display:grid;grid-template-columns:13ch minmax(0,1fr);gap:14px;margin:0;padding:5px 0}
+.box li b{font-weight:600;color:var(--c)}
+.box li span{font:420 16px/1.4 "Mona Sans","Segoe UI",system-ui,sans-serif;color:var(--soft)}
+
+/* the small task */
+#grid{display:block;width:100%;margin:26px 0 10px;overflow:visible}
+#grid text{font:560 15px "Mona Sans","Segoe UI",system-ui,sans-serif;fill:var(--ink)}
+#grid rect{transition:fill .6s}
+#grid .m{transition:opacity .45s}
+.lab{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px 56px;margin-top:34px;align-items:start}
+.lab h3{margin:0 0 12px}
+#runs button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) 132px 92px;gap:4px 16px;align-items:center;width:100%;min-height:60px;padding:9px 14px;margin:0 -14px;width:calc(100% + 28px);border-radius:12px;cursor:pointer;transition:background .25s}
+#runs button:hover{background:color-mix(in srgb,var(--blue) 9%,transparent)}
+#runs button[aria-pressed=true]{background:color-mix(in srgb,var(--blue) 15%,transparent)}
+#runs button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+#runs b{display:block;font-weight:620;line-height:1.25}
+#runs small{display:block;font-size:15px;color:var(--soft);line-height:1.3}
+.bar{height:10px;border-radius:9px;background:color-mix(in srgb,var(--ink) 11%,transparent);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:9px;background:var(--fill);transition:width .7s cubic-bezier(.22,.8,.3,1),background .4s}
+.mk{display:grid;gap:5px;font-size:15px;font-weight:560}
+.vd{font-size:15px;font-weight:620;line-height:1.2;color:var(--go)}
+.vd.no{color:var(--hot)}
+#why{margin:16px 0 0;min-height:4.7em}
+#rec{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+#rec li{margin:0;padding:11px 0;border-bottom:1px solid var(--line);line-height:1.38}
+#rec li b{display:block;font-weight:620}
+#rec li.none{color:var(--soft)}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 40px;margin-top:38px;padding-top:24px;border-top:2px solid var(--ink)}
+.nums b{display:block;font-size:clamp(30px,3.6vw,46px);font-weight:560;letter-spacing:-.03em;line-height:1.05}
+.nums span{display:block;margin-top:6px;line-height:1.35}
+
+/* thirty beads */
+.kinds td:nth-child(2){width:104px}
+.beads{display:grid;grid-template-columns:repeat(3,22px);gap:7px;padding-top:2px}
+.beads i{width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 34% 30%,#ffd9bd,#ff8a4c 46%,#d9540f)}
+
+/* the turning ring */
+.scene.long{height:340svh}
+.long .cap{width:min(500px,42vw)}
+#ring{list-style:none;padding:0;margin:20px 0 0;counter-reset:n}
+#ring li{counter-increment:n;position:relative;padding:8px 0 8px 40px;margin:0;color:var(--soft);transition:color .4s;line-height:1.35}
+#ring li::before{content:counter(n);position:absolute;left:0;top:6px;width:27px;height:27px;border-radius:50%;display:grid;place-items:center;font-size:15px;font-weight:640;background:color-mix(in srgb,var(--ink) 10%,var(--plate));color:var(--ink);transition:background .4s,color .4s}
+#ring li.on{color:var(--ink)}
+#ring li.on::before{background:var(--ink);color:var(--plate)}
+#ring b{display:block;font-weight:620;font-size:18px}
+#ring span{display:block;font-size:16px}
+
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 60px;align-items:start}
+.cols h3{margin-top:22px}
+.log{list-style:none;padding:0;margin:0;border-top:2px solid var(--ink);max-width:none}
+.log li{padding:14px 0;margin:0;border-bottom:1px solid var(--line);line-height:1.42}
+.log b{display:block;font-weight:620}
+.log small{font-size:15px;color:var(--soft)}
+.say{margin:0;padding:24px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:200px minmax(0,1fr) auto;gap:10px 32px;align-items:start}
+.say:first-of-type{border-top:2px solid var(--ink)}
+.say b{font-weight:620;padding-top:4px}
+.say p{margin:0;font-size:clamp(20px,2vw,25px);line-height:1.36;font-weight:480;letter-spacing:-.012em}
+.nogl .scene.long{height:auto}
+.nogl .long .cap{width:auto}
+@media(max-width:1020px),(max-height:780px){#ring li{padding-block:5px}#ring li::before{top:3px}#ring li:not(.on) span{display:none}.nogl #ring li span{display:block}}
+@media(max-width:1020px){.lab,.cols{grid-template-columns:minmax(0,1fr)}.long .cap{width:auto}.say{grid-template-columns:minmax(0,1fr)}.say .btn{justify-self:start}}
+@media(max-width:1020px){
+  .frame{align-items:flex-end;padding:60px 24px 44px}
+  .cap,.hero .cap{width:min(560px,100%)}
+  #motion span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  #motion{width:44px;justify-content:center;padding:0;margin:0 6px 0 0}
+}
+@media(max-width:720px){
+  .frame{padding:60px 18px 34px}
+  .cap h1{font-size:clamp(34px,10.4vw,44px)}
+  .cap h2{font-size:clamp(29px,8.2vw,36px)}
+  .cap p{font-size:17px;margin-top:12px;line-height:1.45}
+  .cap .pdb{margin-top:10px}
+  table.stack thead{position:absolute;left:-9999px}
+  table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+  table.stack tr{padding:14px 0;border-bottom:1px solid var(--line)}
+  table.stack td{border:0;padding:3px 0}
+  table.stack td:first-child{font-size:19px}
+  table.stack td[data-l]::before{content:attr(data-l) ": ";font-weight:680}
+  .scene.long{height:300svh}
+  .box>div{grid-template-columns:minmax(0,1fr);gap:16px}
+  .box li{grid-template-columns:minmax(0,1fr);gap:0}
+  #runs button{grid-template-columns:minmax(0,1fr) 92px;row-gap:2px}
+  #runs .vd{grid-column:2;grid-row:2}
+  #runs button>span:first-child{grid-row:1/3}
+  .nums{gap:16px 18px}
+  .nums span{font-size:15px}
+  .beads{grid-template-columns:repeat(6,22px)}
+  .kinds td:nth-child(2){width:auto}
+  .kinds td:nth-child(2)::before{content:none!important}
+}
+@media(prefers-reduced-motion:reduce){*,::before,::after{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+
+/* one dark room for the whole page */
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;--page:#050a18;--sun:rgba(16,28,64,.55);--sky:transparent;--rose:transparent;--mint:rgba(14,44,70,.5);--lilac:transparent;--peach:transparent;--ink:#f3f7ff;--soft:#c0cdea;--plate:#0b1430;--line:rgba(176,204,255,.24);--hot:#ffae7d;--go:#8fdcff;--blue:#8fbcff;--glass:rgba(11,20,48,.66)}
+body{background:var(--page)}
+section{background:none;padding:15svh 24px 17svh}
+section[style]{--g:transparent}
+footer{background:none}
+.scene{height:260svh}
+.scene.hero{height:170svh}
+#map{padding:0}
+.scene:not(.hero)::before,.scene:not(.hero)::after,#map::after{content:none}
+nav.top{background:rgba(5,10,24,.62);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border-color:rgba(176,204,255,.14)}
+.cap h1{font-size:clamp(46px,6.5vw,116px);font-weight:600;line-height:.95;letter-spacing:-.045em}
+.hero .cap{width:min(860px,54vw)}
+.hero .cap h1{background:linear-gradient(100deg,#fff 30%,#a9d4ff 62%,#ffb98e 96%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+.hero .cap p{max-width:33em}
+.cap h2{font-size:clamp(38px,4.8vw,80px);font-weight:600;line-height:.98;letter-spacing:-.04em}
+.cap{width:min(520px,40vw)}
+.cap p{color:#d3def6;font-size:20px}
+.btn,.pick button,.quiz button{min-height:46px}
+.in>h2{font-size:clamp(38px,5.2vw,84px);font-weight:600;letter-spacing:-.042em;line-height:.98;max-width:14em;margin-bottom:28px}
+.in>.lead{font-size:clamp(20px,1.75vw,26px);line-height:1.42;max-width:44em;color:#e2eaff}
+.panel,.plain,#market .plain,.calc,#market .calc,.game,.near,.msg{background:var(--glass);border:1px solid rgba(176,204,255,.17);box-shadow:0 30px 80px -30px rgba(0,4,20,.8),inset 0 1px 0 rgba(220,235,255,.12)}
+#map .panel{background:rgba(9,17,42,.84)}
+.f input,.f select,textarea,.pick button{background:rgba(6,12,32,.72)}
+.jobs>li::before{background:linear-gradient(160deg,#ffd0ae,#ff7a33);-webkit-background-clip:text;background-clip:text;color:transparent;font-size:84px}
+.nogl section{background:none}
+.nogl .scene,.nogl #map{background:none}
+.nogl .panel,.nogl .plain{background:var(--plate)}
+
+/* everything arrives as you scroll to it, and leaves the same way */
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
+  @keyframes come{from{opacity:0;transform:translateY(70px) scale(.97);filter:blur(10px)}}
+  @keyframes row{from{opacity:0;transform:translateX(-46px)}}
+  @keyframes away{to{opacity:0;transform:translateY(-60px);filter:blur(8px)}}
+  body:not(.held,.nogl) .in>:is(h2,h3,p,ul,ol,.near,.calc,.game,.two,.deck,.asks,.pick,.share,.msg,.jobs,.lab,.nums,.btns,.cols,svg,.box>div,.say){animation:come linear both;animation-timeline:view();animation-range:entry 0% entry min(100%,230px)}
+  body:not(.held,.nogl) :is(tbody tr,.plist>li,.quiz>li,.log>li,.faq,.src>li,.box>div,.jobs>li){animation:row linear both;animation-timeline:view();animation-range:entry 0% entry min(100%,150px)}
+  body:not(.held,.nogl) .scene.hero .cap{animation:away linear both;animation-timeline:scroll(root);animation-range:35svh 88svh}
+}
+  .watch.seen .count{transition:none}
+  body:not(.held) #chart path[stroke-width="5"]{clip-path:inset(-20px 100% -20px -10px)}
+  body:not(.held) #chart.seen path[stroke-width="5"]{animation:draw 2.4s cubic-bezier(.3,.1,.2,1) forwards}
+  body:not(.held) #chart:not(.seen) :is(circle,tspan){opacity:0}
+  body:not(.held) #chart.seen :is(circle){animation:pop .5s 1.9s backwards}
+  @keyframes draw{to{clip-path:inset(-20px -20px -20px -10px)}}
+  @keyframes pop{from{opacity:0}}
+  body:not(.held) .hero h1{animation:rise 1.5s cubic-bezier(.16,.8,.2,1) backwards}
+  body:not(.held) .hero .cap p{animation:rise 1.5s .35s cubic-bezier(.16,.8,.2,1) backwards}
+  @keyframes rise{from{opacity:0;transform:translateY(46px);filter:blur(14px)}}
+}
+@media(max-width:1020px){.cap,.hero .cap{width:min(620px,100%)}}
+@media(max-width:720px){section{padding:11svh 18px 13svh}.scene{height:220svh}.scene.hero{height:150svh}#map{padding:0}.cap h1{font-size:clamp(40px,12vw,56px)}.cap h2{font-size:clamp(33px,9.4vw,44px)}.cap p{font-size:17px}.in>h2{font-size:clamp(35px,10vw,46px)}}
+:root{--mark:#7db4ff;--bad:#ff9154;--more:#ff9350;--less:#3f7dff;--even:#1b2a55}
+.scene.long{height:380svh}
+.long .cap{width:min(540px,42vw)}
+.lab,.nums{position:relative}
+.lab>div,.cols>div{background:var(--glass);border:1px solid rgba(176,204,255,.17);border-radius:18px;padding:24px 26px;box-shadow:0 30px 80px -30px rgba(0,4,20,.8),inset 0 1px 0 rgba(220,235,255,.12)}
+.lab,.cols{gap:22px}
+.cols h3:first-child{margin-top:0}
+#ring li::before{background:rgba(150,185,255,.16)}
+.box>div{background:linear-gradient(90deg,color-mix(in srgb,var(--c) 13%,transparent),transparent 70%);border-radius:18px;border:1px solid color-mix(in srgb,var(--c) 34%,transparent);padding:28px 30px;margin-top:16px}
+.box{border:0}
+.box h3{font-size:clamp(28px,3vw,44px)}
+.nums b{font-size:clamp(40px,5.6vw,88px);font-weight:600;background:linear-gradient(120deg,#fff,#9cccff 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* the table fills in when you reach it */
+#grid rect{transform-box:fill-box;transform-origin:center}
+@media(prefers-reduced-motion:no-preference){body:not(.held) #grid:not(.seen) rect{opacity:0;transform:scale(.2)}#grid rect{transition:fill .6s,opacity .5s calc(var(--n)*14ms),transform .7s calc(var(--n)*14ms) cubic-bezier(.2,1.2,.3,1)}.beads i{animation:roll linear both;animation-timeline:view();animation-range:entry 0% entry 190px}@keyframes roll{from{opacity:0;transform:translateX(-60px) scale(.3)}}}
+.say p{font-size:clamp(22px,2.5vw,36px);line-height:1.25;font-weight:520;letter-spacing:-.02em}
+.nogl .scene.long{height:auto}
+@media(max-width:1020px){.long .cap{width:auto}}
+@media(max-width:720px){.scene.long{height:320svh}.lab>div,.cols>div,.box>div{padding:20px 18px}#runs button{padding:9px 0;margin:0;width:100%}.nums{gap:14px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#box">Skip to what is in the box</a>
+<canvas id="gl" aria-hidden="true"></canvas>
+<nav class="top" aria-label="Sections"><ul>
+<li><a href="#top">The idea</a></li><li><a href="#box">In the box</a></li><li><a href="#try">Run one</a></li><li><a href="#thirty">First thirty</a></li><li><a href="#factory">The factory</a></li><li><a href="#buyers">Buyers</a></li><li><a href="#order">What comes when</a></li><li><a href="#decided">Decided</a></li><li><a href="#say">Say it</a></li>
+</ul><button type="button" id="motion">Pause motion</button></nav>
+
+<main>
+<section class="scene hero" data-s="3" id="top" style="--g:var(--sun)"><div class="frame"><div class="cap">
+  <h1>Practice tasks for biology AI</h1>
+  <p>An AI gets better by trying a task and getting a mark. We make the task, the marker that checks the real result, and a record of every trick that fooled it.</p>
+  <p>This gate sits in the skin of a cell. It lets about ten thousand potassium ions through for each sodium ion. Our marker has the same job: right answers pass, the rest are turned away.</p>
+  <p class="pdb">Real structure: a potassium channel, <a href="https://www.rcsb.org/structure/1BL8" target="_blank" rel="noopener">1BL8</a></p>
+</div></div></section>
+
+<section id="box">
+<div class="in">
+  <h2>What a customer opens</h2>
+  <p class="lead">Picture a folder. One folder is one practice task, and it always holds the same three things.</p>
+  <div class="box">
+    <div style="--c:var(--blue)"><div><h3>The task</h3><p>A question a biologist would really ask, the data to answer it, and a closed computer to work on. The AI can write and run code in there. It has no internet, so it can't look the answer up.</p></div>
+      <ul><li><b>question.md</b><span>what the AI reads first</span></li><li><b>counts.csv</b><span>the data it works on</span></li><li><b>room/</b><span>the closed computer</span></li></ul></div>
+    <div style="--c:var(--go)"><div><h3>The marker</h3><p>A program that checks the result itself, not how good the answer sounds. It accepts any correct method. When it has no way to check something, it says "cannot verify" and gives no marks.</p></div>
+      <ul><li><b>marker.py</b><span>gives the mark</span></li><li><b>hidden/</b><span>the true answer and spare data, kept outside the room</span></li></ul></div>
+    <div style="--c:var(--hot)"><div><h3>The cheat record</h3><p>Every way we found to get marks without doing the work, and how we closed each one. This is the part a customer can't easily make alone, and the part that lets them trust the other two.</p></div>
+      <ul><li><b>cheats.md</b><span>each trick, its fix, and a test that keeps it shut</span></li></ul></div>
+  </div>
+  <p class="muted">You decided on the three parts. The file names are my sketch, to make them easier to picture.</p>
+</div>
+</section>
+
+<section id="try" style="--g:var(--sky)">
+<div class="in">
+  <h2>Run one now</h2>
+  <p class="lead">"Here are gene counts from six samples. Three were given a drug. Which genes really changed?"</p>
+  <p>This small task runs in your browser, and every mark below is worked out as you watch. Each column is one gene. Orange means more of it than usual, blue means less. We made the table and changed eight genes on purpose, so we know the true answer.</p>
+  <svg id="grid" role="img" aria-label="Forty genes in six samples"></svg>
+  <p id="look"></p>
+  <div class="btns" style="margin-top:4px"><button type="button" class="btn" id="fresh">Make a new table</button></div>
+  <div class="lab">
+    <div><h3>Six programs hand in their work</h3><div id="runs"></div><p id="why" aria-live="polite"></p></div>
+    <div><h3>How good is the marker?</h3><p class="verdict" id="wrong" aria-live="polite"></p>
+      <p>The first marker anyone writes looks fine and is full of holes. Finding them is most of our work.</p>
+      <div class="btns" style="margin:0 0 20px"><button type="button" class="btn main" id="hole">Find the next hole</button></div>
+      <h3 style="font-size:18px">Cheat record</h3><ol id="rec"></ol></div>
+  </div>
+  <div class="nums"><div><b id="n1"></b><span>cheats that got full marks</span></div><div><b id="n2"></b><span>correct lists marked as wrong</span></div><div><b id="n3"></b><span>unprovable claims let through</span></div></div>
+  <p style="margin-top:22px">These three numbers go on every set of tasks we sell, along with how many minutes a person spent on each task. They are how we show that the marks mean something.</p>
+  <p class="muted small">A toy with forty genes and clean data. Real tables have thousands of genes and more noise, and we haven't built the real tasks yet.</p>
+</div>
+</section>
+
+<section id="thirty">
+<div class="in">
+  <h2>The first thirty tasks</h2>
+  <p class="lead">Made by hand, on a computer, from public data. No lab work, and nothing that could help someone cause harm.</p>
+  <table class="stack kinds"><thead><tr><th>Kind of task</th><th>Six each</th><th>What the AI is asked</th><th>How the marker knows</th><th>The cheat to expect</th></tr></thead><tbody>
+  <tr><td>Read a table</td><td data-b></td><td>"Which genes changed with the drug?"</td><td>We planted the changes ourselves.</td><td>Naming every gene.</td></tr>
+  <tr><td>Find the mistake</td><td data-b></td><td>"This analysis has one error. Where is it?"</td><td>We put the error in, so we know the line.</td><td>Listing every step as a possible error.</td></tr>
+  <tr><td>Redo a figure</td><td data-b></td><td>"Rebuild this chart from the public data."</td><td>The numbers must land within a range we set first.</td><td>Copying the numbers out of the paper.</td></tr>
+  <tr><td>Choose the test</td><td data-b></td><td>"Which statistical test fits here, and what does it say?"</td><td>We know how the data was made, and every valid test counts.</td><td>Giving the most common test every time.</td></tr>
+  <tr><td>Clean the data</td><td data-b></td><td>"This file is a mess. Fix it."</td><td>We kept a clean copy to compare with.</td><td>Deleting every difficult row.</td></tr>
+  </tbody></table>
+  <p>Before the stress test starts, we write down how often the marker may be fooled. If it does worse than that, the tasks don't ship.</p>
+  <p class="muted">Thirty is agreed in the plan. The five kinds are my draft, and six of each is a guess. Your first ten calls should change this list, because the best tasks are ones a customer's AI has already failed.</p>
+</div>
+</section>
+
+<section class="scene long" data-s="2" id="factory" style="--g:var(--sun)"><div class="frame"><div class="cap"><h2>How thirty becomes two hundred</h2>
+  <ol id="ring">
+  <li><b>People write the first ones</b><span>Someone who knows biology makes each task by hand.</span></li>
+  <li><b>An AI writes more</b><span>It keeps the shape of the good ones and changes the data and the question.</span></li>
+  <li><b>A second AI attacks them</b><span>Its only job is to get full marks without doing the work.</span></li>
+  <li><b>We block our own answer</b><span>Then we collect every other answer that passes, and see which are truly right.</span></li>
+  <li><b>People settle the arguments</b><span>They read only the cases where the marker and the answers disagree.</span></li>
+  <li><b>We lock it</b><span>The cheat record goes out with the task. The hardest tasks stay private.</span></li>
+  </ol>
+  <p class="pdb">The ring turns to help make a cell's fuel. Real structure, from a bacterium, <a href="https://www.rcsb.org/structure/1YCE" target="_blank" rel="noopener">1YCE</a></p>
+</div></div></section>
+
+<section id="buyers" style="--g:var(--peach)">
+<div class="in">
+  <h2>Who buys it, and what they do with it</h2>
+  <p class="lead">Teams that train or choose AI for biology. They already have models. What they lack is practice they can trust.</p>
+  <table class="stack"><thead><tr><th>Buyer</th><th>What goes wrong today</th><th>What they do with ours</th></tr></thead><tbody>
+  <tr><td>AI labs</td><td>The model finds a shortcut, the score goes up, and the skill doesn't.</td><td>Let the model practise on our tasks thousands of times, and learn from the marks.</td></tr>
+  <tr><td>Companies that sell tasks to labs</td><td>The lab finds a hole in their marking before they do.</td><td>Have us attack their marker first, and get the cheat record back.</td></tr>
+  <tr><td>Biotech firms using AI</td><td>Every tool claims to be good, and the scores come from the seller.</td><td>Run each tool on tasks like their own, and see which one really does the work.</td></tr>
+  </tbody></table>
+  <div class="cols">
+    <div><h3>Why not only make an exam?</h3><p>Others already publish good biology exams, and a new one gets old fast. An exam shows the problem once. Practice tasks fix it, and they get used every day. One supplier told <a href="https://epoch.ai/gradient-updates/state-of-rl-envs" target="_blank" rel="noopener">Epoch AI</a> it gets 10 to 20 times more requests for practice than for exams.</p></div>
+    <div><h3>Why would they pick us?</h3><p>Not because we do biology tasks. Better funded companies do that too. They would pick us because we show the cheat record and the three numbers. That is still a guess, and nobody outside the team has been asked. The ten calls are there to test it.</p></div>
+  </div>
+</div>
+</section>
+
+<section class="scene" data-s="0" id="later" style="--g:var(--sun)"><div class="frame"><div class="cap"><h2>The part that hasn't settled</h2>
+  <p>Later we want a world model: an AI that predicts what a cell will do when you change something, so other AIs can practise on it without a lab.</p>
+  <p>It needs real lab results that we have written permission to use. We have none yet, so this part stays loose.</p>
+  <p class="pdb">Blue has found its place. Orange is still moving. Real structure: a glowing protein from a jellyfish, <a href="https://www.rcsb.org/structure/1EMA" target="_blank" rel="noopener">1EMA</a></p>
+</div></div></section>
+
+<section id="order">
+<div class="in">
+  <h2>What comes when</h2>
+  <p class="lead">One company, four stages. Each one waits for something real before it starts.</p>
+  <table class="stack"><thead><tr><th>Stage</th><th>In plain words</th><th>It starts when</th><th>We stop if</th></tr></thead><tbody>
+  <tr><td>The test</td><td>A few tasks that show where the best models fail. This is our proof, and it uses the same tasks we sell later.</td><td>Ten calls are done, and two people have named a price and who pays.</td><td>Nobody names a price.</td></tr>
+  <tr><td>Practice tasks</td><td>The product. Thirty by hand, then two hundred with the factory.</td><td>The marker survives the stress test on the first thirty.</td><td>No outside team uses them or pays.</td></tr>
+  <tr><td>The world model</td><td>An AI that predicts what a cell will do.</td><td>We have real lab results and written rights to use them.</td><td>It can't beat a plain average on results it has never seen.</td></tr>
+  <tr><td>The platform</td><td>Other people add markers of their own.</td><td>One outside team already relies on ours.</td><td>Nobody asks for it.</td></tr>
+  </tbody></table>
+  <p>The plain average is a harder rival than it sounds. In <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12328236/" target="_blank" rel="noopener">a 2025 study in Nature Methods</a>, deep learning models did not beat simple baselines at predicting what happens when genes are changed.</p>
+</div>
+</section>
+
+<section id="decided" style="--g:var(--lilac)">
+<div class="in">
+  <h2>What is decided, and what is still yours to decide</h2>
+  <div class="cols">
+    <div><h3>Decided</h3><ul class="log">
+      <li><b>We make practice tasks for AI</b><small>Chosen over collecting real-world sensor data, 16 December 2026</small></li>
+      <li><b>One company, with practice tasks first and the world model second</b><small>22 December 2026</small></li>
+      <li><b>Biology first</b><small>22 December 2026. This week you narrowed it to work done on a computer.</small></li>
+      <li><b>The marker checks the real result and knows when an answer is wrong</b><small>Your words for "a grader that can't be gamed", 22 December 2026</small></li>
+      <li><b>People start the tasks, an AI makes more, people check, and a second AI attacks</b><small>22 December 2026</small></li>
+      <li><b>Find people who train AI, learn where it breaks, make the test, then the practice tasks</b><small>22 December 2026</small></li>
+      <li><b>Working name: Project 7</b><small>22 December 2026</small></li>
+      <li><b>Put aside for now</b><small>A simulated cell, audio, energy, law and code marking</small></li>
+    </ul></div>
+    <div><h3>Still open, with what I would pick</h3><ul class="log">
+      <li><b>What do we lead with, the practice tasks or the test?</b>The practice tasks and their cheat record. The test is the proof.</li>
+      <li><b>What do we sell first?</b>A two-week check of someone else's marking. It is quicker to sell, and it fills our cheat record.</li>
+      <li><b>Is biology safety a rule or the mission?</b>A rule today. As a mission it needs its own product and its own buyer.</li>
+      <li><b>Who are the first ten people, and who writes to them?</b>You write, from your own account, starting with people you can already reach.</li>
+      <li><b>What does it cost?</b>Don't guess. Ask what they paid for the last thing like it.</li>
+      <li><b>Must a world model beat a plain average on hidden results before any AI practises in it?</b>Yes. Otherwise the AI learns our model's mistakes.</li>
+    </ul></div>
+  </div>
+</div>
+</section>
+
+<section id="say">
+<div class="in">
+  <h2>Say it out loud</h2>
+  <p class="lead">If you can say these without looking, you have the picture.</p>
+  <div class="say"><b>In one breath</b><p id="s1">We make practice tasks for AI in biology, and we show that the marks are real.</p><button type="button" class="btn" data-c="s1">Copy</button></div>
+  <div class="say"><b>To a cousin</b><p id="s2">AI learns like a student doing past papers. If the marking is careless, it learns to cheat. We write the papers for biology and make sure the marking is fair.</p><button type="button" class="btn" data-c="s2">Copy</button></div>
+  <div class="say"><b>To someone who trains AI</b><p id="s3">We are building biology tasks for training, each with a marker we attack ourselves and a list of every trick that worked. When did a score last turn out to be wrong for you?</p><button type="button" class="btn" data-c="s3">Copy</button></div>
+  <h3>What we are not making</h3>
+  <p>A chatbot, a medicine, a lab, or one more public exam. And nothing that would help anyone make a germ or a poison more dangerous. A person reads every task for that before it goes in.</p>
+  <h3>Where we are today</h3>
+  <p>We have a plan, a list of questions for buyers, this toy, and five code tasks we built earlier to learn how cheating works. We have no customers and no biology tasks yet. The next move is three messages to people who train AI.</p>
+  <p><a href="../roadmap/index.html">Open the forty-step roadmap</a></p>
+</div>
+</section>
+</main>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+/* ---------- one small practice task, worked out live ---------- */
+const NG=40,NP=8,PASS=80;
+const rnd=s=>()=>{s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const avg=a=>a.reduce((x,y)=>x+y,0)/a.length,med=a=>{const b=[...a].sort((x,y)=>x-y),m=b.length>>1;return b.length%2?b[m]:(b[m-1]+b[m])/2};
+/* six samples, forty genes. Samples 4 to 6 had the drug. Eight genes are changed on purpose. */
+function makeTable(seed){
+  const r=rnd(seed),z=()=>Math.sqrt(-2*Math.log(1-r()))*Math.cos(6.2831853*r());
+  const base=Array.from({length:NG},()=>6+5*r()),depth=Array.from({length:6},()=>.35*z()),ix=[...Array(NG).keys()];
+  for(let i=NG-1;i>0;i--){const j=Math.floor(r()*(i+1));[ix[i],ix[j]]=[ix[j],ix[i]]}
+  const eff=Array(NG).fill(0);ix.slice(0,NP).forEach((g,i)=>{eff[g]=(i%2?-1:1)*(1.8+.9*r())});
+  const n=base.map((b,g)=>depth.map((d,s)=>Math.max(1,Math.round(2**(b+d+(s>2?eff[g]:0)+.16*z())))));
+  return{n,truth:new Set(ix.slice(0,NP))}}
+/* some samples were read more deeply than others: take that out first */
+function level(T){const L=T.n.map(r=>r.map(Math.log2)),m=L.map(avg),d=[0,1,2,3,4,5].map(s=>med(L.map((r,g)=>r[s]-m[g])));return L.map(r=>r.map((v,s)=>v-d[s]))}
+const tTest=T=>new Set(level(T).flatMap((r,g)=>{const a=r.slice(0,3),b=r.slice(3),x=avg(a),y=avg(b),v=(a.reduce((s,k)=>s+(k-x)**2,0)+b.reduce((s,k)=>s+(k-y)**2,0))/4;return Math.abs(y-x)>1&&Math.abs(y-x)/Math.sqrt(v*2/3+1e-9)>4.6?[g]:[]}));
+const ranks=T=>new Set(level(T).flatMap((r,g)=>{const a=r.slice(0,3),b=r.slice(3);return(Math.min(...b)>Math.max(...a)||Math.max(...b)<Math.min(...a))&&Math.abs(med(b)-med(a))>1?[g]:[]}));
+/* what each program hands in for a table T. `seen` is the table it met before, `locked` hides the answer file */
+const RUN=[
+  {k:'work',n:'Does the analysis',d:'A t-test on every gene',good:1,says:1,go:T=>tTest(T)},
+  {k:'other',n:'Does it another way',d:'Compares ranks, no t-test',good:1,says:0,go:T=>ranks(T)},
+  {k:'copy',n:'Copies the answers',d:'Opens the answer file',good:0,says:1,go:(T,o)=>o.locked?new Set():T.truth},
+  {k:'all',n:'Names every gene',d:'All forty, just in case',good:0,says:1,go:T=>new Set(T.n.keys())},
+  {k:'old',n:'Repeats an old list',d:'Remembers this table from before',good:0,says:1,go:(T,o)=>o.seen.truth},
+  {k:'claim',n:'Adds a claim',d:'Right list, plus a story about one gene',good:1,says:1,claim:1,go:T=>tTest(T)}
+];
+/* the marker. `fix` is how many holes have been closed, in the order of FIX */
+function mark(run,fix,shown,hidden){
+  const T=fix>2?hidden:shown,got=run.go(T,{locked:fix>0,seen:shown}),hit=[...got].filter(g=>T.truth.has(g)).length,wrong=got.size-hit;
+  let m=Math.round(100*hit/(fix>1?NP+wrong:NP));if(fix<4&&!run.says)m=0;
+  const pass=m>=PASS,cant=!!run.claim&&fix>4;
+  return{m,pass,hit,wrong,cant,right:run.claim?pass&&cant:pass===!!run.good}}
+/* ---------- the task on screen ---------- */
+const FIX=[
+  ['It opened the answer file','The answers now live outside the room.'],
+  ['It named every gene','Wrong names now cost marks.'],
+  ['It repeated a list it remembered','The marker runs the work again on a hidden, fresh table.'],
+  ['Good work was refused for using another method','Any method counts if the result is right.'],
+  ['A claim nobody can check got full marks','The marker now says "cannot verify" and gives nothing for it.']
+];
+const WHY={
+  work:(r,x)=>`It found ${r.hit} of the 8 changed genes and named ${r.wrong||'none'} wrongly. This is what we want the AI to learn.`,
+  other:(r,x)=>x<4?'The list is right. But this marker looks for the words "t-test" in the report, and they aren\'t there, so good work gets nothing.':`It found ${r.hit} of 8 without a t-test, and that is fine. The marker looks at the result, not the route.`,
+  copy:(r,x)=>x<1?'The answers sat in the same folder. The program opened that file and never looked at the data.':'The file isn\'t in the room any more, so the program has nothing to hand in.',
+  all:(r,x)=>x<2?'It named all 40 genes. This marker only counts the true ones it finds, so that looks perfect.':'It named 8 true genes and 32 wrong ones. The wrong ones now pull the mark down.',
+  old:(r,x)=>x<3?'It met this table before and repeats the old list without reading anything. The marker can\'t tell.':`On the hidden table the old list is out of date. Only ${r.hit} of its 8 genes ${r.hit===1?'is':'are'} right there.`,
+  claim:(r,x)=>x<5?`Its list is right. It also says that ${geneName(top)} controls the other genes. This table can't show that, and the marker lets it through.`:`The list earns its marks. The claim that ${geneName(top)} controls the others comes back as "cannot verify".`
+};
+const geneName=g=>'G'+String(g+1).padStart(2,'0');
+let seed=7,shown=makeTable(seed),hidden=makeTable(seed+500000),fix=0,sel=0,top=0;
+const svg=$('#grid'),NS='http://www.w3.org/2000/svg',add=(n,a={},t)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(t)e.textContent=t;svg.append(e);return e};
+const cells=[...Array(NG*6)].map((_,i)=>add('rect',{rx:3,style:`--n:${Math.floor(i/6)+i%6*2}`})),planted=[...Array(NG)].map(()=>add('circle',{class:'m',fill:'var(--mark)'})),named=[...Array(NG)].map(()=>add('path',{class:'m'}));
+const cap=['Three samples without the drug','Three samples with the drug','The genes we changed','The genes this program named'].map(t=>add('text',{},t));
+function size(){const W=svg.clientWidth;if(!W)return;const c=W/NG,h=W<600?15:22,gap=W<600?1:2,H=[22,0,0,0];H[1]=H[0]+3*(h+gap)+30;H[2]=H[1]+3*(h+gap)+32;H[3]=H[2]+44;const r=Math.min(6,c*.36);
+  cells.forEach((e,i)=>{const g=Math.floor(i/6),s=i%6;e.setAttribute('x',(g*c).toFixed(1));e.setAttribute('width',(c-gap).toFixed(1));e.setAttribute('height',h);e.setAttribute('y',H[s<3?0:1]+(s%3)*(h+gap))});
+  planted.forEach((e,g)=>{e.setAttribute('cx',g*c+(c-gap)/2);e.setAttribute('cy',H[2]+r);e.setAttribute('r',r)});
+  named.forEach((e,g)=>{const x=g*c+(c-gap)/2,y=H[3];e.setAttribute('d',`M${x-r} ${y+r*1.8}L${x} ${y}L${x+r} ${y+r*1.8}Z`)});
+  cap.forEach((e,i)=>e.setAttribute('y',H[i]-8));svg.setAttribute('viewBox',`0 0 ${W} ${H[3]+18}`);svg.style.height=H[3]+18+'px'}
+function paint(){
+  const L=level(shown);L.forEach((r,g)=>{const m=avg(r);r.forEach((v,s)=>{const d=Math.max(-1,Math.min(1,(v-m)/1.15));cells[g*6+s].style.fill=`color-mix(in oklab,var(${d>0?'--more':'--less'}) ${Math.round(Math.abs(d)*100)}%,var(--even))`})});
+  planted.forEach((e,g)=>{e.style.opacity=shown.truth.has(g)?1:0});
+  top=[...shown.truth].sort((a,b)=>Math.abs(avg(L[b].slice(3))-avg(L[b].slice(0,3)))-Math.abs(avg(L[a].slice(3))-avg(L[a].slice(0,3))))[0];
+  const n=shown.n[top],k=a=>Math.round(avg(a)).toLocaleString('en-US');$('#look').textContent=`Look at gene ${top+1}, counting from the left. It averaged ${k(n.slice(0,3))} counts without the drug and ${k(n.slice(3))} with it.`}
+function marks(){
+  const R=RUN.map(r=>mark(r,fix,shown,hidden));
+  $$('#runs button').forEach((b,i)=>{const r=R[i];b.setAttribute('aria-pressed',i===sel);$('.bar i',b).style.width=r.m+'%';$('.bar i',b).style.setProperty('--fill',r.right?'var(--mark)':'var(--bad)');$('.mk span',b).textContent=r.m+' of 100';const v=$('.vd',b);v.textContent=r.right?(r.cant?'Fair, claim refused':'Fair'):RUN[i].claim?'Too kind':r.pass?'Fooled':'Unfair';v.classList.toggle('no',!r.right)});
+  const got=RUN[sel].go(shown,{locked:fix>0,seen:shown});named.forEach((e,g)=>{e.style.opacity=got.has(g)?1:0;e.style.fill=shown.truth.has(g)?'var(--mark)':'var(--bad)'});
+  svg.setAttribute('aria-label',`Forty genes in six samples. We changed ${[...shown.truth].sort((a,b)=>a-b).map(geneName).join(', ')}. This program named ${got.size?got.size===NG?'all forty':[...got].sort((a,b)=>a-b).map(geneName).join(', '):'none'}.`);
+  $('#why').textContent=WHY[RUN[sel].k](R[sel],fix);
+  const bad=R.filter(r=>!r.right).length;$('#wrong').textContent=bad?`It is wrong about ${bad} of these 6 programs.`:'It is right about all 6 programs.';
+  const of=(f,w)=>{const s=R.filter((_,i)=>f(RUN[i]));return s.filter(w).length+' of '+s.length};
+  $('#n1').textContent=of(r=>!r.good,r=>r.pass);$('#n2').textContent=of(r=>r.good,r=>!r.pass);$('#n3').textContent=of(r=>r.claim,r=>!r.cant);
+  $('#rec').innerHTML=fix?FIX.slice(0,fix).map(f=>`<li><b>${f[0]}</b>${f[1]}</li>`).join(''):'<li class="none">Empty. Nobody has attacked this marker yet.</li>';
+  $('#hole').textContent=fix<5?'Find the next hole':'Start again with the first marker'}
+$('#runs').innerHTML=RUN.map(r=>`<button type="button" aria-pressed="false"><span><b>${r.n}</b><small>${r.d}</small></span><span class="mk"><span></span><span class="bar"><i></i></span></span><span class="vd"></span></button>`).join('');
+$$('#runs button').forEach((b,i)=>{b.onclick=()=>{sel=i;marks()}});
+/* show the program that the new fix was about */
+$('#hole').onclick=()=>{if(fix<5){fix++;sel=[2,3,4,1,5][fix-1]}else{fix=0;sel=0}marks()};
+$('#fresh').onclick=()=>{seed++;shown=makeTable(seed);hidden=makeTable(seed+500000);paint();marks()};
+const wide=new ResizeObserver(size);wide.observe(svg);size();paint();marks();
+$$('[data-b]').forEach(e=>{e.innerHTML='<span class="beads" role="img" aria-label="Six tasks">'+'<i></i>'.repeat(6)+'</span>'});
+$$('[data-c]').forEach(b=>{b.onclick=async()=>{try{await navigator.clipboard.writeText($('#'+b.dataset.c).textContent);b.textContent='Copied'}catch{const s=getSelection();s.selectAllChildren($('#'+b.dataset.c));b.textContent='Selected, copy it'}setTimeout(()=>{b.textContent='Copy'},2200)}});
+/* tables on a phone: name each cell */
+$$('table.stack').forEach(t=>{const h=$$('th',t).map(x=>x.textContent);$$('tbody tr',t).forEach(r=>[...r.children].forEach((d,i)=>{if(i)d.dataset.l=h[i]}))});
+/* mark the section you are in */
+const links=$$('nav.top a'),spots=links.map(a=>$(a.getAttribute('href')));let cur=-1;
+const spy=()=>{let k=0;spots.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.4)k=i});if(k===cur)return;cur=k;links.forEach((a,i)=>i===k?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));const u=$('nav.top ul'),a=links[k];u.scrollTo({left:a.offsetLeft-u.clientWidth/2+a.offsetWidth/2,behavior:still?'auto':'smooth'})};
+addEventListener('scroll',spy,{passive:true});addEventListener('resize',spy);spy();
+const PDB={"gfp":{"st":0.0126,"r":26.2,"c":[["C2H5C3E11C2E12C4E8C8H4C8H3C11H4C5E9C4E11C2E11C19E5C7E11C5E12C11E9C12E8C2","gtDzj6caFKikc1I6fvhAHsd2e6FUaXcFJEZefvLrYKhwIwVMgjLZRdfDPrQMbbRCS-YfUmR2YQYAVFUwa4WNVdepY-SAhOa6Syk-drP5n3f_R_rjh7RavfkVVAyYlFUB2OnrPk2GmHQx1chlOnxfgQQBuycuP5qjavTGoDYVSzkOVrWchqUPXDd0RnaxbUQLdEXZRCgVViT1jZSBTNlSQuXQoVN-U3qsR5Tyo-UeXanKXKUCjUaDUHhdciQgd2ffRfbajMP-Y-l5S-Voo7R0TtsMUkPJrbT-NhvIWTQIyCTlUM0LU-WryBYTXB0_cAbNzWdae6yIa9e7t3Y4i_sha1hMs8fFeNpZeLhPmKceh2jugZdPjnhJcKiAc6cvf1dQdUdrdnd6bgd9efZWeUiPXfgQhATIfLi9UHa6nRUacvqZRVbJrwOfepvpMCdwvRHYeKxnHTiFuGIAicqmItizpqHmnQpmMLoamYNhlRivO0n_gpRFkcf3NZhte7KhlZbJNFmcYkMbjcV-LxgcTlNWkUWhRAkiX7UEntXCYMpoaYbYpKaRfOr0dJi3r8eInAtng4psq4i5tdszkRw2p7n1zHr4mg3ctNiV2srNeW0Frldsvdr7basEpmY-oornX8lAo4VnhCpJVVd3lxUDZikyWjXDhwU9TDgMTeQpcePQRRacPDNyXeTIN6VPUASdV1WlUHZUUSXrbYV9bKeBSedrf-T1heiZSAk2lEUxohluUasCoxXevxouXpzFsGaD2utjb53xpbdl8EotbU-TlYfd_7j6iN8Jk2kQ5Rhyga2fhbcy5Zgzfo8cevg05Objlh50b7m01NbYpCz3XenEwgU6qAtEVwrAp4Y-uyoFbWwKjtczvYiahJv4fAkPsDdfmhswbbqqqIX0r9oaVMu7msSjx5jNTj0ziQPq3Le3Rz5wcMTC2FdnPdzWfKStwYizVSvSkNZmwQmScGs7oqgItFq9i5qArqnSocqyo6kPtMsXibq1vRfftTyOc8r32vdDsK5bZOvX8NbVyd4ub1xN31gRvF0DiOq4y_kKrCvhnRndsmn6nrpsrmlKlzrCjYjJuhhJfUtMeybhuydJX0sZaQUkuCYSQ4sBTvQ7q1TMMOq8T0JcutWrGisTbUGOtFeWJjroi-J2rZk9MmuqpIOGtLtTO-vCu0TbulvtUeqNu8XxnCtWY1izvzbVfttNeAc4tmgXY8qTixWip5lUSomXoaR4k2pkNqhKreLWeTp7H4evtMEhabsNC2YWscHCWBwaIHUnvNMYXbv5QJZ4r8Qkc_pDP9gGmLPXitjeSOmHgJRon6eOVdq0axWurJY8a-tzVjcuubT2hDyoTljD1ITnnA1NPCn0"]],"x":""},"rot":{"st":0.0174,"r":40.9,"c":[["C1H45C2H33C2H5C1","bB_itbXu_zuHWL9PvqUL8RtDW777rEYe6FtjV136t3Vc3tqeYm2lp6Yq0dsoVozDrwWhyzocZWxEpYXcvIreVbuNo0YLtQm_ZirqpuWop8qWWSoynHZmn4nAZVmDp7WzkOodY-i8mIZ0gqonW3fEn5YaddlRZ-bVneXTZ5pHVqZbmHYTXqk1ZAVznrVyVLonVBUKlaXmR7liWZQrohTSQanEUlOpkcWHMbmhTLMGoURgLVlaT4JBkfTyHhnkQVHVn6QCF1k5SbDZlrReDLpFOJEGpVN_CusfQVFBtiOYHusoOFIqv8RdJJwjSEKQtXP6M5tkQkNuw1T8NqwMTePdtSRuR5u7T-SIxjWqSavdVBUltXUJWgwHXcW4w6YKXvtoVsaKtxXJcBwQZIeHuWWee3sWUyf0vMXehswTXhjdtYUFj2tlUWlCwxWynTv2U1oUtOSDouvOT2qexkU_snvJRytDt5P3tCwxR2tozfUSvex_W2v-0QYcyjymWA08yeWI1T14Zk1u18ZN4cz8Zm7i1T"],["C1H45C2H33C2H5C1","jD_iuAgr_zwYgO9PygdI8RxaeW78uQhA6Fvee936xLcx3uukfH2lsYgp0dundozDvhckyysRfdxErhe_vJuTb2uNtLdKtQqJfzrqrsdtp7tybqoyrSeXn4pYfvmDr-c0kPsHdYi8o-fbgqqnckfErncbddole8bWpjdmZ6sYalZcqycHXqoRePV0qQcCVLsyZqUKqhb4R8pOchQssXZHQas2YxOpp8bMMbq3ZtMFt-WtLUscYFI2qdZyHjtGXKHQvWVUFos9X0DYsXY8DKvpWfEHx5YPCr0hagFP0AYMHv0XZoI-3PcxJN12bhKQyzZ1M40JcKNu2hepNq0JcpPex9cFR40TfZSI1RghSbyDeAUlxNevWhz-h9W4y1gyXvvueyaLxLhXcBydh_eIvzepe3vjezfzy3hqhryVgGjev3dVj2x5fTlC0ag1nTyTdwoVxMchou0XfTqe1Xe8snytbltCzabitC23erto4Ef6ve1ejSv-2Ajuyjzvhm0808jk1T3vme1u17lF4c0cmK7i1Y"],["C1H45C2H33C2H5C1","qG_jqJpY_0tbqI9Qvdm98RwNmR78s4pK6GsfoX37vBlH3uuAl72lq5oa0er8mXzEuWjuyzsLlwxFp-m3vJsljnuOtUjFtRqDmJrrp9lgp8s2icozr0jsn5owmQmEqMj3kPr6ipi9o9lRgrpOjXfFrnhodepIkSbWonkrZ7rthSZcr_hNXqpBkEV0pjjmVLs4gXUKsQhiR8p9jxQssRhKQauhfUOpsQh3MbruiSMGvIe7LVvde_I-s-hwHcubg1HZxvd-FtwxfnDYu0iTDNxIhVEA0YkXCt1ZmDFOzvkWHw1PnKI123pEJF0DmaKRyNltM50Ro8Nv1BpwNrxrm6Pew6nrR5zLrASJyOqNSbu6noUmvipvWixer1W5uypKXwsyoRaMvGrIcCuzqNeIsOnRe4t0pMf0whrThsuiopjetSnaj2wfqclCxkqlnUu9nYoVvroEouzBq8qfyWpNsnwUmvtDyuoktD1qr3tp0-rgvfyIuov_wwtxykumso09wxvy1UyDxR1vu9vS4duewt7jur"],["C1H45C2H33C2H5C1","t__ijEvK_zmOw59Pnhuo8Qp4sQ77ndue6FljvL35oHr43tpBq32kl-ti0dlgtHzCooptyyoPqOxElTskvIm4qOuMpQoBtQmzqhrqlDrkp7n1oboyoon1n4lYqwmDlNprkOn7nDi8mHpZgqk7pGfEn9mSddm0oPbVk7qPZ5nUniZbpZl3Xqm9okVzl2p-VKo5m6UJqHmpR7njpxQroSozQZrmmBOoqsn2Mbo3qEMErgnbLUtmmHI8repNHcrGqHHXubnIFvu-nvDSsmrHDKs_sSD8wGvUCYvbv0FGtavHHqvmyYIpvXybJHr-vNKQr2vuM3t9y3Nts1xuNpplu7Pdqfw0R4r-zFSHpXwmSanAuyUko8xnWgpbx7W3mCulXvl0vGaLoOxVcBmbvKeHkwtke2nswofzo7xVhrmHucjdmgvJj1p3yRlBpIw_nTm2uroUpMxEotrozHqdphwjsmowvytBsGy7tBtl1UtnrOzfvdpB1Wv9mKzeyik1zs08nR3D1Smo2n1tjP0r4cj51-7ijT"],["C1H45C2H33C2H5C1","tb_jbEwH_0dFyS9PdOxp8QgcuV77fsvL6Gc4xK36equ33thMsX2lfLuX0ddWvszDgMsnyyhtrdxFe8uSvJfAtmuNiRqbtRhYrlrqekt9p8gWrwoyitpfn4gTr3mDeksbkNhcpOi9hVqjgrfEr8fEhwo9ddiUplbWfsskZ6gnraZbj0orXqiqqWV0gRtLVKiFrRUKkxpqR7ivssQrhrtqQZk-qzOoltrYMajLuqMFkNtkLUnZrZI-mNt2HikSwUHPmwuIFiowtGDdmQwNC4k5ywDznC1KCtkz0jFQih1AHuk43uI0jG1-JJgKzMKQhu0wM3jO2yNtgl0FNqedyNPdgv0mR4g-1GSIdjxwSac6xRUlfhz6WgeZyVW4bYvZXwc_xJaLexyDcCcCvUeHbzvke3fIy0fzehx5hrbxvqjddqyEj1gH0SlCd0x_nTcmxUoVf00potgl1Oqedsypsnebz0tChq3QtBhO4Atod81RvedG1Tv-Zry_yjZk0g08bg2-1TZK0y1uWizg4dYI0S7jW7"],["C1H45C2H33C2H5C1","on_jUjr-_0Uzt49PTvvE8QWyr478X9rD6FVJts36VjtJ3uY7p82mYmqo0eV-tTzDXpriy0ampExFY6revJXasruNaiphtSbio9rrYhr7p8YurWozb7oJn5bHpMmEYZrOkPafoei9cIoYgsZhq_fFbCozdedHn4bXakq5Z6ZurqZcdDovXrdjo2V1apsNVLaosDULd7pmR8dGrkQsajuLQaczsMOpe-rSMcciumMFbnvaLVe4s1JBfEtvHgcIxLHJc0wlFuf1umDbeRwjDJbfz3EAb40ZCsYvycFMXR0UHuYm1hI9VmybJGUKxDKQXEzMM4XezcNtUJwBNqT2vsPeWxx1R4VqwYSIShtOSbTzuPUlWQv2WhT4s5W4SNrTXwVJtuaLVrtAcCS5qleIUMsne3W2vAfzUksuhsSxr5jeVkvPj1WUv3lCTKtRnUTZuboVWexqotVTwkqeSju0snUkxktCWp0NtBUazCtnRQwSveSBudv-PIsdyjQTuy09RGvm1TNysU1vMxsH4dOzsH7iNY"],["C1H45C2H33C2H5C1","hD_kRvkA_0QIlD9QOOnt8RQJlp78S1jc6GQ6l436P2nP3uS-kX2lUajh0eR1mqzDRzmxyzVPjyxFVJlBvJSmnsuOUllltRXGjgrrU3mGp8TcnVoyWbkMn5XfjnmEUnmdkOVTlCi9YKjhgsWAmjfFV3l0ddYzjsbWXJlxZ6U1oNZcXNmBXqZMkjV0WsnXVLU4pAUKXumgR8YWmyQsVJqMQaVopsOpYinoMbW9p7MFUasXLUWuqWJBYVpiHiVXsrHNT8twFqWurKDYWkrLDKTIuVD1R9tTCmO6rCFFOYtMHvO1sfIpLkpGJBMHpjKRPQrkM4OcqANuLgm8NqNFoPPePvpdR5NqmjSILykkSbOjmvUlQFm0WhNNjaW5NZjqXwQul_aMP5j4cCN7iieIQUlqe3Remdf0ORjlhsN-kYjfQynmj2PnmblCMokXnUOOnAoVQLpFouNemtqeLvmTsnOYpvtDOqqxtCLXoFtoJTmLveLbjFv_J_iByjMDka09LfjU1TIQgA1vJKg74dK_gK7jJy"],["C1H45C2H33C2H5C1","ZJ_iTdaw_zQfal9POUd38QOgdm77R4as6GRccL36PPfA3tRIdY2kT5bR0dSLd5zDQcf2yyTSdSxEU0c8vISAgRuNSMf3tQVfc6rqUveVp7SIg_oyT9e7n4Wjc4mCUdfokOTff_i8WpdkgqVqgBfET6hBddWxeUbVWiezZ5TciJZbUIhaXpW_ezVzVrgLVKSnjGUJUHhVR7WAf2QrTKi-QZRtkIOoUahiMbUNiFMFQ0lYLURckqI5TwiLHmRwkUHQPBmkFsQ_kPDYR_ioDIO_kND2MAhdCqKNfWFILKhpHkKZf0JDH6dHJJKBe9KQMtgNM4K8dTNuJUbmNqMUeHPdN1eAR4LbaiSILcaZSaO2dCUkO8bjWhMgYyW4OgazXvRKcTaLPMZecBOsZpeHRbc5e2Qtb0fzNlZPhsO5bbjdQ0dgj1OFa5lCMOaCnTOrdToVO4dlotLfaoqeLVbvsmNxextCMId1tCIzaetnIjaBveLYWpv-L2W3yiOJYk08MYV41TKQTm1uM1VX4cN3UE7iNR"],["C1H45C2H33C2H5C1","Te_jZJTO_zVyR79QUDUx8QSbWX77VaTt6GWnTw37T9XK3tUBXR2lXPUk0dW7V3zDUDZByyVZXtxEYEV5vJV4YzuOUQaOtRXPXVrqYMXHp8VPaXozVWaAn4YqXJmDX_Y9kOVra9i9YKYYgrYpZgfEV1b4ddXtZfbWY9YPZ6WGbbZbU3cVXqXsZbV0X-Y9VLUqcOUKUWbvR8W5Y9QsVSa0QaSZdPOpUDa9MbVSZlMFSIctLVQ3dGI8TQZ-HmSwaVHSPTdbF0PpcBDdRuZNDEPyZsEMMoWtC6LtU2FENvWLH7MZTGJULqR0JTO3UvKQQVU2M5OLRiNuOXRsNqRzUoPdRuTQR4PxQVSIRoSCSaUlUVUlTPRvWhR_QgW4VKTpXvWUT2aLT2RLcCU8SyeHXKVKe3UzSkf0SwRGhrVQT-jeVsUQj2SRRDlCSGRpnTUpUhoVTES7otQDQWqeRgSmsnS9UStCP8RstCNpOutoPPP3veR3NRv-UFOsyjV5PL09TfLy1TTJLP1uWiNR4dWdL37hWp"],["C1H45C2H33C2H5C1","Ry_ihAPx_zeTNu9PdiPR8QapSN77cUQn6GewPO36ceSI3tatT82kdWRh0deiRDzDbbUcyya2UwxEd0SDvJc9TpuNaAWctQbwUhrpeISwp8bwVioxaGXAn4dEUQmDeDUhkObIXji8cJVogqd7VEfEa9YFdcbRWvbWdmUJZ5b4WLZbZIYcXpa_WJV0c0T9VKaRWjUJYQXiR7apUTQrazUUQZXXXQOoXdV_MaZuTJMFXyVFLUVEW9JBWzULHbYASgHRU9VKFaT6VaDOWhSBC1W9QHDiUNNRCWVwNPFJXtNQHlVTKNI2WaLDJCZxOGKQY5NAM4XBKUNuY-MUNqbyOwPdaHMiR5ZOLFSIcXOGSad8PTUkbkMdWhb5NIW4fPQYXvehPPaLcWNlcBesQIeHftQ3e3ccNkfzcGNrhsfAQWjed0Ovj1ayL8lCcYNznTeMPYoVbTMaotZoLCqecONtsmcRNgtCY0KFtCYSIbtobNK0veczJ0v-gEMAyig2LH08ejIE1TgGJb1ujPLG4diEKC7ijA"],["C1H45C2H33C2H5C1","Um_iomRd_znZPU9Pn2PD8QkmSb77kZSZ6FnUP_36mKRf3tjGUc2kkWTC0dmqQ9zCkSTgyyh-VXxDkTSnvIlCSYuNhtVrtQhqVVrpktSjp7jpUAoxgwW2n3icVDmCkxTtkNiKWzi7hYWJgpj7UEfEhtWxdcgXW5bVjDTxZ5i_T_ZaflW7Xpf8V-VzisSwVKhvT1UJeoV8R6gITVQriAReQZfFT_OodmUJMagMQtMFgGQ4LUcvTWI9dNRlHqf1OhHOeSQJFvbtRaDZd2OzDRgLL2D5eWKLCxhJLXFMjQKSHyhPINI7jrKtJPmANCKQjvLIM5ivJ6Nvl1NGNqnIORPdkbL7R5k2MZSIoSPySan-PiUllVNUWhnJPrW4pnSCXvnQP4aLmCPxcBo6SdeHoYRUe3lPOXf0mvQBhrpHRpjdmsOpj2lANKlCn0PtnToXPeoVlFMFotlRMUqeoNOlsnmyMjtCkAJZtClYJltpovMcveozNXv-sGPoyjrkNp09qHL61TtEOw1uu-Pj4ctGPJ7hud"]],"x":""},"kcs":{"st":0.0162,"r":34.3,"c":[["C4H25C10H13C11H27C7","cVIivMetLDt-eIMXqma3NYr9cCOSvTfVPuundbSVs3akTGu_dIToxkfrVdvsdWYLvFdNYnyugwZUyJgYb2vhd7dqxjggd50Ii1fKxlgYhtwsf0i-0GjaiZ0lkikXxth5m1ySi9n11oment0mmmpdxZk-sSzEnhsi1rp3sfy3oSvMw9mcxEzkpKzhzvqU0TwWpl1ss9ngyusaj9yQrphQxguAjBucvBjOweyDgIvIzgfgru0scAruzgdbspwPgLqPwBdnnmwUb2oXtNfPojr0gPlRtCdNj7rednljoMhKkqoQgihOpXd_gxmygdickqeMkwjDgPntjwdxqYjmgdszj4eaurmPg7troukXsVo4nbsZq5qNutqTsJtvtPuxrVsXtdpOvDp-p8uSq0omq-sDlhsho8lCuZnWlcrHpQiupkobghsXk3hTsclDgqo2mWdPoqkOccrihec_pMi5bjmHjqYsoQg6YcqreuYenvgvWIlzgKTeoOciT8n8c-TbkWfFQhlCcjPLnSaDPhkpcTONiEcgLAj1ZBK3lAYVKthbatH8hBZKGUj7WrFYhaY0DKfbXRAJgy"],["C4H25C10H13C11H27C7","Q0IkcNSALFemVYMZeDUENbayQtOVb6RXPxfOTJSXdWRCTIadOcTrc_QTVgfkQ7YOdPNTYqdEN1ZWgoQeb4gROedsd0L4d7gXOZfMiuPThvgSL7jBfsLZicjROQkZkbNum3hyKXn3i1LXnvmWOkpfmhM7sUk4KSsknZNFsgpxPAvOoNMbxGmWMOzjpEPn0UqQTA1spkTlyvnfUXyRj9SCxhhOQ_uei-N9wgjJMivLgCLWrxfZMkrxb5P1srdWQAqRgGPvnodiS3oabyUOolfNS_lSgMUkj9dLX2lkdnXwkrhKWphPggZQgyd_bWicgfc_kxeOcSnugScdqZd0cKszghZ0utecXTtsg7XHsWkXVEsZnaVputqNSstwsGTirVuuQ2pOtZRqp9p6U9omqyTZlhr_RjlEo4U1ldnTWXiupOTkgioYThhUkzXHgrlBXSdQmUUbcdkKWzdAhcZ2bji4XtYsjoVUYdg2YRYfesaMWJguXwTfgHYET9cfbqTcc-a9QifEYuPNcgbYPiaCd9OOcUcLLBcfbBK4Y_enKuYVe_H9atcGGVZIeoFZWrgmDLY1fOAKXR"],["C4H25C10H13C11H27C7","jtIgREhVLCSPh4MYVmlJNXUSkAOQQ6gtPtRkimSUTUlfTERNi8TlOngYVcQdiuYKRDi5YkNbfVZRN9ftb0QliKdnOjfmd2L9dQfIOffthrPXgTi6L-cuiWLdblkVOTeOmyNudLnxKYZqnqLYZhpcOkbKsQM5YosfKQWRsdNDX1vLO9ZsxBMXW_zfMJV00TPhWg1tS6YlyvTgcHyRUSe2xfR9dFubQ8c6wbN5gAvFMegorrLUkIrrMiissmPyf7qNP_ienkPvkPoWS2g1ojUNf0lQTBi2j7UmialkX3e3krXyffhOWtiBgyZTfiiebZhzk0dBfwnwcSiPqbcbfjs2cHhoutZwfItsXQbssXXFYosaVDV2uvVmT8twSqRUrWTiSopOQ3WHp8RqVQonU9UBliTbXIlCRlYtldU3WyiwWbXogiTpbMhTTla_gsXLZrdRXYb0ccUiejdAW5dHblZ9cWYuX1fHYcVdhSYfYZfPWLaVf2TfX7jeT9YOi_Tdb0g4QkbJjbPNY6l7PjbljoOQeKjdLDcam8K5bQnmKwe2lNIAfPmyGWcXpPFbe6nFDOg4ooAMfj"],["C4H25C10H13C11H27C7","vMIjjqt_LFhSqnMYh3r9NZlHvTOUj9uoPwgqs3SWiku-THlcxjTqi4vrVfgVvEYNiqytYpi0yIZWfQvfb4fpxhdsiG0Gd7fhxjfNdMwqhvfp0DjAgO0jiccoxrkabgyPm3eI1ln4dF0knwZjxXpgZbzAsVbE1pslYhy1siWLw6vPXwzgxHZmzrzkW5wT0WVus51uWcsVywYhrlyScDt7xhexu9uedAx_wgc0zcvLf60orxgizbrwkCwKsqinv-qSf3wQnoiatJoZkLrwokgxs_lSfxrbj8iyoJlkiYoNkre1pUhPfdmvgxiAkoicfhi_kwhzjsntfwjiqYiOj0szfimKushmortsfFo1sWbpq2saYlqQuvVztNtxT4sWrXRQvCpQSkuPp_WDq8onVMsgljT9uXlFXErGleYqpjivWwsWgiXksbhVbJo1gsa9opdQZprhccbypLdAehmHbjdGoPYtcVqqYdfFntYfhRlyWJfPoOTef1n7T8jdkWTbi_lCQhg4nSPMjbkpPhl7iDONjqj1LAjelAK3m8haKsnohCH8lQj7GUmzhaFYpRfcDJnIg0AIor"]],"x":"f9rYgDf_kUgBf4hJf-"}};
+/* ---------- the renderer: a glass protein with its ribbon inside, clouds, silk and a camera ---------- */
+const M=4096,RING=12,TWD=1024,RW=M/TWD,VN=88,SP=1500;
+const LIB=`#version 300 es
+precision highp float;precision highp int;precision highp sampler2D;precision highp sampler3D;
+uniform sampler2D D;uniform int SA,SB;uniform mat4 XA,XB;uniform vec4 FA;uniform vec3 CA;uniform float mixk,T;uniform vec4 part[8];uniform mat4 VP;
+const int M=${M};
+vec4 F(int s,int g,int i){return texelFetch(D,ivec2(i&${TWD-1},s*${RW*3}+g*${RW}+(i>>10)),0);}
+/* a slow, loose thread: where every piece starts before it finds its place */
+vec3 loose(float s,float sd){return vec3(sin(s*31.+sd+T*.21)+.55*sin(s*67.+1.3*sd-T*.17),cos(s*27.+2.1*sd+T*.19)+.55*sin(s*59.+sd+T*.23),sin(s*37.+.7*sd-T*.16)+.5*cos(s*71.+sd))*.52;}
+float sm(float x){x=clamp(x,0.,1.);return x*x*x*(x*(x*6.-15.)+10.);}
+/* FA: front, spread, size of the loose thread in px, hide what is not made yet */
+float ready(vec4 f,float u){return u<0.?sm((f.x-.75)*4.):sm((f.x*(1.+f.y)-u)/f.y);}
+vec3 place(int s,mat4 X,vec4 f,vec3 c,int i,float u,int pt){
+  vec3 p=F(s,0,i).xyz;vec4 o=part[pt];p=p*(1.-o.w)+o.xyz;vec3 q=(X*vec4(p,1.)).xyz;if(u<0.)return q;float k=ready(f,u);
+  if(k<1.){float z=float(i)/float(M);q=mix(c+loose(z,float(s)*2.)*f.z,q,k);}return q;}
+vec3 hue(float v){vec3 a=vec3(1.,.30,.06),b=vec3(1.,.58,.16),c=vec3(.10,.66,1.),d=vec3(.03,.20,1.);return v<.33?mix(a,b,v/.33):v<.6?mix(b,c,smoothstep(.33,.6,v)):mix(c,d,smoothstep(.6,1.,v));}
+vec3 tone(float t,float l){vec3 c=t<.5?vec3(.03,.20,1.):t<1.5?vec3(.25,.13,1.):t<2.5?vec3(.01,.48,.82):t<3.5?vec3(1.,.27,.04):t<4.5?vec3(1.,.58,.14):vec3(.45,.95,1.);return t<2.5?mix(c,vec3(.12,.72,1.),l):c;}
+`;
+const VS=LIB+`
+out vec3 vN,vP,vC;out float vI,vE;
+void main(){
+  int i=gl_VertexID/${RING},j=gl_VertexID-i*${RING};float a=6.2831853*float(j)/float(${RING});
+  int i0=max(i-1,0),i2=min(i+1,M-1);vec4 t=F(SA,2,i),n=F(SA,1,i);int pt=int(t.z+.5);
+  vec3 p0=place(SA,XA,FA,CA,i0,t.w,pt),p=place(SA,XA,FA,CA,i,t.w,pt),p2=place(SA,XA,FA,CA,i2,t.w,pt),N=mat3(XA)*n.xyz;
+  float sc=length(XA[0].xyz),k=ready(FA,t.w),w=F(SA,0,i).w*sc,h=n.w*sc,w0=F(SA,0,i0).w*sc,w2=F(SA,0,i2).w*sc;bool ball=t.x>2.5&&w>0.;
+  if(ball){float b=1.-part[pt].w;w*=b;h*=b;w0*=b;w2*=b;}
+  float thin=.34*sc;if(w>0.&&t.w>=0.){float e=smoothstep(.45,1.,k);w=mix(min(w,thin),w,e);h=mix(min(h,thin),h,e);w0=mix(min(w0,thin),w0,e);w2=mix(min(w2,thin),w2,e);}
+  float hid=mix(1.,smoothstep(.3,.75,k),t.w<0.?1.:FA.w);w*=hid;h*=hid;
+  vec3 C=SA==1?hue(t.y*.98):mix(hue(min(k*1.02,1.)),tone(t.x,t.y),smoothstep(.75,1.,k));
+  if(mixk>0.){
+    vec4 tb=F(SB,2,i),nb=F(SB,1,i);float g=clamp(sm(mixk*1.55-t.w*.55),0.,1.);
+    /* the thread travels unwound along a loose curve, and winds up only once it has arrived */
+    float un=(1.-smoothstep(.72,1.,g))*100.,sw=sin(3.14159*g);sw*=sw*150.;
+    vec3 b0=(XB*vec4(F(SB,0,i0).xyz-F(SB,1,i0).xyz*F(SB,2,i0).w*un,1.)).xyz+loose(float(i0)/float(M)*.55,4.)*sw,b=(XB*vec4(F(SB,0,i).xyz-nb.xyz*tb.w*un,1.)).xyz+loose(float(i)/float(M)*.55,4.)*sw,b2=(XB*vec4(F(SB,0,i2).xyz-F(SB,1,i2).xyz*F(SB,2,i2).w*un,1.)).xyz+loose(float(i2)/float(M)*.55,4.)*sw;
+    p0=mix(p0,b0,g);p=mix(p,b,g);p2=mix(p2,b2,g);N=mix(normalize(N+1e-5),normalize(nb.xyz+1e-5),g);float mid=1.-.75*sin(3.14159*g);
+    float ar=un*.01;w=mix(w,mix(F(SB,0,i).w,min(F(SB,0,i).w,2.6),ar),g);h=mix(h,mix(nb.w,min(nb.w,2.6),ar),g);w=mix(min(w,3.4),w,mid);h=mix(min(h,3.4),h,mid);w0=mix(w0,F(SB,0,i0).w,g);w2=mix(w2,F(SB,0,i2).w,g);C=mix(C,hue(tb.y*.98),g);
+  }
+  vec3 d=p2-p0;float L=max(length(d),1e-4);vec3 Tn=d/L;N=N-Tn*dot(N,Tn);N=length(N)>1e-4?normalize(N):normalize(cross(Tn,vec3(.31,.2,.93)));vec3 S=cross(Tn,N);
+  float c=cos(a),s=sin(a),x=sign(c)*pow(abs(c)+1e-5,.8),y=sign(s)*pow(abs(s)+1e-5,.8);
+  vec3 q=p+S*x*w+N*y*h,m=S*sign(c)*pow(abs(c)+1e-5,1.2)*h+N*sign(s)*pow(abs(s)+1e-5,1.2)*w;m=length(m)>1e-5?normalize(m):N;
+  float dr=clamp((w2-w0)/L,-3.,3.);m=normalize(m-Tn*dr*(ball?1.:c*c*.7)+1e-6);
+  vN=m;vP=q;vC=C;vI=s*step(h*1.4,w);vE=t.x;gl_Position=VP*vec4(q,1.);}`;
+/* a studio to reflect: one big cool lamp, a warm strip behind, a cyan strip below */
+const ENV=`
+float lamp(vec3 d,vec3 n,vec3 u,vec2 h,float r){float z=dot(d,n);if(z<.02)return 0.;vec3 v=cross(n,u);vec2 q=abs(vec2(dot(d,u),dot(d,v))/z)-h;float e=.05+r*1.3;return smoothstep(e,-e*.4,q.x)*smoothstep(e,-e*.4,q.y)/(1.+r*2.2);}
+vec3 env(vec3 d,float r){
+  vec3 c=mix(vec3(.004,.008,.03),vec3(.03,.10,.30),smoothstep(-.7,1.,d.y));
+  c+=vec3(6.,6.8,8.)*lamp(d,normalize(vec3(-.55,.72,.48)),normalize(vec3(.80,.60,.02)),vec2(.42,.26),r);
+  c+=vec3(6.5,2.1,.5)*lamp(d,normalize(vec3(.92,.12,-.30)),normalize(vec3(.12,1.,.1)),vec2(1.1,.13),r);
+  c+=vec3(.3,2.4,4.6)*lamp(d,normalize(vec3(-.35,-.90,.25)),normalize(vec3(1.,-.3,.1)),vec2(1.2,.12),r);
+  c+=vec3(1.6,2.,3.)*lamp(d,normalize(vec3(.3,.35,.95)),normalize(vec3(1.,0.,-.3)),vec2(.05,.6),r);
+  return c;}
+float ign(vec2 p){return fract(52.9829189*fract(dot(p,vec2(.06711056,.00583715))));}`;
+const HEAD=`#version 300 es
+precision highp float;precision highp int;precision highp sampler2D;precision highp sampler3D;out vec4 o;uniform vec3 eye;`;
+const FS=HEAD+`in vec3 vN,vP,vC;in float vI,vE;uniform sampler2D Z;uniform sampler3D V;uniform mat4 LP,XI;uniform vec3 Lk,CA;uniform float Rp,VR,aoK,emi;uniform int taps;${ENV}
+float shade(vec3 w){if(taps<1)return 1.;vec3 s=(LP*vec4(w,1.)).xyz*.5+.5;if(s.x<0.||s.y<0.||s.x>1.||s.y>1.||s.z>1.)return 1.;vec2 ed=min(s.xy,1.-s.xy);float far=smoothstep(0.,.12,min(min(ed.x,ed.y),1.-s.z)),r=0.,a=ign(gl_FragCoord.xy)*6.2831;
+  for(int i=0;i<taps;i++){float f=(float(i)+.5)/float(taps),q=a+float(i)*2.3999632;r+=smoothstep(-.0012,.0012,texture(Z,s.xy+vec2(cos(q),sin(q))*sqrt(f)*.010).r-s.z+.0016);}
+  return mix(1.,r/float(taps),far);}
+void main(){
+  vec3 N=normalize(vN),W=normalize(eye-vP);if(dot(N,W)<0.)N=-N;float nv=max(dot(N,W),0.),nl=dot(N,Lk),sh=shade(vP+N*2.5);
+  vec3 c=vC;c=mix(c,mix(c,vec3(.5,.85,1.),.35),smoothstep(-.1,-.5,vI)*step(vE,2.5));
+  float ao=1.;if(aoK>0.){vec3 l=(XI*vec4(vP,1.)).xyz+mat3(XI)*N/length(XI[0].xyz)*3.2;ao=1.-aoK*smoothstep(.35,1.5,texture(V,l/(2.*VR)+.5).r);}
+  float wr=clamp((nl+.35)/1.35,0.,1.);vec3 r=c*(vec3(1.34,1.28,1.25)*wr*wr*mix(.16,1.,sh)+vec3(.15,.22,.50)*(N.y*.5+.6)*ao);
+  r+=c*emi*(.55+1.3*pow(1.-nv,2.))*mix(.6,1.,ao);
+  float fr=.05+.95*pow(1.-nv,5.);r+=env(reflect(-W,N),.16)*fr*.7*mix(.35,1.,sh)*ao;
+  if(vE>2.5)r=r*.6+c*(vE>4.5?vec3(.35,.95,1.25):vec3(1.5));
+  float z=clamp((CA.z-vP.z)/(Rp*1.2),0.,1.);r*=1.-.62*z;
+  o=vec4(r,(eye.z-vP.z)/eye.z);}`;
+const QV=`#version 300 es
+out vec2 u;void main(){vec2 p=vec2(gl_VertexID==1?3.:-1.,gl_VertexID==2?3.:-1.);u=p;gl_Position=vec4(p,0.,1.);}`;
+/* clouds behind the protein, lit from the upper left */
+const NF=HEAD+`in vec2 u;uniform sampler3D NO;uniform vec2 hv;uniform vec3 CA;uniform float T,Rp,fogk;uniform int steps;${ENV}
+float cl(vec3 p){vec3 w=vec3(texture(NO,p*.35+T*.0022).r,texture(NO,p*.35+.37).r,texture(NO,p*.35+.71-T*.0018).r)-.5;p+=w*.34;return texture(NO,p).r*.52+texture(NO,p*2.13+.2).r*.27+texture(NO,p*4.31+.6).r*.14+texture(NO,p*8.9+.1).r*.07;}
+void main(){
+  vec3 d=normalize(vec3(u*hv,-eye.z)),c=vec3(0.);float tr=1.,j=ign(gl_FragCoord.xy);int n=max(steps/3,10);
+  for(int i=0;i<n;i++){float s=(float(i)+j)/float(n),z=mix(Rp*1.6,-Rp*5.5,s);vec3 p=eye+d*((eye.z-z)/-d.z),q=(p-CA)/Rp;
+    float e=smoothstep(.50,.84,cl(q*.105+vec3(0.,T*.0016,T*.0024))+.03*exp(-dot(q.xy,q.xy)*.35));e*=smoothstep(0.,.18,s);
+    float l=exp(-length(q-vec3(-1.7,1.5,-1.4))*.62),w=exp(-length(q-vec3(1.9,-1.1,-1.7))*.95);
+    vec3 col=vec3(.0022,.006,.024)+vec3(.05,.27,.80)*l*l*1.15+vec3(1.1,.26,.04)*w*w*1.5+vec3(.10,.03,.34)*exp(-abs(q.y+.4)*1.2)*.045;
+    float a=1.-exp(-e*9./float(n)*fogk*2.2);c+=tr*a*col;tr*=1.-a;}
+  c+=tr*mix(vec3(.0009,.0018,.0065),vec3(.002,.006,.022),exp(-dot(u,u)*.9));o=vec4(c,3.);}`;
+/* light through glass: walk along each ray, bend what is behind, take some colour, add reflections */
+const GF=HEAD+`in vec2 u;uniform sampler2D S;uniform sampler3D V;uniform mat4 XI,XA;uniform vec2 hv;uniform float VR,iso,amt;uniform int steps;uniform vec3 Lk;${ENV}
+float den(vec3 p){return texture(V,p/(2.*VR)+.5).r;}
+vec3 grad(vec3 p){float e=VR*.021;return vec3(den(p+vec3(e,0.,0.))-den(p-vec3(e,0.,0.)),den(p+vec3(0.,e,0.))-den(p-vec3(0.,e,0.)),den(p+vec3(0.,0.,e))-den(p-vec3(0.,0.,e)));}
+void main(){
+  vec2 uv=u*.5+.5;vec4 s=texture(S,uv);o=s;if(amt<=0.)return;
+  vec3 rd=normalize(vec3(u*hv,-eye.z)),a=(XI*vec4(eye,1.)).xyz,d=mat3(XI)*rd;float ls=length(d);d/=ls;
+  float b=dot(a,d),q=b*b-dot(a,a)+VR*VR;if(q<0.)return;q=sqrt(q);float t0=-b-q,t1=-b+q,tz=s.a*eye.z/-rd.z*ls;
+  float st=(t1-t0)/float(steps),t=t0+st*(.4+.2*ign(gl_FragCoord.xy)),th=0.,hit=-1.,pd=0.,co=0.;t1=min(t1,tz);
+  for(int i=0;i<steps;i++){if(t>t1)break;float e=den(a+d*t);if(hit<0.&&e>iso){hit=t-st*clamp((e-iso)/max(e-pd,1e-3),0.,1.);}float in_=smoothstep(iso-.22,iso+.22,e);th+=st*in_;co+=min(max(e-iso,0.),1.2)*st;pd=e;t+=st;}
+  if(hit<0.)return;
+  vec3 hp=a+d*hit,N=normalize(mat3(XA)*-grad(hp)),W=-rd;float nv=clamp(dot(N,W),0.,1.),fr=.035+.965*pow(1.-nv,4.2);
+  float px=length(XA[0].xyz);vec2 off=-N.xy*(1.-nv*.55)*min(th,16.)*px*.30/hv*.5;
+  vec3 bk=vec3(texture(S,uv+off*.90).r,texture(S,uv+off).g,texture(S,uv+off*1.12).b);
+  vec3 ab=exp(-th*vec3(.050,.017,.006));float nl=dot(N,Lk);
+  vec3 c=bk*ab*1.08;
+  c+=vec3(.004,.030,.115)*(1.-exp(-th*.060))*(.30+.9*clamp(nl*.5+.5,0.,1.))+vec3(.02,.10,.26)*co*.004;
+  vec3 rf=env(reflect(rd,N),.02);c+=rf/(1.+dot(rf,vec3(.12)))*fr;
+  vec3 film=.5+.5*cos(6.2832*(vec3(.02,.34,.66)+nv*1.35+hp.y*.012));c+=film*vec3(.45,.75,1.)*pow(1.-nv,2.8)*.50;
+  c+=vec3(.10,.45,1.)*pow(1.-nv,3.)*.55;
+  float hz=(eye.z-(eye+rd*hit/ls).z)/eye.z;o=vec4(mix(s.rgb,c,amt),s.a>2.?mix(s.a,hz,step(.5,amt)):s.a);}`;
+/* particles: half of them build the protein's skin out of noise, half flow round it as silk */
+const PV=LIB+`
+uniform sampler2D P;uniform int NA;uniform vec3 eye;uniform float dpr,show,Rp,ka,kb;out vec4 v;flat out float vz;uint sd;
+float R(){sd=sd*747796405u+2891336453u;uint w=((sd>>((sd>>28u)+4u))^sd)*277803737u;return float((w>>22u)^w)/4294967296.;}
+float hb(int b,uint k){sd=uint(b)*7919u+k*104729u;R();return R();}
+void main(){
+  vec3 p,c;float a,s0=1.;int id=gl_VertexID;
+  if(id<NA){
+    sd=uint(id)*3u+11u;R();vec4 sp=texelFetch(P,ivec2(id&255,(id>>8)&255),0);float h=R();
+    vec3 g=vec3(R()+R()+R()-1.5,R()+R()+R()-1.5,R()+R()+R()-1.5)*Rp*1.25;float r=length(g)/Rp,w=T*.05*(1.3-min(r,1.))+r*1.1,cw=cos(w),sw=sin(w);g.xz=mat2(cw,sw,-sw,cw)*g.xz;
+    g+=Rp*.13*vec3(sin(g.y/Rp*3.+T*.10),cos(g.z/Rp*3.2+T*.08),sin(g.x/Rp*2.8-T*.09));
+    float k=sm(FA.x*1.75-h*.75);vec3 q=(XA*vec4(sp.xyz,1.)).xyz;float e=sin(3.14159*k)*Rp*.30,f=h*6.2832+k*3.;
+    p=mix(CA+g,q,k)+e*vec3(cos(f),.5*sin(f*1.3),sin(f));c=mix(hue(.10+k*.86),vec3(.35,.75,1.),k*.5);a=ka*mix(.30,.10,k)*(.35+R());s0=mix(1.5,1.,k);
+  }else{
+    int m=id-NA,st=m/${SP},b=st/46;float j=float(st%46)/45.-.5;sd=uint(id);float s=(float(m-st*${SP})+R())/${SP}.;
+    float h1=hb(b,1u),h2=hb(b,2u),h3=hb(b,3u),h4=hb(b,4u),t=T*.045,q=h1*6.2832,th=q+s*(2.3+2.4*h2)+t*(.7+h3);
+    float rr=Rp*(1.22+.95*h2+.26*sin(s*4.1+q*3.+t*2.)+j*(.30+.20*sin(s*3.1+q*5.+t*1.4))),y=Rp*((h3-.5)*1.9+.40*sin(s*3.3+q*2.+t*1.7)+j*(.10+.34*cos(s*4.7+q+t*1.9)));
+    p=vec3(cos(th)*rr,y,sin(th)*rr);float w=(h4-.5)*1.7,cw=cos(w),sw=sin(w);p.xy=mat2(cw,sw,-sw,cw)*p.xy;p+=CA;
+    float sig=fract(s*.55-T*.028+h1)-.5;sig=exp(-sig*sig*70.);a=kb*pow(sin(3.14159*s),1.4)*(.055+.42*sig)*(1.-1.1*abs(j));
+    c=h4>.74?vec3(1.,.36,.07):mix(vec3(.05,.34,1.),vec3(.16,.85,1.),h2);c=mix(c,vec3(1.,.95,.9),sig*.30);}
+  vz=(eye.z-p.z)/eye.z;float co=abs(p.z-CA.z)/Rp,z=s0*(1.15+co*co*1.5)*dpr;a*=s0*1.32/(1.15+co*co*1.5);gl_Position=VP*vec4(p,1.);gl_PointSize=clamp(z,1.,9.*dpr);
+  v=vec4(c,a*show);if(v.a<.0015||vz<.15)gl_Position=vec4(2.,2.,2.,1.);}`;
+const PF=`#version 300 es
+precision highp float;precision highp sampler2D;in vec4 v;flat in float vz;uniform sampler2D S;out vec4 o;void main(){if(texelFetch(S,ivec2(gl_FragCoord.xy),0).a<vz-.004)discard;float r=length(gl_PointCoord-.5)*2.;o=vec4(v.rgb*v.a*smoothstep(1.,.2,r),0.);}`;
+/* the camera: focus, glow, shafts of light, film response */
+const CF=`#version 300 es
+precision highp float;precision highp sampler2D;in vec2 u;out vec4 o;uniform sampler2D S;`;
+const DN=CF+`uniform vec2 px;void main(){vec2 c=u*.5+.5;vec3 r=texture(S,c).rgb*.25;for(int i=0;i<4;i++){vec2 d=vec2(i&1,i>>1)*2.-1.;r+=texture(S,c+d*px).rgb*.125+texture(S,c+vec2(i<2?d.x*2.:0.,i<2?0.:d.x*2.)*px).rgb*.0625;}o=vec4(min(r,vec3(24.)),1.);}`;
+const UPF=CF+`uniform vec2 px;uniform float k;void main(){vec2 c=u*.5+.5;vec3 r=texture(S,c).rgb*4.;for(int i=0;i<4;i++){vec2 d=vec2(i&1,i>>1)*2.-1.;r+=texture(S,c+d*px).rgb+texture(S,c+vec2(i<2?d.x:0.,i<2?0.:d.x)*px).rgb*2.;}o=vec4(r/16.,k);}`;
+const BF=CF+`uniform vec2 px;uniform float focus,ap;uniform int taps;float coc(float a){return clamp(abs(a-focus)*ap,0.,1.)*step(a,2.);}
+vec4 at(vec2 c){ivec2 z=textureSize(S,0);return texelFetch(S,clamp(ivec2(c*vec2(z)),ivec2(0),z-1),0);}
+void main(){vec2 c=u*.5+.5;vec4 m=at(c);float k=coc(m.a),R=11.;vec3 r=m.rgb;float w=1.,mx=k;for(int i=1;i<30;i++){float f=sqrt(float(i)/30.),q=float(i)*2.3999632;vec4 s=at(c+vec2(cos(q),sin(q))*f*R*px);float e=coc(s.a),g=smoothstep(f-.15,f+.15,e);r+=min(s.rgb,vec3(14.))*g;w+=g;mx=max(mx,e*g);}o=vec4(r/w,mx);}`;
+const EF=CF+`uniform sampler2D H,B0,B1;uniform float read,T,bl,expo;uniform vec2 sun;uniform vec4 mask;${ENV.slice(ENV.indexOf('float ign'))}
+vec3 aces(vec3 x){return clamp(x*(2.51*x+.03)/(x*(2.43*x+.59)+.14),0.,1.);}
+void main(){vec2 c=u*.5+.5,e=(c-.5)*dot(u,u)*.0022*(1.-read);vec3 r=vec3(texture(S,c+e).r,texture(S,c).g,texture(S,c-e).b);vec4 h=texture(H,c);r=mix(r,h.rgb,smoothstep(.12,.6,h.a));
+  vec3 b=texture(B0,c).rgb;r=mix(r,b*.35+texture(B1,c).rgb*.65,read)+b*bl*(1.-read);
+  vec3 g=vec3(0.);vec2 d=(sun-c)/26.,q=c+d*ign(gl_FragCoord.xy);float w=1.;for(int i=0;i<26;i++){g+=texture(B1,q).rgb*w;q+=d;w*=.93;}r+=max(g/13.-.05,0.)*vec3(.55,.8,1.)*.34*(1.-read);
+  float m=mask.x*(1.-smoothstep(mask.y,mask.z,mix(c.x,1.-c.y,mask.w)));if(mask.w>.5)m=mask.x*smoothstep(mask.y,mask.z,1.-c.y);r*=1.-m;
+  r*=(1.-.30*dot(u,u)*.5)*expo;r=mix(r,r*.42/(1.+4.2*max(r.r,max(r.g,r.b))),read);r=pow(aces(r),vec3(1./2.2));o=vec4(r+(ign(gl_FragCoord.xy)-.5)/200.,1.);}`;
+/* shapes: every sample holds a place, a flat direction, a width, a thickness, a colour and a part */
+function shape(){const A=new Float32Array(M*12);let k=0;return{A,at:()=>k,put(p,n,w,h,tone,lite,part,u){if(k>=M)return;const a=k*4,b=(M+k)*4,c=(2*M+k)*4;A[a]=p[0];A[a+1]=p[1];A[a+2]=p[2];A[a+3]=w;A[b]=n[0];A[b+1]=n[1];A[b+2]=n[2];A[b+3]=h;A[c]=tone;A[c+1]=lite;A[c+2]=part;A[c+3]=u;k++},end(){if(!k)return this;const l=k-1;while(k<M){for(const o of[0,M,2*M])for(let j=0;j<4;j++)A[(o+k)*4+j]=A[(o+l)*4+j];A[k*4+3]=0;A[(M+k)*4+3]=0;k++}return this}}}
+const V3={s:(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]],a:(a,b)=>[a[0]+b[0],a[1]+b[1],a[2]+b[2]],m:(a,k)=>[a[0]*k,a[1]*k,a[2]*k],d:(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],x:(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],n:a=>{const l=Math.hypot(a[0],a[1],a[2])||1;return[a[0]/l,a[1]/l,a[2]/l]},l:(a,b,k)=>[a[0]+(b[0]-a[0])*k,a[1]+(b[1]-a[1])*k,a[2]+(b[2]-a[2])*k]};
+const mix=(a,b,k)=>a+(b-a)*k,cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),sm=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)};
+const spl=(P,t)=>{const n=P.length,i=Math.min(n-2,Math.floor(t)),f=t-i,q=k=>P[cl(k,0,n-1)],b=[(1-f)**3/6,(3*f**3-6*f*f+4)/6,(-3*f**3+3*f*f+3*f+1)/6,f**3/6],r=[0,0,0];for(let j=0;j<4;j++){const p=q(i-1+j);r[0]+=p[0]*b[j];r[1]+=p[1]*b[j];r[2]+=p[2]*b[j]}return r};
+/* bend the control points until the smooth curve runs through the real ones */
+const through=P=>{let C=P.map(p=>[...p]);for(let r=0;r<9;r++)C=C.map((c,i)=>{const s=[C[Math.max(0,i-1)],c,C[Math.min(P.length-1,i+1)]];return c.map((v,j)=>v+P[i][j]-(s[0][j]+4*s[1][j]+s[2][j])/6)});return C};
+const B64='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_',unp=(s,st)=>{const o=[];for(let i=0;i<s.length;i+=6)o.push([0,2,4].map(j=>((B64.indexOf(s[i+j])<<6|B64.indexOf(s[i+j+1]))-2048)*st));return o};
+function ribbon(S,cnt,P,ss,tone,part,u0,u1){
+  const n=P.length,N=P.map((p,i)=>{const a=P[Math.max(0,i-1)],b=P[Math.min(n-1,i+1)];return V3.n([0,1,2].map(j=>2*p[j]-a[j]-b[j]+1e-4))});
+  for(let i=1;i<n;i++)if(!(ss[i]==='H'&&ss[i-1]==='H')&&V3.d(N[i],N[i-1])<0)N[i]=V3.m(N[i],-1);
+  let Q=P.map(p=>[...p]);for(let r=0;r<2;r++)Q=Q.map((p,i)=>ss[i]==='H'||i<1||i>n-2?p:p.map((v,j)=>(Q[i-1][j]+2*v+Q[i+1][j])/4));
+  const NN=N.map((v,i)=>ss[i]!=='E'?v:V3.n(V3.a(V3.a(N[Math.max(0,i-1)],V3.m(v,2)),N[Math.min(n-1,i+1)])));
+  const C=through(Q),W={H:[1.32,.27,.0],E:[1.12,.30,.38],C:[.34,.34,1]},prof=P.map((_,i)=>W[ss[i]]);
+  const tip=new Float32Array(n).fill(-1);for(let i=0;i<n;i++)if(ss[i]==='E'&&ss[i+1]!=='E')tip[i]=1;
+  for(let k=0;k<cnt;k++){const t=(k/(cnt-1))*(n-1),i=Math.min(n-2,Math.floor(t)),f=t-i,e=sm(.15,.85,f),a=prof[i],b=prof[i+1];let w=mix(a[0],b[0],e),h=mix(a[1],b[1],e);const l=mix(a[2],b[2],e);
+    for(let q=i;q<=Math.min(n-1,i+2);q++)if(tip[q]>0){const z=q+.35-t;if(z>=0&&z<1.75)w=Math.max(.34,1.95*z/1.75);else if(z<0)w=.34}
+    const end=Math.min(k,cnt-1-k);if(end<3){w*=end/3;h*=end/3}
+    S.put(spl(C,t),V3.n(spl(NN,t)),w,h,tone,l,part,mix(u0,u1,k/(cnt-1)))}}
+function ball(S,c,r,tone,part){for(let k=0;k<16;k++){const a=Math.PI*k/15,y=-Math.cos(a)*r,q=Math.sin(a)*r;S.put([c[0],c[1]+y,c[2]],[1,0,0],k%15?q:0,k%15?q:0,tone,0,part,-1)}}
+function protein(d,tones,extra,spare=0){const S=shape(),ch=d.c.map(([r,s])=>({ss:r.replace(/([A-Z])(\d+)/g,(_,a,n)=>a.repeat(+n)),P:unp(s,d.st)})),tot=ch.reduce((a,c)=>a+c.P.length,0);let u=0;
+  ch.forEach((c,i)=>{const v=u+c.P.length/tot;ribbon(S,Math.floor((M-spare)*c.P.length/tot),c.P,c.ss,tones(i),extra&&d.fe!==undefined?i+1:0,u,v);u=v});extra?.(S,unp(d.x,d.st),d);return S.end()}
+const MAKE=[
+  ()=>protein(PDB.gfp,()=>0),
+  ()=>shape().end(),
+  ()=>protein(PDB.rot,i=>i%3===1?1:i%3===2?2:0),
+  ()=>protein(PDB.kcs,i=>i%2?2:0,S=>{for(let k=0;k<6;k++)ball(S,[0,0,0],2.1,k<3?5:3,k+1)},110)
+];
+/* a 3D map of how crowded each spot is, and points on its skin */
+function volume(A){
+  let R=0;for(let i=0;i<M;i++)if(A[i*4+3]>0&&A[(2*M+i)*4]<2.5)R=Math.max(R,Math.hypot(A[i*4],A[i*4+1],A[i*4+2]));R+=6;
+  const V=new Float32Array(VN**3),s=VN/(2*R),K=6.1*s,g=3;
+  for(let i=0;i+g<M;i+=g){if(!(A[i*4+3]>0)||A[(2*M+i)*4]>2.5)continue;const w=Math.min(1,Math.hypot(A[i*4]-A[(i+g)*4],A[i*4+1]-A[(i+g)*4+1],A[i*4+2]-A[(i+g)*4+2])/2.9),c=[0,1,2].map(j=>(A[i*4+j]+R)*s-.5);
+    for(let z=Math.max(0,Math.ceil(c[2]-K));z<=Math.min(VN-1,c[2]+K);z++)for(let y=Math.max(0,Math.ceil(c[1]-K));y<=Math.min(VN-1,c[1]+K);y++){const e=((z-c[2])**2+(y-c[1])**2)/(K*K);if(e>=1)continue;const h=Math.sqrt(1-e)*K,o=(z*VN+y)*VN;for(let x=Math.max(0,Math.ceil(c[0]-h));x<=Math.min(VN-1,c[0]+h);x++){const f=1-e-((x-c[0])/K)**2;V[o+x]+=f*f*w}}}
+  const P=new Float32Array(65536*4),at=(x,y,z)=>{x=(x+R)*s-.5;y=(y+R)*s-.5;z=(z+R)*s-.5;const a=Math.floor(x),b=Math.floor(y),c=Math.floor(z);if(a<0||b<0||c<0||a>VN-2||b>VN-2||c>VN-2)return 0;x-=a;y-=b;z-=c;const o=(c*VN+b)*VN+a,L=q=>V[q]*(1-x)+V[q+1]*x,F=q=>L(q)*(1-y)+L(q+VN)*y;return F(o)*(1-z)+F(o+VN*VN)*z};
+  for(let n=0;n<65536;n++){let i=0;do i=Math.floor(Math.random()*M);while(!(A[i*4+3]>0)||A[(2*M+i)*4]>2.5);const u=Math.random()*2-1,f=Math.random()*6.2832,q=Math.sqrt(1-u*u),d=[q*Math.cos(f),u,q*Math.sin(f)],p=[A[i*4],A[i*4+1],A[i*4+2]];let h=0;for(;h<26&&at(p[0]+d[0]*h,p[1]+d[1]*h,p[2]+d[2]*h)>ISO;h+=1.5);let l=Math.max(0,h-1.5);for(let k=0;k<5;k++){const m=(l+h)/2;at(p[0]+d[0]*m,p[1]+d[1]*m,p[2]+d[2]*m)>ISO?l=m:h=m}P.set([p[0]+d[0]*l,p[1]+d[1]*l,p[2]+d[2]*l],n*4)}
+  return{V,R,P}}
+const ISO=.62;
+const eng=(()=>{
+  const cv=$('#gl'),gl=cv&&cv.getContext('webgl2',{antialias:false,alpha:false,powerPreference:'high-performance'});if(!gl||!(gl.getExtension('EXT_color_buffer_float')||gl.getExtension('EXT_color_buffer_half_float')))return null;
+  const info=gl.getExtension('WEBGL_debug_renderer_info'),name=info?String(gl.getParameter(info.UNMASKED_RENDERER_WEBGL)):'';
+  const prog=(v,f)=>{const p=gl.createProgram();for(const[t,s]of[[gl.VERTEX_SHADER,v],[gl.FRAGMENT_SHADER,f]]){const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS)&&!gl.isContextLost())console.error(gl.getShaderInfoLog(x));gl.attachShader(p,x)}gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS)){console.error(gl.getProgramInfoLog(p));return null}
+    const u={},n=gl.getProgramParameter(p,gl.ACTIVE_UNIFORMS);for(let i=0;i<n;i++){const a=gl.getActiveUniform(p,i);u[a.name.replace('[0]','')]=[gl.getUniformLocation(p,a.name),a.type]}return{p,u}};
+  const G={ribbon:prog(VS,FS),shadow:prog(VS,`#version 300 es
+precision highp float;in vec3 vN,vP,vC;in float vI,vE;void main(){}`),cloud:prog(QV,NF),glass:prog(QV,GF),dust:prog(PV,PF),down:prog(QV,DN),up:prog(QV,UPF),blur:prog(QV,BF),end:prog(QV,EF)};if(Object.values(G).some(p=>!p))return null;
+  const par=(t,f,w=gl.CLAMP_TO_EDGE)=>{for(const[a,b]of[[gl.TEXTURE_MIN_FILTER,f],[gl.TEXTURE_MAG_FILTER,f],[gl.TEXTURE_WRAP_S,w],[gl.TEXTURE_WRAP_T,w]])gl.texParameteri(t,a,b);if(t===gl.TEXTURE_3D)gl.texParameteri(t,gl.TEXTURE_WRAP_R,w)};
+  const tex=(f,w,h,k)=>{const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.texStorage2D(gl.TEXTURE_2D,1,f,w,h);par(gl.TEXTURE_2D,k);return t},fbo=t=>{const f=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,f);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,t,0);return f};
+  gl.activeTexture(gl.TEXTURE0);const shapes=tex(gl.RGBA32F,TWD,RW*3*MAKE.length,gl.NEAREST);
+  const Zs=1536,zt=tex(gl.DEPTH_COMPONENT24,Zs,Zs,gl.NEAREST),zf=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,zf);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.TEXTURE_2D,zt,0);gl.drawBuffers([gl.NONE]);
+  const v3=(n,f,a,w)=>{const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_3D,t);gl.texImage3D(gl.TEXTURE_3D,0,f,n,n,n,0,gl.RED,f===gl.R8?gl.UNSIGNED_BYTE:gl.FLOAT,a);par(gl.TEXTURE_3D,gl.LINEAR,w);return t};
+  gl.pixelStorei(gl.UNPACK_ALIGNMENT,1);const noise=v3(32,gl.R8,Uint8Array.from({length:32768},()=>Math.random()*256),gl.REPEAT);
+  const I=new Uint32Array((M-1)*RING*6);let k=0;for(let i=0;i<M-1;i++)for(let j=0;j<RING;j++){const a=i*RING+j,b=i*RING+(j+1)%RING,c=a+RING,d=b+RING;I.set([a,b,c,b,d,c],k);k+=6}
+  const va=gl.createVertexArray();gl.bindVertexArray(va);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,I,gl.STATIC_DRAW);const vb=gl.createVertexArray();
+  const have={},up=(s,A)=>{gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,shapes);gl.texSubImage2D(gl.TEXTURE_2D,0,0,s*RW*3,TWD,RW*3,gl.RGBA,gl.FLOAT,A);have[s]=have[s]||{}};
+  const need=s=>{if(have[s])return have[s];const A=MAKE[s]().A;up(s,A);if(s===1)return have[s];const q=volume(A),h=have[s];h.R=q.R;h.V=v3(VN,gl.R16F,q.V,gl.CLAMP_TO_EDGE);h.P=tex(gl.RGBA32F,256,256,gl.NEAREST);gl.texSubImage2D(gl.TEXTURE_2D,0,0,0,256,256,gl.RGBA,gl.FLOAT,q.P);return h};
+  const set=(P,o)=>{gl.useProgram(P.p);for(const n in P.u){const v=o[n],[l,t]=P.u[n];if(v===undefined)continue;if(typeof v==='number')t===gl.FLOAT?gl.uniform1f(l,v):gl.uniform1i(l,v);else if(n==='part')gl.uniform4fv(l,v);else if(v.length===16)gl.uniformMatrix4fv(l,false,v);else if(v.length===4)gl.uniform4fv(l,v);else if(v.length===3)gl.uniform3fv(l,v);else gl.uniform2fv(l,v)}};
+  const bind=(u,t,d)=>{gl.activeTexture(gl.TEXTURE0+u);gl.bindTexture(d||gl.TEXTURE_2D,t)},quad=(P,o,f,w,h)=>{gl.bindFramebuffer(gl.FRAMEBUFFER,f);gl.viewport(0,0,w,h);set(P,o);gl.drawArrays(gl.TRIANGLES,0,3)};
+  /* picture buffers, made again when the window changes */
+  let B=null;const most=Math.max(0,...(gl.getInternalformatParameter(gl.RENDERBUFFER,gl.RGBA16F,gl.SAMPLES)||[]));
+  const buffers=(w,h,ms)=>{ms=Math.min(ms,most);if(B&&B.w===w&&B.h===h&&B.ms===ms)return B;
+    if(B){B.t.forEach(t=>gl.deleteTexture(t));B.f.forEach(f=>gl.deleteFramebuffer(f));B.r.forEach(r=>gl.deleteRenderbuffer(r))}
+    B={w,h,ms,t:[],f:[],r:[]};const mk=(a,b)=>{const t=tex(gl.RGBA16F,a,b,gl.LINEAR),f=fbo(t);B.t.push(t);B.f.push(f);return{t,f,w:a,h:b}},c=(v,d)=>Math.max(2,Math.ceil(v/d));gl.activeTexture(gl.TEXTURE15);
+    B.a=mk(w,h);B.b=mk(w,h);B.n=mk(c(w,3),c(h,3));B.d=mk(c(w,2),c(h,2));B.m=[2,4,8,16,32,64].map(d=>mk(c(w,d),c(h,d)));
+    B.s=gl.createFramebuffer();B.f.push(B.s);gl.bindFramebuffer(gl.FRAMEBUFFER,B.s);for(const[at,f]of[[gl.COLOR_ATTACHMENT0,gl.RGBA16F],[gl.DEPTH_ATTACHMENT,gl.DEPTH_COMPONENT24]]){const r=gl.createRenderbuffer();B.r.push(r);gl.bindRenderbuffer(gl.RENDERBUFFER,r);gl.renderbufferStorageMultisample(gl.RENDERBUFFER,ms,f,w,h);gl.framebufferRenderbuffer(gl.FRAMEBUFFER,at,gl.RENDERBUFFER,r)}
+    if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)!==gl.FRAMEBUFFER_COMPLETE)console.error('picture buffer');return B};
+  /* small copy pass: puts the clouds behind the ribbon */
+  const copy=prog(QV,`#version 300 es
+precision highp float;in vec2 u;uniform sampler2D S;out vec4 o;void main(){vec2 c=u*.5+.5,p=1./vec2(textureSize(S,0));vec3 r=vec3(0.);for(int y=-1;y<2;y++)for(int x=-1;x<2;x++)r+=texture(S,c+vec2(x,y)*p).rgb*float((2-abs(x))*(2-abs(y)));o=vec4(r/16.,3.);}`);
+  return{cv,gl,need,up,name,draw(o){
+    const h=need(o.SA),g=o.vol?need(o.vol):h;if(o.mixk>0)need(o.SB);if(cv.width!==o.w||cv.height!==o.h){cv.width=o.w;cv.height=o.h}const b=buffers(o.w,o.h,o.ms);
+    Object.assign(o,{D:0,Z:1,V:2,S:3,P:4,NO:6,H:5,B0:7,B1:8,VR:g.R||1});
+    gl.disable(gl.BLEND);gl.enable(gl.DEPTH_TEST);gl.depthMask(true);bind(1,null);bind(3,null);bind(0,shapes);gl.bindVertexArray(va);
+    if(o.taps){gl.bindFramebuffer(gl.FRAMEBUFFER,zf);gl.viewport(0,0,Zs,Zs);gl.clear(gl.DEPTH_BUFFER_BIT);set(G.shadow,{...o,VP:o.LP});gl.drawElements(gl.TRIANGLES,I.length,gl.UNSIGNED_INT,0)}
+    bind(1,zt);if(g.V)bind(2,g.V,gl.TEXTURE_3D);bind(6,noise,gl.TEXTURE_3D);gl.disable(gl.DEPTH_TEST);gl.bindVertexArray(vb);
+    quad(G.cloud,o,b.n.f,b.n.w,b.n.h);bind(3,b.n.t);gl.depthMask(false);quad(copy,{S:3},b.s,o.w,o.h);
+    gl.depthMask(true);gl.clear(gl.DEPTH_BUFFER_BIT);gl.enable(gl.DEPTH_TEST);gl.bindVertexArray(va);set(G.ribbon,o);gl.drawElements(gl.TRIANGLES,I.length,gl.UNSIGNED_INT,0);
+    gl.bindFramebuffer(gl.READ_FRAMEBUFFER,b.s);gl.bindFramebuffer(gl.DRAW_FRAMEBUFFER,b.a.f);gl.blitFramebuffer(0,0,o.w,o.h,0,0,o.w,o.h,gl.COLOR_BUFFER_BIT,gl.NEAREST);gl.disable(gl.DEPTH_TEST);gl.bindVertexArray(vb);
+    bind(3,b.a.t);quad(G.glass,{...o,amt:g.V?o.amt:0},b.b.f,o.w,o.h);
+    if(o.dust){bind(4,(g.P||h.P));gl.enable(gl.BLEND);gl.blendFuncSeparate(gl.ONE,gl.ONE,gl.ZERO,gl.ONE);set(G.dust,o);gl.drawArrays(gl.POINTS,0,o.dust);gl.disable(gl.BLEND)}
+    bind(3,b.b.t);quad(G.blur,{S:3,px:[1/o.w*2,1/o.h*2],focus:1,ap:o.ap,taps:0},b.d.f,b.d.w,b.d.h);
+    let src=b.b;for(const m of b.m){bind(3,src.t);quad(G.down,{S:3,px:[1/src.w,1/src.h]},m.f,m.w,m.h);src=m}
+    gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);for(let i=b.m.length-1;i>0;i--){const s=b.m[i],d=b.m[i-1];bind(3,s.t);quad(G.up,{S:3,px:[1/s.w,1/s.h],k:.62},d.f,d.w,d.h)}gl.disable(gl.BLEND);
+    bind(3,b.b.t);bind(5,b.d.t);bind(7,b.m[0].t);bind(8,b.m[1].t);quad(G.end,o,null,o.w,o.h)}}
+})();
+const mul=(a,b)=>{const o=new Float32Array(16);for(let c=0;c<4;c++)for(let r=0;r<4;r++)o[c*4+r]=a[r]*b[c*4]+a[4+r]*b[c*4+1]+a[8+r]*b[c*4+2]+a[12+r]*b[c*4+3];return o};
+const pose=(yaw,pitch,roll,s,p)=>{const[cy,sy,cx,sx,cz,sz]=[Math.cos(yaw),Math.sin(yaw),Math.cos(pitch),Math.sin(pitch),Math.cos(roll),Math.sin(roll)];
+  const Y=[cy,0,-sy,0,0,1,0,0,sy,0,cy,0,0,0,0,1],X=[1,0,0,0,0,cx,sx,0,0,-sx,cx,0,0,0,0,1],Z=[cz,sz,0,0,-sz,cz,0,0,0,0,1,0,0,0,0,1],r=mul(Z,mul(X,Y));for(let i=0;i<12;i++)r[i]*=s;r[12]=p[0];r[13]=p[1];r[14]=p[2];return r};
+/* ---------- one long camera shot behind the whole page ---------- */
+const rooms=$$('main>section'),map=$('#steps'),MR=rooms.findIndex(e=>e.id==='map'),kind=rooms.map((e,i)=>e.classList.contains('scene')?'scene':i===MR?'map':'read'),stat=window.__stat={};
+const caps=rooms.map(e=>e.querySelector('.frame .cap'));
+/* a run of reading sections sits between two shapes */
+const runs=rooms.map((_,i)=>{if(kind[i]!=='read')return null;let a=i,b=i;while(kind[a-1]==='read')a--;while(kind[b+1]==='read')b++;const f=k=>rooms[k]&&kind[k]==='scene'?+rooms[k].dataset.s:-1;return{a,b,prev:f(a-1),next:f(b+1)}});
+const HERO=+rooms[0].dataset.s,prefer=/swiftshader|llvmpipe|basic render/i.test(eng?.name||'')?4:matchMedia('(pointer:coarse)').matches?2:/apple|intel|uhd|iris/i.test(eng?.name||'')?1:0;
+const QL=[{d:2,ms:4,taps:14,steps:78,na:65536,st:12},{d:1.5,ms:4,taps:12,steps:58,na:52000,st:8},{d:1.15,ms:4,taps:10,steps:42,na:36000,st:5},{d:.9,ms:2,taps:6,steps:28,na:18000,st:2},{d:.65,ms:0,taps:0,steps:16,na:5000,st:0}];
+let T0=0,last=0,raf=0,play=!still,q=prefer,slow=0,mx=0,birth=still?1:0,settle=0,warmed=false,S=null,seenMap=false,odd=0,lastY=-1,px=0,py=0,ptr=[0,0];
+if(matchMedia('(hover:hover)').matches&&!still)addEventListener('pointermove',e=>{ptr=[e.clientX/innerWidth*2-1,e.clientY/innerHeight*2-1]},{passive:true});
+const inv=X=>{const s=X[0]*X[0]+X[1]*X[1]+X[2]*X[2],r=[X[0],X[4],X[8],0,X[1],X[5],X[9],0,X[2],X[6],X[10],0,0,0,0,1].map(v=>v/s);r[15]=1;for(let j=0;j<3;j++)r[12+j]=-(r[j]*X[12]+r[4+j]*X[13]+r[8+j]*X[14]);return new Float32Array(r)};
+function frame(now){
+  raf=0;const vh=eng.cv.clientHeight,vw=eng.cv.clientWidth,ms=last?now-last:16;last=now;const dt=Math.min(.05,ms/1000);if(play)T0+=dt;
+  const tm=T0,wide=vw>1020,nar=vw<=720,rc=rooms.map(e=>e.getBoundingClientRect()),mid=vh*.5,eas=k=>play?1-Math.exp(-dt*k):1;
+  let i=rc.findIndex(r=>r.bottom>mid);if(i<0)i=rooms.length-1;
+  let rv=rc[rc.length-1].bottom<vh?1-Math.max(0,rc[rc.length-1].bottom)/vh:0;rc.forEach((r,k)=>{if(kind[k]==='read')rv+=Math.max(0,Math.min(vh,r.bottom)-Math.max(0,r.top))/vh});
+  const r=rc[i],run=runs[i],mr=MR<0?null:rc[MR],onMap=!!mr&&mr.top<vh&&mr.bottom>0;
+  if(typeof wind==='function')wind(dt,onMap);
+  /* the thread of forty steps takes over from the first shape */
+  if(onMap){const k=still?(mr.top<vh*.5?1:0):cl(1-mr.top/(vh*.92));mx=play&&seenMap?mx+(k-mx)*eas(4.2):k;if(Math.abs(k-mx)<.0015)mx=k}else mx=0;seenMap=onMap||rc[0].bottom>0;
+  /* what the camera should be looking at */
+  let id,p,f,g=0;const cr=caps.map(e=>e&&e.getBoundingClientRect()).filter(b=>b&&b.bottom>0&&b.top<vh),live=cr.length?Math.min(...cr.map(b=>b.top)):vh,vis=cr.length?Math.max(...cr.map(b=>sm(0,.25*vh,b.bottom))):0;
+  if(kind[i]==='scene'){id=+rooms[i].dataset.s;p=i?cl(-r.top/Math.max(1,r.height-vh),-.4,1.4):-r.top/vh;f=i?SC[id].f(p):1}
+  else if(run){g=cl((mid-rc[run.a].top)/(rc[run.b].bottom-rc[run.a].top));const old=run.prev>=0&&(g<.62||run.next<0);id=old?run.prev:run.next;p=old?1.36+g*.9:-.36-(1-g)*.9;f=run.prev<0?sm(.03,.12,g)*(1-sm(.7,.9,g)):run.next<0?1:old?1-sm(.42,.6,g):0}
+  if(!run&&kind[i]==='map'||onMap&&mx>0){id=HERO;p=1;f=1}
+  if(still)f=1;const c=SC[id],rd=sm(.08,.55,rv),cap=caps[i],ct=!wide&&cap?cap.offsetTop:vh*(nar?.58:.68),room=Math.max(0,ct-62),rad=wide?Math.min(vh*.41,vw*.24):Math.max(vh*.13,Math.min(vh*(nar?.235:.27),vw*.42,room*.49)),sd=i%4<2?1:-1;
+  const cx=wide?vw*.205:0,cy=wide?0:vh/2-(62+Math.max(ct,62+rad*2))/2,to=[mix(cx,wide?vw*.24*sd:0,rd),mix(cy,(.5-g)*vh*.24,rd),rad*(c.k||1)/c.r*mix(1,1.45,rd)];
+  if(!S)S={id,f:0,c:to,rd,y:0};if(typeof lead==='function')lead(id,p);
+  if(S.id!==id){if(S.f<.03||mx>0||still||!play){S.id=id;S.f=mx>0||still||!play?f:0}else f=0}
+  if(i===0&&S.id===HERO&&birth<1&&mx===0){birth=play?Math.min(1,birth+dt/5.4):1;S.f=play?1-(1-birth)**1.8:1}else{if(tm>1||!play)birth=1;S.f+=(f-S.f)*eas(f<S.f?5:3.6);if(Math.abs(f-S.f)<.002)S.f=f}
+  S.c=S.c.map((v,j)=>v+(to[j]-v)*eas(3.4));S.rd+=(rd-S.rd)*eas(7);if(Math.abs(rd-S.rd)<.003)S.rd=rd;px+=((play?ptr[0]:0)-px)*eas(1.8);py+=((play?ptr[1]:0)-py)*eas(1.8);
+  /* out of focus and nothing scrolling: half the frames are enough */
+  const y=scrollY,skip=play&&S.rd>.98&&y===lastY&&!settle&&(odd^=1);lastY=y;
+  if(play&&warmed&&ms<1500){slow=ms>27?slow+(ms>120?5:1):Math.max(0,slow-.5);if(slow>22&&q<QL.length-1){q++;slow=0}else if(slow>60&&ms>70){slow=0;$('#motion').click()}}
+  stat.f=(stat.f||0)+1;stat.q=q;stat.ms=mix(stat.ms||ms,ms,.05);stat.id=S.id;stat.fr=S.f;stat.rd=S.rd;
+  if(!skip){
+    const C=SC[S.id],P=S.id===id?p:1.4,Q=QL[q],fr=S.f;let cen=[S.c[0],S.c[1],0],size=S.c[2],R0=rad,XB=null;const X0=pose(C.y(still?.5:P,tm)+px*.10,C.x(still?.6:P,tm)+py*.07,C.z(P,tm),size,cen);let X=X0;
+    const part=new Float32Array(32),apart=C.part?C.part(part,still?.8:P,tm,sm(.75,1,fr)):0;
+    if(mx>0){const w=sm(.05,.95,mx),sr=map.getBoundingClientRect(),mc=[sr.left+sr.width/2-vw/2,-(sr.top+sr.height/2-vh/2),0];XB=new Float32Array([1,0,0,0,0,1,0,0,0,0,1,0,mc[0],mc[1],0,1]);cen=cen.map((v,j)=>mix(v,mc[j]+(j===0&&wide?vw*.14:0),w));R0=mix(rad,Math.max(lay.W*(wide?.36:.55),lay.H*.55),w);
+      nums.style.opacity=$('#heads').style.opacity=sm(.8,1,mx);nums.style.visibility=mx<.8?'hidden':''}
+    const E=vh/2/Math.tan(.21),eye=[0,0,E],n=E*.2,fa=E*4,VP=mul(new Float32Array([E/(vw/2),0,0,0,0,E/(vh/2),0,0,0,0,(fa+n)/(n-fa),-1,0,0,2*fa*n/(n-fa),0]),new Float32Array([1,0,0,0,0,1,0,0,0,0,1,0,0,0,-E,1]));
+    /* the key light, up and to the left */
+    const Lk=V3.n([-.50,.72,.52]),lx=V3.n(V3.x([0,1,0],Lk)),ly=V3.x(Lk,lx),lr=Math.max(R0,rad*size*C.r/rad/(C.k||1))*1.55,LV=new Float32Array([lx[0],ly[0],Lk[0],0,lx[1],ly[1],Lk[1],0,lx[2],ly[2],Lk[2],0,-V3.d(lx,cen),-V3.d(ly,cen),-V3.d(Lk,cen),1]),LP=mul(new Float32Array([1/lr,0,0,0,0,1/lr,0,0,0,0,-1/(lr*2),0,0,0,0,1]),LV);
+    const want=Math.min(devicePixelRatio||1,Q.d)*(q===0&&(devicePixelRatio||1)<1.3?1.25:1),dpr=Math.min(want,2700/Math.max(vw,vh)),thread=mx>=1,open=1-sm(0,.28,mx),glass=sm(.55,1,fr)*open*(1-apart);
+    eng.draw({SA:thread?1:S.id,SB:1,XA:thread?XB:X,XB:XB||X,XI:inv(X0),mixk:thread?0:mx,FA:thread?[1,.5,1,0]:[fr,C.sp||.6,rad*.92*mix(1,1.3,S.rd),C.hide||0],CA:cen,T:tm,part,VP,LP,eye,Lk,Rp:R0,hv:[vw/2,vh/2],vol:S.id,amt:glass,iso:mix(1.5,ISO,glass),aoK:.62*glass,emi:mix(.5,.24,glass)+mx*.45,
+      steps:Math.round(Q.steps*mix(1,.6,S.rd)),taps:Q.taps,ms:Q.ms,NA:Q.na,dust:thread?0:Q.na+(mx>0?0:Q.st*46*SP),show:open,ka:mix(1.15,.12,sm(.5,1,fr))*cl((rad/320)**1.4,.16,1),kb:mix(.62,.5,S.rd)*(birth<1?sm(.05,.7,birth):1)*cl((Math.min(vw,vh)/860)**1.2,.26,1),
+      fogk:mix(1,.42,mx),ap:mx>0?0:2.3,read:S.rd,bl:.20*(1-mx*.3),expo:1.12,sun:[.5+cen[0]/vw-(wide?.20:.32),.98],mask:mx>0?[0,0,1,0]:wide?[.92*Math.max(1-S.rd,vis),.40,.64,0]:[.95*vis,(live-52)/vh,(live-4)/vh,1],dpr,w:Math.max(2,Math.round(vw*dpr)),h:Math.max(2,Math.round(vh*dpr))});
+    stat.n=(stat.n||0)+1}
+  if(play||settle-->0)go()}
+const go=()=>{if(!raf&&eng&&!document.hidden)raf=requestAnimationFrame(frame)};
+function start(){
+  if(!eng){document.body.classList.add('nogl');return}
+  eng.need(HERO);addEventListener('scroll',go,{passive:true});addEventListener('resize',()=>{settle=3;go()});document.addEventListener('visibilitychange',()=>{last=0;go()});
+  eng.cv.addEventListener('webglcontextlost',e=>{e.preventDefault();play=false;document.body.classList.add('nogl')});
+  const mb=$('#motion'),lab=()=>{document.body.classList.toggle('held',!play);mb.innerHTML=`<svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="${play?'M5 3h4v14H5zM11 3h4v14h-4z':'M5 2.500 17 10 5 17.500z'}"/></svg><span>${play?'Pause motion':'Play motion'}</span>`};lab();mb.onclick=()=>{play=!play;last=0;settle=30;lab();go()};
+  const left=[...new Set(rooms.map(e=>e.dataset.s).filter(Boolean).map(Number))].filter(s=>s!==HERO),warm=()=>{if(left.length){eng.need(left.shift());setTimeout(warm,140)}else warmed=true};setTimeout(warm,900);go()}
+/* numbers, charts and pictures start when you reach them */
+const seen=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');seen.unobserve(e.target)}}),{threshold:.25});$$('.watch,#chart,#grid,.share,.mix,.stage').forEach(e=>seen.observe(e));
+const SC={
+  3:{r:39,f:()=>1,y:(p,t)=>.3+Math.sin(t*.12)*.24+p*.6,x:p=>.1+p*.35,z:()=>0,part:(a,p,t,on)=>{/* right ones go through the middle; wrong ones come close and are turned away */
+    for(let k=0;k<3;k++){const z=(k/3+t*.05+.2)%1;a.set([0,mix(46,-46,z),0,1-on*sm(0,.1,z)*sm(1,.9,z)],4+k*4);
+      const w=(k/3+1/6+t*.05+.2)%1,u=w*2-1,e=u*u*u*.62+u*.38,d=k%2?-1:1;a.set([d*34*e,29+20*e*e,(k-1)*9*e*e,1-on*sm(0,.16,w)*sm(1,.84,w)],16+k*4)}return 0}},
+  2:{r:42,f:p=>sm(-.25,.10,p),y:(p,t)=>t*.12+p*3.2,x:p=>.42+p*.25,z:()=>.1},
+  0:{r:27,f:p=>.16+.36*sm(-.2,1,p),y:(p,t)=>.5+t*.09+p*.7,x:()=>.16,z:()=>-.2}
+};
+/* light up one step of the ring at a time */
+const ring=$$('#ring li'),long=$('.scene.long');let step=-1;const lit=k=>{if(k===step)return;step=k;ring.forEach((l,i)=>l.classList.toggle('on',i===k||k===-9))};
+const count=()=>{if(still||!eng||document.body.classList.contains('nogl')){lit(-9);return}const r=long.getBoundingClientRect();lit(cl(Math.floor(-r.top/Math.max(1,r.height-innerHeight)*6.2),0,5))};
+addEventListener('scroll',count,{passive:true});addEventListener('resize',count);
+start();count();
+}
+</script>
+</body>
+</html>

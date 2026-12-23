@@ -1,0 +1,52 @@
+
+/* one dark room for the whole page */
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;--page:#050a18;--sun:rgba(16,28,64,.55);--sky:transparent;--rose:transparent;--mint:rgba(14,44,70,.5);--lilac:transparent;--peach:transparent;--ink:#f3f7ff;--soft:#c0cdea;--plate:#0b1430;--line:rgba(176,204,255,.24);--hot:#ffae7d;--go:#8fdcff;--blue:#8fbcff;--glass:rgba(11,20,48,.66)}
+body{background:var(--page)}
+section{background:none;padding:15svh 24px 17svh}
+section[style]{--g:transparent}
+footer{background:none}
+.scene{height:260svh}
+.scene.hero{height:170svh}
+#map{padding:0}
+.scene:not(.hero)::before,.scene:not(.hero)::after,#map::after{content:none}
+nav.top{background:rgba(5,10,24,.62);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border-color:rgba(176,204,255,.14)}
+.cap h1{font-size:clamp(46px,6.5vw,116px);font-weight:600;line-height:.95;letter-spacing:-.045em}
+.hero .cap{width:min(860px,54vw)}
+.hero .cap h1{background:linear-gradient(100deg,#fff 30%,#a9d4ff 62%,#ffb98e 96%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+.hero .cap p{max-width:33em}
+.cap h2{font-size:clamp(38px,4.8vw,80px);font-weight:600;line-height:.98;letter-spacing:-.04em}
+.cap{width:min(520px,40vw)}
+.cap p{color:#d3def6;font-size:20px}
+.btn,.pick button,.quiz button{min-height:46px}
+.in>h2{font-size:clamp(38px,5.2vw,84px);font-weight:600;letter-spacing:-.042em;line-height:.98;max-width:14em;margin-bottom:28px}
+.in>.lead{font-size:clamp(20px,1.75vw,26px);line-height:1.42;max-width:44em;color:#e2eaff}
+.panel,.plain,#market .plain,.calc,#market .calc,.game,.near,.msg{background:var(--glass);border:1px solid rgba(176,204,255,.17);box-shadow:0 30px 80px -30px rgba(0,4,20,.8),inset 0 1px 0 rgba(220,235,255,.12)}
+#map .panel{background:rgba(9,17,42,.84)}
+.f input,.f select,textarea,.pick button{background:rgba(6,12,32,.72)}
+.jobs>li::before{background:linear-gradient(160deg,#ffd0ae,#ff7a33);-webkit-background-clip:text;background-clip:text;color:transparent;font-size:84px}
+.nogl section{background:none}
+.nogl .scene,.nogl #map{background:none}
+.nogl .panel,.nogl .plain{background:var(--plate)}
+
+/* everything arrives as you scroll to it, and leaves the same way */
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
+  @keyframes come{from{opacity:0;transform:translateY(70px) scale(.97);filter:blur(10px)}}
+  @keyframes row{from{opacity:0;transform:translateX(-46px)}}
+  @keyframes away{to{opacity:0;transform:translateY(-60px);filter:blur(8px)}}
+  body:not(.held,.nogl) .in>:is(h2,h3,p,ul,ol,.near,.calc,.game,.two,.deck,.asks,.pick,.share,.msg,.jobs,.lab,.nums,.btns,.cols,svg,.box>div,.say){animation:come linear both;animation-timeline:view();animation-range:entry 0% entry min(100%,230px)}
+  body:not(.held,.nogl) :is(tbody tr,.plist>li,.quiz>li,.log>li,.faq,.src>li,.box>div,.jobs>li){animation:row linear both;animation-timeline:view();animation-range:entry 0% entry min(100%,150px)}
+  body:not(.held,.nogl) .scene.hero .cap{animation:away linear both;animation-timeline:scroll(root);animation-range:35svh 88svh}
+}
+  .watch.seen .count{transition:none}
+  body:not(.held) #chart path[stroke-width="5"]{clip-path:inset(-20px 100% -20px -10px)}
+  body:not(.held) #chart.seen path[stroke-width="5"]{animation:draw 2.4s cubic-bezier(.3,.1,.2,1) forwards}
+  body:not(.held) #chart:not(.seen) :is(circle,tspan){opacity:0}
+  body:not(.held) #chart.seen :is(circle){animation:pop .5s 1.9s backwards}
+  @keyframes draw{to{clip-path:inset(-20px -20px -20px -10px)}}
+  @keyframes pop{from{opacity:0}}
+  body:not(.held) .hero h1{animation:rise 1.5s cubic-bezier(.16,.8,.2,1) backwards}
+  body:not(.held) .hero .cap p{animation:rise 1.5s .35s cubic-bezier(.16,.8,.2,1) backwards}
+  @keyframes rise{from{opacity:0;transform:translateY(46px);filter:blur(14px)}}
+}
+@media(max-width:1020px){.cap,.hero .cap{width:min(620px,100%)}}
+@media(max-width:720px){section{padding:11svh 18px 13svh}.scene{height:220svh}.scene.hero{height:150svh}#map{padding:0}.cap h1{font-size:clamp(40px,12vw,56px)}.cap h2{font-size:clamp(33px,9.4vw,44px)}.cap p{font-size:17px}.in>h2{font-size:clamp(35px,10vw,46px)}}

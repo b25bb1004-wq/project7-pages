@@ -1,0 +1,157 @@
+<body>
+<a class="skip" href="#box">Skip to what is in the box</a>
+<canvas id="gl" aria-hidden="true"></canvas>
+<nav class="top" aria-label="Sections"><ul>
+<li><a href="#top">The idea</a></li><li><a href="#box">In the box</a></li><li><a href="#try">Run one</a></li><li><a href="#thirty">First thirty</a></li><li><a href="#factory">The factory</a></li><li><a href="#buyers">Buyers</a></li><li><a href="#order">What comes when</a></li><li><a href="#decided">Decided</a></li><li><a href="#say">Say it</a></li>
+</ul><button type="button" id="motion">Pause motion</button></nav>
+
+<main>
+<section class="scene hero" data-s="3" id="top" style="--g:var(--sun)"><div class="frame"><div class="cap">
+  <h1>Practice tasks for biology AI</h1>
+  <p>An AI gets better by trying a task and getting a mark. We make the task, the marker that checks the real result, and a record of every trick that fooled it.</p>
+  <p>This gate sits in the skin of a cell. It lets about ten thousand potassium ions through for each sodium ion. Our marker has the same job: right answers pass, the rest are turned away.</p>
+  <p class="pdb">Real structure: a potassium channel, <a href="https://www.rcsb.org/structure/1BL8" target="_blank" rel="noopener">1BL8</a></p>
+</div></div></section>
+
+<section id="box">
+<div class="in">
+  <h2>What a customer opens</h2>
+  <p class="lead">Picture a folder. One folder is one practice task, and it always holds the same three things.</p>
+  <div class="box">
+    <div style="--c:var(--blue)"><div><h3>The task</h3><p>A question a biologist would really ask, the data to answer it, and a closed computer to work on. The AI can write and run code in there. It has no internet, so it can't look the answer up.</p></div>
+      <ul><li><b>question.md</b><span>what the AI reads first</span></li><li><b>counts.csv</b><span>the data it works on</span></li><li><b>room/</b><span>the closed computer</span></li></ul></div>
+    <div style="--c:var(--go)"><div><h3>The marker</h3><p>A program that checks the result itself, not how good the answer sounds. It accepts any correct method. When it has no way to check something, it says "cannot verify" and gives no marks.</p></div>
+      <ul><li><b>marker.py</b><span>gives the mark</span></li><li><b>hidden/</b><span>the true answer and spare data, kept outside the room</span></li></ul></div>
+    <div style="--c:var(--hot)"><div><h3>The cheat record</h3><p>Every way we found to get marks without doing the work, and how we closed each one. This is the part a customer can't easily make alone, and the part that lets them trust the other two.</p></div>
+      <ul><li><b>cheats.md</b><span>each trick, its fix, and a test that keeps it shut</span></li></ul></div>
+  </div>
+  <p class="muted">You decided on the three parts. The file names are my sketch, to make them easier to picture.</p>
+</div>
+</section>
+
+<section id="try" style="--g:var(--sky)">
+<div class="in">
+  <h2>Run one now</h2>
+  <p class="lead">"Here are gene counts from six samples. Three were given a drug. Which genes really changed?"</p>
+  <p>This small task runs in your browser, and every mark below is worked out as you watch. Each column is one gene. Orange means more of it than usual, blue means less. We made the table and changed eight genes on purpose, so we know the true answer.</p>
+  <svg id="grid" role="img" aria-label="Forty genes in six samples"></svg>
+  <p id="look"></p>
+  <div class="btns" style="margin-top:4px"><button type="button" class="btn" id="fresh">Make a new table</button></div>
+  <div class="lab">
+    <div><h3>Six programs hand in their work</h3><div id="runs"></div><p id="why" aria-live="polite"></p></div>
+    <div><h3>How good is the marker?</h3><p class="verdict" id="wrong" aria-live="polite"></p>
+      <p>The first marker anyone writes looks fine and is full of holes. Finding them is most of our work.</p>
+      <div class="btns" style="margin:0 0 20px"><button type="button" class="btn main" id="hole">Find the next hole</button></div>
+      <h3 style="font-size:18px">Cheat record</h3><ol id="rec"></ol></div>
+  </div>
+  <div class="nums"><div><b id="n1"></b><span>cheats that got full marks</span></div><div><b id="n2"></b><span>correct lists marked as wrong</span></div><div><b id="n3"></b><span>unprovable claims let through</span></div></div>
+  <p style="margin-top:22px">These three numbers go on every set of tasks we sell, along with how many minutes a person spent on each task. They are how we show that the marks mean something.</p>
+  <p class="muted small">A toy with forty genes and clean data. Real tables have thousands of genes and more noise, and we haven't built the real tasks yet.</p>
+</div>
+</section>
+
+<section id="thirty">
+<div class="in">
+  <h2>The first thirty tasks</h2>
+  <p class="lead">Made by hand, on a computer, from public data. No lab work, and nothing that could help someone cause harm.</p>
+  <table class="stack kinds"><thead><tr><th>Kind of task</th><th>Six each</th><th>What the AI is asked</th><th>How the marker knows</th><th>The cheat to expect</th></tr></thead><tbody>
+  <tr><td>Read a table</td><td data-b></td><td>"Which genes changed with the drug?"</td><td>We planted the changes ourselves.</td><td>Naming every gene.</td></tr>
+  <tr><td>Find the mistake</td><td data-b></td><td>"This analysis has one error. Where is it?"</td><td>We put the error in, so we know the line.</td><td>Listing every step as a possible error.</td></tr>
+  <tr><td>Redo a figure</td><td data-b></td><td>"Rebuild this chart from the public data."</td><td>The numbers must land within a range we set first.</td><td>Copying the numbers out of the paper.</td></tr>
+  <tr><td>Choose the test</td><td data-b></td><td>"Which statistical test fits here, and what does it say?"</td><td>We know how the data was made, and every valid test counts.</td><td>Giving the most common test every time.</td></tr>
+  <tr><td>Clean the data</td><td data-b></td><td>"This file is a mess. Fix it."</td><td>We kept a clean copy to compare with.</td><td>Deleting every difficult row.</td></tr>
+  </tbody></table>
+  <p>Before the stress test starts, we write down how often the marker may be fooled. If it does worse than that, the tasks don't ship.</p>
+  <p class="muted">Thirty is agreed in the plan. The five kinds are my draft, and six of each is a guess. Your first ten calls should change this list, because the best tasks are ones a customer's AI has already failed.</p>
+</div>
+</section>
+
+<section class="scene long" data-s="2" id="factory" style="--g:var(--sun)"><div class="frame"><div class="cap"><h2>How thirty becomes two hundred</h2>
+  <ol id="ring">
+  <li><b>People write the first ones</b><span>Someone who knows biology makes each task by hand.</span></li>
+  <li><b>An AI writes more</b><span>It keeps the shape of the good ones and changes the data and the question.</span></li>
+  <li><b>A second AI attacks them</b><span>Its only job is to get full marks without doing the work.</span></li>
+  <li><b>We block our own answer</b><span>Then we collect every other answer that passes, and see which are truly right.</span></li>
+  <li><b>People settle the arguments</b><span>They read only the cases where the marker and the answers disagree.</span></li>
+  <li><b>We lock it</b><span>The cheat record goes out with the task. The hardest tasks stay private.</span></li>
+  </ol>
+  <p class="pdb">The ring turns to help make a cell's fuel. Real structure, from a bacterium, <a href="https://www.rcsb.org/structure/1YCE" target="_blank" rel="noopener">1YCE</a></p>
+</div></div></section>
+
+<section id="buyers" style="--g:var(--peach)">
+<div class="in">
+  <h2>Who buys it, and what they do with it</h2>
+  <p class="lead">Teams that train or choose AI for biology. They already have models. What they lack is practice they can trust.</p>
+  <table class="stack"><thead><tr><th>Buyer</th><th>What goes wrong today</th><th>What they do with ours</th></tr></thead><tbody>
+  <tr><td>AI labs</td><td>The model finds a shortcut, the score goes up, and the skill doesn't.</td><td>Let the model practise on our tasks thousands of times, and learn from the marks.</td></tr>
+  <tr><td>Companies that sell tasks to labs</td><td>The lab finds a hole in their marking before they do.</td><td>Have us attack their marker first, and get the cheat record back.</td></tr>
+  <tr><td>Biotech firms using AI</td><td>Every tool claims to be good, and the scores come from the seller.</td><td>Run each tool on tasks like their own, and see which one really does the work.</td></tr>
+  </tbody></table>
+  <div class="cols">
+    <div><h3>Why not only make an exam?</h3><p>Others already publish good biology exams, and a new one gets old fast. An exam shows the problem once. Practice tasks fix it, and they get used every day. One supplier told <a href="https://epoch.ai/gradient-updates/state-of-rl-envs" target="_blank" rel="noopener">Epoch AI</a> it gets 10 to 20 times more requests for practice than for exams.</p></div>
+    <div><h3>Why would they pick us?</h3><p>Not because we do biology tasks. Better funded companies do that too. They would pick us because we show the cheat record and the three numbers. That is still a guess, and nobody outside the team has been asked. The ten calls are there to test it.</p></div>
+  </div>
+</div>
+</section>
+
+<section class="scene" data-s="0" id="later" style="--g:var(--sun)"><div class="frame"><div class="cap"><h2>The part that hasn't settled</h2>
+  <p>Later we want a world model: an AI that predicts what a cell will do when you change something, so other AIs can practise on it without a lab.</p>
+  <p>It needs real lab results that we have written permission to use. We have none yet, so this part stays loose.</p>
+  <p class="pdb">Blue has found its place. Orange is still moving. Real structure: a glowing protein from a jellyfish, <a href="https://www.rcsb.org/structure/1EMA" target="_blank" rel="noopener">1EMA</a></p>
+</div></div></section>
+
+<section id="order">
+<div class="in">
+  <h2>What comes when</h2>
+  <p class="lead">One company, four stages. Each one waits for something real before it starts.</p>
+  <table class="stack"><thead><tr><th>Stage</th><th>In plain words</th><th>It starts when</th><th>We stop if</th></tr></thead><tbody>
+  <tr><td>The test</td><td>A few tasks that show where the best models fail. This is our proof, and it uses the same tasks we sell later.</td><td>Ten calls are done, and two people have named a price and who pays.</td><td>Nobody names a price.</td></tr>
+  <tr><td>Practice tasks</td><td>The product. Thirty by hand, then two hundred with the factory.</td><td>The marker survives the stress test on the first thirty.</td><td>No outside team uses them or pays.</td></tr>
+  <tr><td>The world model</td><td>An AI that predicts what a cell will do.</td><td>We have real lab results and written rights to use them.</td><td>It can't beat a plain average on results it has never seen.</td></tr>
+  <tr><td>The platform</td><td>Other people add markers of their own.</td><td>One outside team already relies on ours.</td><td>Nobody asks for it.</td></tr>
+  </tbody></table>
+  <p>The plain average is a harder rival than it sounds. In <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12328236/" target="_blank" rel="noopener">a 2025 study in Nature Methods</a>, deep learning models did not beat simple baselines at predicting what happens when genes are changed.</p>
+</div>
+</section>
+
+<section id="decided" style="--g:var(--lilac)">
+<div class="in">
+  <h2>What is decided, and what is still yours to decide</h2>
+  <div class="cols">
+    <div><h3>Decided</h3><ul class="log">
+      <li><b>We make practice tasks for AI</b><small>Chosen over collecting real-world sensor data, 16 December 2026</small></li>
+      <li><b>One company, with practice tasks first and the world model second</b><small>22 December 2026</small></li>
+      <li><b>Biology first</b><small>22 December 2026. This week you narrowed it to work done on a computer.</small></li>
+      <li><b>The marker checks the real result and knows when an answer is wrong</b><small>Your words for "a grader that can't be gamed", 22 December 2026</small></li>
+      <li><b>People start the tasks, an AI makes more, people check, and a second AI attacks</b><small>22 December 2026</small></li>
+      <li><b>Find people who train AI, learn where it breaks, make the test, then the practice tasks</b><small>22 December 2026</small></li>
+      <li><b>Working name: Project 7</b><small>22 December 2026</small></li>
+      <li><b>Put aside for now</b><small>A simulated cell, audio, energy, law and code marking</small></li>
+    </ul></div>
+    <div><h3>Still open, with what I would pick</h3><ul class="log">
+      <li><b>What do we lead with, the practice tasks or the test?</b>The practice tasks and their cheat record. The test is the proof.</li>
+      <li><b>What do we sell first?</b>A two-week check of someone else's marking. It is quicker to sell, and it fills our cheat record.</li>
+      <li><b>Is biology safety a rule or the mission?</b>A rule today. As a mission it needs its own product and its own buyer.</li>
+      <li><b>Who are the first ten people, and who writes to them?</b>You write, from your own account, starting with people you can already reach.</li>
+      <li><b>What does it cost?</b>Don't guess. Ask what they paid for the last thing like it.</li>
+      <li><b>Must a world model beat a plain average on hidden results before any AI practises in it?</b>Yes. Otherwise the AI learns our model's mistakes.</li>
+    </ul></div>
+  </div>
+</div>
+</section>
+
+<section id="say">
+<div class="in">
+  <h2>Say it out loud</h2>
+  <p class="lead">If you can say these without looking, you have the picture.</p>
+  <div class="say"><b>In one breath</b><p id="s1">We make practice tasks for AI in biology, and we show that the marks are real.</p><button type="button" class="btn" data-c="s1">Copy</button></div>
+  <div class="say"><b>To a cousin</b><p id="s2">AI learns like a student doing past papers. If the marking is careless, it learns to cheat. We write the papers for biology and make sure the marking is fair.</p><button type="button" class="btn" data-c="s2">Copy</button></div>
+  <div class="say"><b>To someone who trains AI</b><p id="s3">We are building biology tasks for training, each with a marker we attack ourselves and a list of every trick that worked. When did a score last turn out to be wrong for you?</p><button type="button" class="btn" data-c="s3">Copy</button></div>
+  <h3>What we are not making</h3>
+  <p>A chatbot, a medicine, a lab, or one more public exam. And nothing that would help anyone make a germ or a poison more dangerous. A person reads every task for that before it goes in.</p>
+  <h3>Where we are today</h3>
+  <p>We have a plan, a list of questions for buyers, this toy, and five code tasks we built earlier to learn how cheating works. We have no customers and no biology tasks yet. The next move is three messages to people who train AI.</p>
+  <p><a href="https://claude.ai/artifact/DDJr2Wnr1t8Mf1jbWKwaHE" target="_blank" rel="noopener">Open the forty-step roadmap</a></p>
+</div>
+</section>
+</main>

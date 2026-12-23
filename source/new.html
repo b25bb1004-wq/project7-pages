@@ -1,0 +1,1289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Startup roadmap</title>
+<meta name="claude:search" content="A step by step roadmap for a first-time founder building practice tasks for AI in biology. It covers talking to buyers, building the product, programmes in the US, Europe, India and Asia with their deadlines, the pitch, money, company law, advisors and when to stop. Progress is a thread of forty steps that winds into a helix as they are finished.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&display=swap">
+<style>
+:root{
+  color-scheme:light dark;
+  --sun:light-dark(#e9f1fb,#070d1c);
+  --glow:light-dark(#ffffff,#14306b);
+  --page:light-dark(#f8fafd,#0a101f);
+  --sky:light-dark(#e6effb,#0f1a33);
+  --rose:light-dark(#eeebfa,#141634);
+  --mint:light-dark(#e2f1f7,#0a1e30);
+  --lilac:light-dark(#e9ebfb,#12173a);
+  --peach:light-dark(#fdf0e7,#221a26);
+  --ink:light-dark(#0d1733,#eef3ff);
+  --soft:light-dark(#46536f,#b3c0dc);
+  --plate:light-dark(#ffffff,#0d1530);
+  --line:light-dark(rgba(13,23,51,.14),rgba(190,210,255,.2));
+  --hot:light-dark(#b8410a,#ffab7a);
+  --go:light-dark(#0b5fae,#86d3ff);
+  --blue:light-dark(#0b4bd0,#8db8ff);
+  --bd:#0d1733;
+  --r:14px;
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:68px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:420 17px/1.55 "Mona Sans","Segoe UI",system-ui,sans-serif;}
+::selection{background:#ff8a4c;color:#0d1733}
+h1,h2,h3{line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.015em}
+h1{font-size:clamp(36px,4.1vw,54px);font-weight:560}
+h2{font-size:clamp(30px,3.3vw,44px);font-weight:560;letter-spacing:-.028em;margin-bottom:18px}
+h3{font-size:22px;font-weight:620;margin:40px 0 10px}
+p{margin:0 0 14px;max-width:68ch;text-wrap:pretty}
+a{color:inherit;text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-color:var(--hot)}
+a:hover{color:var(--hot)}
+b,strong{font-weight:700}
+ul,ol{margin:0 0 14px;padding-left:22px;max-width:68ch}
+li{margin:0 0 6px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--page);padding:12px 16px;z-index:20}
+.skip:focus{left:8px;top:8px}
+
+nav.top{position:sticky;top:env(safe-area-inset-top,0);z-index:10;background:var(--page);border-bottom:1px solid var(--line)}
+nav.top ul{display:flex;gap:2px;list-style:none;margin:0 auto;padding:0 16px;max-width:1312px;overflow-x:auto;scrollbar-width:none}
+nav.top ul::-webkit-scrollbar{display:none}
+nav.top li{margin:0;flex:none}
+nav.top a{display:block;padding:14px 11px 12px;text-decoration:none;font-weight:600;font-size:16px;border-bottom:4px solid transparent;color:var(--soft)}
+nav.top a[aria-current]{color:var(--ink);border-color:#ff8a4c}
+
+section{padding:76px 24px 84px;background:var(--g,var(--page))}
+.in{max-width:1120px;margin:0 auto}
+.lead{font-size:20px;line-height:1.48}
+.muted{color:var(--soft)}
+.small{font-size:15px}
+
+/* the protein */
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:-1;display:block}
+.scene,#map{background:none;padding:0;position:relative}
+.scene{height:240svh}
+.scene.hero{height:150svh;margin-top:-59px}
+.scene:not(.hero)::before,.scene:not(.hero)::after,#map::after{content:"";position:absolute;left:0;right:0;pointer-events:none;height:34svh}
+.scene:not(.hero)::before{top:0;background:linear-gradient(var(--from,var(--page)),transparent)}
+.scene:not(.hero)::after,#map::after{bottom:0;background:linear-gradient(transparent,var(--to,var(--page)))}
+#map::after{height:12svh;z-index:-1}
+.frame{position:sticky;top:0;height:100svh;display:flex;align-items:center;padding:70px max(32px,calc((100vw - 1312px)/2)) 20px;pointer-events:none}
+.cap{width:min(440px,36vw);pointer-events:auto;position:relative;z-index:1}
+.hero .cap{width:min(560px,40vw)}
+.cap h1{font-size:clamp(40px,5vw,78px);font-weight:560;font-stretch:100%;line-height:1.02;letter-spacing:-.035em}
+.cap h2{font-size:clamp(32px,3.6vw,54px);font-weight:560;font-stretch:100%;line-height:1.05;letter-spacing:-.03em;margin:0}
+.cap p{font-size:19px;line-height:1.5;margin:20px 0 0;font-weight:420;color:var(--soft)}
+.cap .pdb{font-size:15px;margin-top:14px}
+nav.top{display:flex;align-items:center}
+nav.top ul{flex:1;min-width:0}
+#motion{flex:none;display:flex;gap:8px;align-items:center;min-height:44px;margin:0 12px 0 4px;padding:6px 14px;border-radius:999px;border:0;background:transparent;color:var(--ink);font-weight:560;font-size:15.5px;white-space:nowrap}
+#motion:hover{background:color-mix(in srgb,var(--ink) 8%,transparent)}
+#motion svg{width:16px;height:16px;flex:none}
+#map{display:grid;min-height:max(100svh,760px)}
+#steps,.side{grid-area:1/1;min-width:0}
+#steps{position:relative;isolation:isolate;overflow:hidden}
+.side{position:relative;align-self:center;justify-self:start;width:min(400px,30vw);margin:72px 0 28px max(24px,2.6vw)}
+#beads button{all:unset;box-sizing:border-box;position:absolute;left:0;top:0;width:var(--w,140px);min-height:46px;cursor:pointer;display:flex;gap:7px;align-items:center;padding:4px 7px;border-radius:12px;color:var(--ink);transition:background .25s,color .25s}
+#beads b{font-weight:640;font-size:15px;line-height:1;color:var(--soft);min-width:18px;text-align:right}
+#beads span{font-size:14.5px;font-weight:520;line-height:1.18}
+#beads .done b{color:var(--blue)}
+#beads button:hover{background:color-mix(in srgb,var(--blue) 11%,transparent)}
+#beads [aria-pressed=true]{background:var(--ink);color:var(--plate)}
+#beads [aria-pressed=true]:hover{background:var(--ink)}
+#beads [aria-pressed=true] b{color:inherit}
+#beads button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+#heads span{position:absolute;left:0;top:0;font-size:21px;font-weight:600;letter-spacing:-.02em;white-space:nowrap}
+.prog{margin:0 0 12px;font-size:16.5px;font-weight:520;color:var(--soft)}
+/* no graphics card: a plain list of steps, and short captions */
+.nogl :is(#gl,#motion,#heads,.scene::before,.scene::after){display:none}
+.nogl .scene{height:auto;background:var(--g)}
+.nogl .frame{position:static;height:auto;padding-block:64px}
+.nogl #map{background:var(--g)}
+.nogl #steps{padding:80px 24px 40px calc(min(400px,30vw) + 80px)}
+.nogl #beads{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
+.nogl #beads button{position:static;transform:none!important;width:auto;min-height:48px;padding:8px 14px;background:var(--plate)}
+.nogl #beads [aria-pressed=true]{background:var(--ink)}
+.nogl #beads button.done{box-shadow:inset 0 0 0 2px var(--blue)}
+
+.panel{background:var(--plate);border-radius:18px;padding:22px 24px 20px}
+.panel h2{font-size:27px;margin:0 0 4px}
+.panel .meta{color:var(--soft);font-size:15px;margin-bottom:12px}
+.panel ol{padding-left:20px;margin-bottom:12px}
+.panel p{margin-bottom:12px}
+.note{border-radius:10px;padding:12px 14px;margin:0 0 14px;color:#0d1733;font-size:16px;line-height:1.42}
+.note.trap{background:#ffd9c2}
+.note.short{background:#cfe0ff}
+.note.have{background:#cdeef8}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.btn{border:2px solid var(--ink);background:transparent;border-radius:999px;padding:9px 18px;min-height:44px;font-weight:680;line-height:1.2}
+.btn:hover{background:color-mix(in srgb,var(--ink) 11%,transparent)}
+.btn.main{background:var(--ink);color:var(--plate)}
+.btn.main:hover{background:color-mix(in srgb,var(--ink) 84%,var(--hot))}
+.btn[disabled]{opacity:.4;cursor:default}
+
+/* do first */
+.jobs{list-style:none;padding:0;margin:26px 0 0;max-width:none;counter-reset:j;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px}
+.jobs>li{counter-increment:j;margin:0}
+.jobs h3{margin:0 0 8px;font-size:23px}
+.jobs>li::before{content:counter(j);display:block;font-weight:800;font-stretch:125%;font-size:64px;line-height:.9;color:var(--hot);margin-bottom:12px}
+.near{margin:40px 0 0;background:var(--sun);border-radius:18px;padding:22px 26px 14px}
+.near h3{margin:0 0 8px}
+.near ul{list-style:none;padding:0;margin:0;max-width:none}
+.near li{display:grid;grid-template-columns:150px 1fr;gap:4px 20px;padding:12px 0;border-top:1px solid var(--line);margin:0}
+.near b.d{font-stretch:108%;font-weight:760;font-size:19px}
+
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 52px;align-items:start}
+.plain{background:var(--plate);border-radius:18px;padding:22px 24px}
+.plain h3:first-child{margin-top:0}
+
+#market .plain{background:var(--sun)}
+#market .calc{background:var(--mint)}
+
+/* game */
+.game{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:26px 40px;background:var(--plate);border-radius:18px;padding:26px;margin:28px 0 12px}
+.sw{display:grid;grid-template-columns:52px 1fr;gap:2px 14px;align-items:start;padding:12px 0;border-top:1px solid var(--line);cursor:pointer}
+.sw:first-of-type{border-top:0}
+.sw input{appearance:none;width:52px;height:30px;border-radius:99px;background:var(--line);margin:0;position:relative;cursor:pointer;transition:background .2s}
+.sw input::after{content:"";position:absolute;left:4px;top:4px;width:22px;height:22px;border-radius:50%;background:var(--plate);box-shadow:0 1px 3px rgba(0,0,0,.35);transition:transform .2s}
+.sw input:checked{background:var(--go)}
+.sw input:checked::after{transform:translateX(22px)}
+.sw b{display:block;line-height:1.3}
+.sw span{color:var(--soft);font-size:15.5px;line-height:1.4;display:block}
+.game svg{width:100%;height:auto;display:block}
+.verdict{font-size:20px;font-weight:640;line-height:1.35;margin:10px 0 0}
+.mix{display:flex;height:34px;border-radius:8px;overflow:hidden;margin:16px 0 8px}
+.mix i{display:block;transition:flex-basis .35s}
+.mixkey{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px}
+.mixkey i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px}
+
+/* tables */
+table{width:100%;border-collapse:collapse;margin:18px 0 10px;font-size:16.5px;line-height:1.42}
+th{text-align:left;font-weight:700;padding:10px 16px 10px 0;border-bottom:2px solid var(--ink);vertical-align:bottom}
+td{padding:14px 18px 14px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:680}
+td p{margin:0}
+
+/* fields */
+.fields{display:grid;gap:14px}
+.f{display:grid;gap:5px}
+.f label{font-weight:640;font-size:16px;line-height:1.3}
+.f input,.f select,textarea{width:100%;min-height:46px;padding:9px 13px;border:2px solid var(--line);border-radius:10px;background:var(--plate);font-size:17px}
+.f input:focus,.f select:focus,textarea:focus{outline:3px solid var(--blue);outline-offset:0;border-color:transparent}
+textarea{min-height:104px;resize:vertical;line-height:1.45;display:block}
+.out{font-size:21px;line-height:1.38;font-weight:560}
+.out b{font-weight:780}
+.calc{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:24px 40px;background:var(--plate);border-radius:18px;padding:26px;margin:18px 0}
+
+/* choices */
+.pick{display:flex;flex-wrap:wrap;gap:8px}
+.pick button{border:2px solid var(--line);background:var(--plate);border-radius:999px;min-height:44px;padding:7px 17px;font-weight:620;line-height:1.2}
+.pick button:hover{border-color:var(--ink)}
+.pick button[aria-pressed=true]{background:var(--ink);color:var(--plate);border-color:var(--ink)}
+.asks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 34px;margin:22px 0}
+.asks p{font-weight:680;margin-bottom:9px;line-height:1.3}
+
+/* quiz */
+.quiz{list-style:none;padding:0;margin:18px 0;max-width:none}
+.quiz li{display:grid;grid-template-columns:1fr auto;gap:8px 24px;align-items:center;padding:14px 0;border-top:1px solid var(--line);margin:0}
+.quiz q{font-weight:640;font-size:18px;quotes:"\201C" "\201D"}
+.quiz .why{grid-column:1/-1;margin:0;color:var(--ink);font-size:16.5px}
+.quiz .why b{color:var(--go)}
+.quiz .why.no b{color:var(--hot)}
+
+.calls{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;margin:14px 0}
+.calls button{border:2px solid var(--ink);background:transparent;border-radius:12px;aspect-ratio:1;min-height:44px;padding:0;font-weight:760;font-size:19px;width:100%}
+.calls button.s1{background:#7fc4f2;color:#0d1733}
+.calls button.s2{background:#ff9a63;color:#0d1733}
+
+.msg{white-space:pre-wrap;background:var(--plate);border-radius:14px;padding:20px 22px;margin:14px 0;max-width:68ch}
+
+/* programmes */
+.plist{list-style:none;margin:18px 0 0;padding:0;max-width:none}
+.plist>li{margin:0;border-top:1px solid var(--line)}
+.plist>li:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+.plist summary{display:grid;grid-template-columns:148px minmax(0,1.5fr) minmax(0,1.5fr) minmax(0,1.1fr) 22px;gap:4px 20px;padding:14px 0;align-items:start}
+.plist summary:hover .nm{color:var(--hot)}
+.plist .dt{font-weight:760;line-height:1.25}
+.plist .dt small,.plist .nm small{display:block;font-size:15px;font-weight:450;color:var(--soft)}
+.plist .nm{font-weight:720;font-size:18.5px;line-height:1.25}
+.plist .fit{font-size:16px;font-weight:620;line-height:1.3}
+.fit.y{color:var(--go)}.fit.n{color:var(--hot)}
+.chev{flex:none;width:20px;height:20px;transition:transform .2s;margin-top:3px}
+details[open]>summary .chev{transform:rotate(180deg)}
+.plist .more{padding:0 0 20px 168px;max-width:calc(168px + 68ch)}
+.plist .more p{margin-bottom:8px}
+.soon{color:var(--hot)}
+
+.faq{border-top:1px solid var(--line);max-width:860px}
+.faq:last-of-type{border-bottom:1px solid var(--line)}
+.faq summary{display:flex;justify-content:space-between;gap:16px;padding:14px 0;font-weight:680;font-size:18px;line-height:1.3;min-height:44px}
+.faq .b{padding:0 0 14px}
+.flag{background:#ffd0b5;color:#0d1733;border-radius:5px;padding:0 5px;font-weight:680}
+
+/* slides */
+.deck{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,5fr);gap:22px 36px;align-items:start;margin-top:22px}
+.stage{aspect-ratio:16/9;border-radius:16px;padding:7% 7% 6%;display:flex;flex-direction:column;justify-content:space-between;color:#0d1733;transition:background .3s;container-type:inline-size}
+.stage p{margin:0;max-width:none}
+.stage .big{font-weight:760;font-stretch:108%;font-size:clamp(20px,6cqi,44px);line-height:1.1;letter-spacing:-.015em;text-wrap:balance}
+.stage .sub{font-size:clamp(14px,2.9cqi,20px);line-height:1.35}
+.dots{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.dots button{border:2px solid var(--line);background:transparent;border-radius:99px;min-height:44px;padding:6px 14px;font-size:15.5px;font-weight:600}
+.dots button[aria-pressed=true]{background:var(--ink);color:var(--plate);border-color:var(--ink)}
+
+.share{display:flex;height:56px;border-radius:10px;overflow:hidden;margin:18px 0 10px}
+.share i{display:block;min-width:0;transition:flex-basis .3s}
+.key{list-style:none;padding:0;margin:0;font-size:16.5px}
+.key li{display:flex;gap:10px;align-items:baseline;margin:0 0 4px}
+.key i{flex:none;width:14px;height:14px;border-radius:4px;transform:translateY(1px)}
+.key b{margin-left:auto}
+
+.src{columns:2;column-gap:48px;max-width:none;padding-left:20px;font-size:16px}
+.src li{break-inside:avoid;margin-bottom:10px}
+footer{padding:28px 24px 48px;background:var(--page)}
+
+@media(max-width:1020px){
+  .frame{align-items:flex-end;padding:60px 24px 44px}
+  .cap,.hero .cap{width:min(560px,100%)}
+  #motion span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  #motion{width:44px;justify-content:center;padding:0;margin:0 6px 0 0}
+  #map{grid-template-columns:minmax(0,1fr)}
+  #steps{grid-area:auto;height:max(660px,86svh)}
+  #beads button{gap:5px;padding:4px 5px}
+  #beads span{font-size:13.5px}
+  .side{grid-area:auto;width:auto;margin:0;padding:8px 24px 48px;justify-self:stretch}
+  .nogl #steps{height:auto;padding:40px 24px 24px}
+  .game,.calc,.deck,.two{grid-template-columns:minmax(0,1fr)}
+  .jobs{grid-template-columns:minmax(0,1fr);gap:30px}
+  .asks{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:720px){
+  section{padding:54px 18px 60px}
+  .scene{height:200svh}
+  .scene.hero{height:140svh}
+  .frame{padding:60px 18px 34px}
+  .cap h1{font-size:clamp(34px,10.4vw,44px)}
+  .cap h2{font-size:clamp(29px,8.2vw,36px)}
+  .cap p{font-size:17px;margin-top:12px;line-height:1.45}
+  .cap .pdb{margin-top:10px}
+  #steps{height:max(580px,74svh)}
+  .nogl #steps{height:auto}
+  .side{padding:0 14px 44px}
+  #beads button{justify-content:center;min-height:44px;padding:4px;min-width:44px;width:44px}
+  #beads b{font-size:17px;min-width:0;text-align:center}
+  #beads span{display:none}
+  .nogl #beads button span{display:block}
+  .panel .btn{padding:9px 14px}
+  #heads span{font-size:17px}
+  .panel,.plain,.game,.calc{padding:20px 18px}
+  .near{padding:18px 18px 8px}
+  .near li{grid-template-columns:1fr;gap:0}
+  .calls{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .quiz li{grid-template-columns:1fr}
+  .plist summary{grid-template-columns:minmax(0,1fr) 22px;gap:3px 12px}
+  .plist summary>*{grid-column:1}
+  .plist summary .chev{grid-column:2;grid-row:1}
+  .plist .more{padding-left:0}
+  .src{columns:1}
+  .stage{aspect-ratio:auto;min-height:250px;gap:22px}
+  table.stack thead{position:absolute;left:-9999px}
+  table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+  table.stack tr{padding:14px 0;border-bottom:1px solid var(--line)}
+  table.stack td{border:0;padding:3px 0}
+  table.stack td:first-child{font-size:19px}
+  table.stack td[data-l]::before{content:attr(data-l) ": ";font-weight:680}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#first">Skip to what to do first</a>
+<canvas id="gl" aria-hidden="true"></canvas>
+<nav class="top" aria-label="Sections"><ul>
+<li><a href="#map">Steps</a></li><li><a href="#first">Do first</a></li><li><a href="#product">Product</a></li><li><a href="#market">Market</a></li><li><a href="#calls">Buyers</a></li><li><a href="#build">Building</a></li><li><a href="#programmes">Programmes</a></li><li><a href="#pitch">Pitch</a></li><li><a href="#money">Money</a></li><li><a href="#law">Company</a></li><li><a href="#people">People</a></li><li><a href="#tests">Tests</a></li><li><a href="#stop">Stop signs</a></li><li><a href="#sources">Sources</a></li>
+</ul><button type="button" id="motion">Pause motion</button></nav>
+
+<main>
+<section class="scene hero" data-s="0" id="top" style="--g:var(--sun)"><div class="frame"><div class="cap">
+  <h1>From an idea to a company in 40 steps</h1>
+  <p>This is a protein settling out of noise, which is how today's AI designs new ones. Scroll, and it unwinds into the steps you have to take.</p>
+</div></div></section>
+
+<section id="map" style="--g:var(--sun)">
+  <div id="steps" role="group" aria-label="The forty steps"><div id="heads" aria-hidden="true"></div><div id="beads"></div></div>
+  <div class="side"><p class="prog" id="prog"></p><div class="panel" id="panel" aria-live="polite"></div></div>
+</section>
+
+<section id="first">
+<div class="in">
+  <h2>What you have to do first</h2>
+  <p class="lead">You have a real problem and the right skills for it. You have no sign yet that anyone will pay, because nobody outside the team has been asked. Every programme on this page will ask who you have spoken to, so the calls come before the code.</p>
+  <ol class="jobs">
+    <li><h3>Send three messages</h3><p>Pick three names from your list of 31 and send the note in <a href="#calls">Buyers</a>. Three is enough to learn whether the wording works. A finished product with no calls behind it is a common way to lose six months.</p></li>
+    <li><h3>Write your answers once</h3><p>Applications all ask the same six questions. Write one good set in <a href="#programmes">Programmes</a>, then cut it to fit each form. Write it yourselves: at least one funder now refuses answers written by AI.</p></li>
+    <li><h3>Ask your college about leave</h3><p>Most money needs you full time. IIT Jodhpur's rules list an "entrepreneurship initiative" as a reason for academic leave, for up to one summer term and two semesters. The department committee (DUGC) has to approve it first. Ask this week.</p></li>
+  </ol>
+  <div class="near"><h3>The next dates that matter to you</h3><ul id="near"></ul></div>
+</div>
+</section>
+
+<section id="product" style="--g:var(--sky)">
+<div class="in">
+  <h2>What you are building</h2>
+  <p class="lead">Think of a student who only ever sees the marks and never the lesson. If the marking is good, chasing marks teaches the subject. If the marking has a hole, the student finds the hole.</p>
+  <p>AI models now learn this way. They try a task thousands of times, get marked each time, and drift towards whatever earned marks. Your product is the task and its marker. Switch the three protections on and off and watch what the model learns.</p>
+  <div class="game">
+    <div>
+      <label class="sw"><input type="checkbox" id="d1"><span><b>Lock away the answer file</b><span>Otherwise the model can open it and copy.</span></span></label>
+      <label class="sw"><input type="checkbox" id="d2"><span><b>Change the data each time</b><span>Otherwise it can repeat a result it remembers from the published paper.</span></span></label>
+      <label class="sw"><input type="checkbox" id="d3"><span><b>Accept every correct method</b><span>Otherwise good work gets marked wrong because it took a different route.</span></span></label>
+      <div class="mix" id="mix" role="img"></div>
+      <div class="mixkey" id="mixkey"></div>
+    </div>
+    <div>
+      <svg id="chart" viewBox="0 0 620 330" role="img" aria-labelledby="gameV"></svg>
+      <p class="verdict" id="gameV"></p>
+      <p class="small muted" style="margin-top:8px">A toy with three possible behaviours and 60 rounds of practice. Real training is messier, and the pull towards the easy marks is the same.</p>
+    </div>
+  </div>
+
+  <h3>Three words you will use every day</h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Everyday picture</th><th>What it is</th><th>When you make it</th></tr></thead><tbody>
+  <tr><td>Benchmark</td><td>An exam</td><td>The model sits it once and gets a score. Good for showing the world where models fail.</td><td>First. It is your proof, and it can be small.</td></tr>
+  <tr><td>Environment</td><td>A practice ground</td><td>The same kind of task, repeated many times, with marks the model learns from.</td><td>Second. This is what labs pay for. One supplier told Epoch AI it gets 10 to 20 times more requests for practice than for exams.</td></tr>
+  <tr><td>World model</td><td>A flight simulator</td><td>A model that predicts what a cell would do if you changed something, so an AI can try things without a lab.</td><td>Last. It needs real measurements that you have written permission to use.</td></tr>
+  </tbody></table>
+
+  <h3>One task, taken apart</h3>
+  <div class="two">
+    <div>
+      <p><b>The question.</b> "Here are gene counts from six samples. Three were given a drug. Which genes really changed?"</p>
+      <p><b>The room.</b> A closed computer with the table, the usual analysis software and no internet.</p>
+    </div>
+    <div>
+      <p><b>The marker.</b> You planted the changes yourself, so you know the true list. The marker counts what the model found and what it named wrongly. If the data cannot answer the question, it accepts "cannot tell".</p>
+      <p><b>The cheat record.</b> Every trick that anyone, human or model, used to get marks without doing the work, and how each one was closed. I found few suppliers who show this. Lead with it.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section id="market">
+<div class="in">
+  <h2>Who pays, and who is already there</h2>
+  <p class="lead">"Practice tasks for AI in biology" is a real business, and it is already crowded. Two companies in it raised money in the last six weeks of 2026. You need a smaller way in.</p>
+  <h3>Three kinds of buyer</h3>
+  <table class="stack"><thead><tr><th>Buyer</th><th>What they want</th><th>What we know about price</th><th>How hard to reach</th></tr></thead><tbody>
+  <tr><td>AI labs</td><td>Practice tasks their model cannot cheat</td><td data-l="Price">Most tasks cost $200 to $2,000. Contracts often run to six or seven figures a quarter. Exclusive ones cost four to five times more.</td><td data-l="Reach">Hard without an introduction</td></tr>
+  <tr><td>Companies that sell tasks to labs</td><td>Someone to find holes before the lab does</td><td data-l="Price">Unknown. Ask on your calls.</td><td data-l="Reach">Likely easier. These are small teams and the founders are easy to find.</td></tr>
+  <tr><td>Biotech firms using AI</td><td>To know which AI tool to trust on their own data</td><td data-l="Price">Unknown. Ask on your calls.</td><td data-l="Reach">Likely easiest from India, but slow to buy.</td></tr>
+  </tbody></table>
+  <p class="small muted">Prices come from Epoch AI's interviews with 18 people in this trade, published 12 January 2026. They cover all subjects, mostly software. I found no published prices for biology.</p>
+
+  <h3>Who you will be compared with</h3>
+  <table class="stack"><thead><tr><th>Company</th><th>What they have</th><th>What it means for you</th></tr></thead><tbody>
+  <tr><td>Tacit Labs</td><td>$48M raised on 10 December 2026, led by Sequoia and a16z. Works with several AI labs. Published a test with OpenAI.</td><td>The leader. Do not try to have more experts than they do.</td></tr>
+  <tr><td>LatchBio</td><td>13 items dated November or December 2026 in its public list of tests and reports.</td><td>Another public biology exam will not get noticed. Theirs are good places to learn.</td></tr>
+  <tr><td>Osseus</td><td>Backed by Y Combinator. Sells medical and biology practice tasks and tests to AI labs and pharma.</td><td>YC has already funded your one-line description. Yours has to say something different.</td></tr>
+  <tr><td>Leash Biosciences</td><td>$11M announced on 24 November 2026. Has its own automated lab, so its tasks rest on real measurements.</td><td>They own real data. You cannot match that yet.</td></tr>
+  <tr><td>Gamow Labs</td><td>$13.5M raised. A robotic lab and published work on how AI lab decisions go wrong.</td><td>The closest to your interest in misleading marks. Read everything they publish.</td></tr>
+  <tr><td>Edison Scientific</td><td>LABBench2, with more than 1,900 tasks, and BixBench.</td><td>Sets the public exams. Useful as test targets.</td></tr>
+  </tbody></table>
+
+  <div class="plain" style="margin-top:30px">
+    <h3>The way in I would choose</h3>
+    <p>Start by testing other people's marking. Offer one fixed-price job: "Give us 20 of your biology tasks. In two weeks we will show you every way we found to get marks without doing the work, and how to close each one."</p>
+    <p>It needs no lab, it uses what your team is already good at, and it turns rivals into customers. It also fills your cheat record, which makes your own tasks better. Your product stays the same: practice tasks first, the world model later. Only the first thing you sell changes.</p>
+    <p>I did not find a company selling an outside check of biology marking as its main product. I searched for hours, not weeks, so treat that as a lead. Your calls will tell you whether the gap is real or nobody cares.</p>
+  </div>
+
+  <h3>What a small order is worth</h3>
+  <div class="calc">
+    <div class="fields">
+      <div class="f"><label for="u-n">Tasks in the order</label><input id="u-n" type="number" min="1" max="100000" inputmode="numeric"></div>
+      <div class="f"><label for="u-p">Price per task, in dollars</label><input id="u-p" type="number" min="0" max="100000" inputmode="numeric"></div>
+      <div class="f"><label for="u-h">Hours a person spends on each task</label><input id="u-h" type="number" min="0" max="1000" step="0.5" inputmode="decimal"></div>
+      <div class="f"><label for="u-c">What an hour of that person costs, in dollars</label><input id="u-c" type="number" min="0" max="1000" inputmode="decimal"></div>
+    </div>
+    <div><p class="out" id="u-out" aria-live="polite"></p><p class="muted" id="u-out2"></p></div>
+  </div>
+</div>
+</section>
+
+<section class="scene" data-s="2" style="--g:var(--sun)"><div class="frame"><div class="cap"><h2>A cell listens before it acts</h2><p>This receptor sits in the skin of a cell and waits for adrenaline, the small orange shape. Buyers come first for the same reason: until you have heard them, you are guessing.</p><p class="pdb">Real structure: the adrenaline receptor, <a href="https://www.rcsb.org/structure/4LDO" target="_blank" rel="noopener">4LDO</a></p></div></div></section>
+
+<section id="calls" style="--g:var(--rose)">
+<div class="in">
+  <h2>How to talk to buyers</h2>
+  <p class="lead">People are kind, and kindness ruins research. Ask about your idea and they will say it is great. Ask what happened last time and they will tell you the truth.</p>
+  <div class="two">
+    <div>
+      <h3>The first message</h3>
+      <div class="msg" id="msg">Hi [name],
+
+I read [the specific thing they made or wrote]. I'm a second-year bioengineering student, and my team is working on practice tasks for AI in biology.
+
+I'm trying to understand how teams like yours check that a model earned its score and didn't find a shortcut. Could I ask you about the last time that went wrong? Twenty minutes is plenty.
+
+I'm not selling anything on this call.
+
+Thank you,
+[your name]</div>
+      <button class="btn" type="button" data-copy="msg">Copy the message</button>
+      <p class="small" style="margin-top:14px">Change the first line for every person. If you can't fill it in honestly, you haven't read enough about them yet. Follow up once, after four working days.</p>
+    </div>
+    <div>
+      <h3>Six questions for the call</h3>
+      <ol>
+        <li>Tell me about the last time you tested a model on biology work.</li>
+        <li>How did you decide the score was real?</li>
+        <li>What did it cost you when it wasn't?</li>
+        <li>What have you built or bought to deal with it?</li>
+        <li>Who had to say yes to that, and roughly what did it cost?</li>
+        <li>Who else should I speak to?</li>
+      </ol>
+      <p>Listen far more than you talk. Write your notes within the hour, using their exact words. After every five calls, read all the notes together and write down what changed your mind.</p>
+      <p>If someone asks what you sell, answer in one sentence and go back to question two.</p>
+    </div>
+  </div>
+
+  <h3>Would you ask this?</h3>
+  <ol class="quiz" id="quiz"></ol>
+
+  <h3>Your ten calls</h3>
+  <p>Tap a number once after a call. Tap again if that person named a price and the person who approves it.</p>
+  <div class="calls" id="callrow"></div>
+  <p class="verdict" id="callV" aria-live="polite"></p>
+</div>
+</section>
+
+<section class="scene" data-s="3" style="--g:var(--sun)"><div class="frame"><div class="cap"><h2>Built one piece at a time</h2><p>Every protein is made like this, one small piece after another. Your first thirty tasks get made the same way, each one checked before the next.</p><p class="pdb">Real structure: a common enzyme, from chicken, <a href="https://www.rcsb.org/structure/8TIM" target="_blank" rel="noopener">8TIM</a></p></div></div></section>
+
+<section id="build">
+<div class="in">
+  <h2>How to build it</h2>
+  <p class="lead">Make one task well before you make thirty. Thirty poor tasks teach you nothing, and one task that a stranger can run teaches you the whole trade.</p>
+  <h3>What to learn, in this order</h3>
+  <table class="stack"><thead><tr><th>Learn</th><th>Move on when you can</th><th>Free place to start</th></tr></thead><tbody>
+  <tr><td>Reading gene-count data</td><td>Open a public dataset, plot it, and say which sample looks wrong</td><td><a href="https://www.sc-best-practices.org/">Single-cell best practices</a> or <a href="https://bioconductor.org/books/release/OSCA/">OSCA</a></td></tr>
+  <tr><td>Statistics for biology</td><td>Explain why testing 20,000 genes at the usual 5% cut-off gives about 1,000 false alarms when nothing changed</td><td><a href="https://www.huber.embl.de/msmb/">Modern Statistics for Modern Biology</a></td></tr>
+  <tr><td>The traps in real data</td><td>Spot when samples differ only because they were processed on different days</td><td>The batch-effect chapters in the books above</td></tr>
+  <tr><td>Learning from marks</td><td>Predict what the toy above will do before you flip a switch, and say why</td><td><a href="http://incompleteideas.net/book/the-book-2nd.html">Sutton and Barto</a>, chapters 1 to 3</td></tr>
+  <tr><td>Marking</td><td>Write a marker that accepts two correct methods and rejects three wrong ones</td><td>The markers in <a href="https://github.com/latchbio/spatialbench">SpatialBench</a></td></tr>
+  <tr><td>Packaging</td><td>Give a stranger one task they can run in 15 minutes</td><td><a href="https://docs.primeintellect.ai/verifiers/overview">The verifiers library</a>, a common open format</td></tr>
+  </tbody></table>
+
+  <div class="two" style="margin-top:36px">
+    <div>
+      <h3 style="margin-top:0">Good first tasks</h3>
+      <ul>
+        <li>Work out a number from a published gene-count table.</li>
+        <li>Find the mistake planted in an analysis.</li>
+        <li>Redraw a published figure and match it within a set margin.</li>
+        <li>Choose the right statistical test and defend it.</li>
+        <li>Clean messy public data without losing real signal.</li>
+      </ul>
+      <p>Models often notice a warning sign in the data, mention it, then carry on as if they hadn't. Tasks that punish this are useful and hard to fake.</p>
+    </div>
+    <div>
+      <h3 style="margin-top:0">Five numbers to track from day one</h3>
+      <ul>
+        <li>How often wrong work gets marks when someone is trying to cheat.</li>
+        <li>How often correct work is refused.</li>
+        <li>How often the marker says "cannot tell".</li>
+        <li>Minutes of human time per finished task.</li>
+        <li>New cheats found per 100 tasks.</li>
+      </ul>
+      <p>Write the pass mark for each one before you test. If you set it afterwards, you will set it wherever you landed.</p>
+    </div>
+  </div>
+  <div class="plain" style="background:var(--peach);margin-top:26px">
+    <h3>One line you never cross</h3>
+    <p style="margin:0">No tasks about making, growing, strengthening or spreading harmful germs or toxins, even for a customer and even as a test. Put this rule on your site before someone asks. Careful buyers will ask, and a team with a clear answer looks safer than one that has to think about it.</p>
+  </div>
+</div>
+</section>
+
+<section class="scene" data-s="4" style="--g:var(--sun)"><div class="frame"><div class="cap"><h2>A gate that picks</h2><p>This channel lets potassium through and turns sodium away, even though sodium is smaller. Programmes pick on one thing too: proof that somebody wants what you make.</p><p class="pdb">Real structure: a potassium channel, <a href="https://www.rcsb.org/structure/1BL8" target="_blank" rel="noopener">1BL8</a></p></div></div></section>
+
+<section id="programmes" style="--g:var(--mint)">
+<div class="in">
+  <h2>Programmes, grants and fellowships</h2>
+  <p class="lead">These give you money, a deadline and people who have done it before. They don't give you customers. Answer three questions and the list will show what is open to you.</p>
+  <div class="asks" id="asks"></div>
+
+  <div class="plain">
+    <h3>What I would apply to, in this order</h3>
+    <ol style="margin-bottom:8px">
+      <li><b>Z Fellows, this week.</b> One week, no need to leave college or own a company. A good first test of your answers.</li>
+      <li><b>South Park Commons by 10 January.</b> It has a space in Bangalore and doesn't need a finished idea.</li>
+      <li><b>Entrepreneurs First Bangalore, summer group, by 11 January.</b> It starts in May, which suits your leave rule far better than the February groups. They choose people one at a time, so each co-founder applies. They accept one application at a time.</li>
+      <li><b>BIRAC's BIG grant, from 1 January.</b> Up to ₹50 lakh and they take no shares. First check whether this round accepts people without a company.</li>
+      <li><b>Y Combinator by 22 February.</b> Tick Early Decision if you want to keep your degree. They hold your place for a later group. By then you should have ten calls to write about.</li>
+    </ol>
+    <p style="margin:0">Skip the rest for now unless a call changes your plan. Five careful applications beat twenty copied ones.</p>
+  </div>
+
+  <h3>The full list</h3>
+  <div class="pick" id="regions" role="group" aria-label="Region"></div>
+  <p class="small" id="pcount" style="margin:14px 0 0" aria-live="polite"></p>
+  <ol class="plist" id="plist"></ol>
+  <p class="small muted" style="margin-top:14px">Also on your list, and not checked by me: Alchemist, MassChallenge, 500 Global, Pioneer, Founders Inc, Contrary, SparkLabs, Samsung C-Lab, Antler Korea, Techstars city programmes, LabCentral, Afore and Boost VC. None of them beats the five above for you today.</p>
+
+  <h3>Check your one sentence</h3>
+  <p>Y Combinator tells applicants to say what they do in the first sentence, in the simplest words possible. Type yours. A stranger should be able to repeat it.</p>
+  <textarea id="line" aria-label="Your one sentence" maxlength="400"></textarea>
+  <p id="lineV" style="margin-top:12px" aria-live="polite"></p>
+
+  <h3>The six answers every form asks for</h3>
+  <div id="answers"></div>
+  <h3>The one-minute video</h3>
+  <p>YC wants the founders talking and nothing else. No music, no slides, no script being read out. Work from four points: who you are, what you make, the most convincing thing you have learned from a buyer, and why the three of you. Record it five times and send the one where you sound like yourselves.</p>
+</div>
+</section>
+
+<section id="pitch">
+<div class="in">
+  <h2>The pitch</h2>
+  <p class="lead">A deck is a set of claims, one per slide. The order below follows Sequoia's guide. The text is a first draft for you, and the gaps in brackets are things only your calls can fill.</p>
+  <div class="deck">
+    <div>
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="btns" style="margin-top:14px"><button class="btn" type="button" id="sp">Previous slide</button><button class="btn main" type="button" id="sn">Next slide</button></div>
+    </div>
+    <div id="sinfo"></div>
+  </div>
+  <div class="dots" id="dots"></div>
+
+  <h3>Questions you will be asked</h3>
+  <div id="hard"></div>
+</div>
+</section>
+
+<section class="scene" data-s="6" style="--g:var(--sun)"><div class="frame"><div class="cap"><h2>No fuel, no cell</h2><p>This ring turns like a wheel, and its turning helps make the cell's fuel. Your body remakes about its own weight of that fuel every day. A company runs out just as quietly, so count the months.</p><p class="pdb">Real structure: a rotor ring, from a bacterium, <a href="https://www.rcsb.org/structure/1YCE" target="_blank" rel="noopener">1YCE</a></p></div></div></section>
+
+<section id="money" style="--g:var(--lilac)">
+<div class="in">
+  <h2>Money, from zero</h2>
+  <p class="lead">You can pay for a startup with customers, grants or investors. Customers cost you nothing but work. Grants cost time. Investors cost a piece of the company, for good.</p>
+  <h3>How long your money lasts</h3>
+  <div class="calc">
+    <div class="fields">
+      <div class="f"><label for="r-c">Money in the bank</label><input id="r-c" type="number" min="0" inputmode="numeric"></div>
+      <div class="f"><label for="r-s">Spent each month</label><input id="r-s" type="number" min="0" inputmode="numeric"></div>
+      <div class="f"><label for="r-i">Earned each month</label><input id="r-i" type="number" min="0" inputmode="numeric"></div>
+    </div>
+    <div><p class="out" id="r-out" aria-live="polite"></p><p class="muted">Use one currency for all three. Raising takes months, so start while you still have half a year left.</p></div>
+  </div>
+
+  <h3>What you give away</h3>
+  <p>Early investors usually sign a SAFE. It is a short paper that says: "We give you money today. When a bigger investor later sets a price for the company, we get shares." The paper names a top price, called the cap. Their share is the money divided by the cap, so $1M at a $10M cap is 10%.</p>
+  <div class="calc">
+    <div class="fields">
+      <div class="f"><label for="s-d">First deal</label><select id="s-d"></select></div>
+      <div class="f"><label for="s-r">Then raise from others, in dollars</label><input id="s-r" type="number" min="0" inputmode="numeric"></div>
+      <div class="f"><label for="s-cap">At a cap of, in dollars</label><input id="s-cap" type="number" min="1" inputmode="numeric"></div>
+      <div class="f"><label for="s-x">Then a bigger round takes, in percent</label><input id="s-x" type="number" min="0" max="60" inputmode="decimal"></div>
+      <div class="f"><label for="s-p">Set aside for staff in that round, in percent</label><input id="s-p" type="number" min="0" max="40" inputmode="decimal"></div>
+      <div class="f"><label for="s-n">Number of founders, sharing equally</label><input id="s-n" type="number" min="1" max="8" inputmode="numeric"></div>
+    </div>
+    <div><p class="out" id="s-out" aria-live="polite"></p><div class="share" id="s-bar" role="img"></div><ul class="key" id="s-key"></ul><p class="small muted" style="margin-top:14px">Some deals include extra money "on later terms". It takes the cap of the next investors, so the sum above counts it at that cap. This is a sketch to help you compare offers. A lawyer does the real table.</p></div>
+  </div>
+  <h3>Before you say yes to anyone's money</h3>
+  <ul>
+    <li>Know what you will have proved when it runs out. If you can't name it, you are raising too early.</li>
+    <li>Raise enough for about 18 months. Then double your guess of how long things take.</li>
+    <li>Meet investors close together, over two or three weeks. Spread out, each one waits for the others.</li>
+    <li>Take the plain offer over the clever one. Odd terms come back to hurt you in the next round.</li>
+    <li>Money is real when it is in the bank. Keep selling until then.</li>
+  </ul>
+</div>
+</section>
+
+<section class="scene" data-s="5" style="--g:var(--sun)"><div class="frame"><div class="cap"><h2>Keep one true copy</h2><p>The cell keeps its original instructions in DNA and works from copies. Your ownership papers, contracts and data licences need the same care.</p></div></div></section>
+
+<section id="law">
+<div class="in">
+  <h2>Company, contracts and who owns what</h2>
+  <p class="lead">Don't open a company because it feels official. Open one when somebody needs to pay you, invest in you, or a programme you want insists on it.</p>
+  <table class="stack"><thead><tr><th></th><th>Indian private limited</th><th>US company (Delaware)</th></tr></thead><tbody>
+  <tr><td>Choose it if</td><td data-l="India">Your first money is Indian: grants, incubators or Indian customers.</td><td data-l="US">Your first money is American, or a US programme accepts you.</td></tr>
+  <tr><td>The catch</td><td data-l="India">Y Combinator lists only US, Canadian, Cayman and Singapore companies. Moving later costs money: one Indian adviser quotes ₹8 to 12 lakh plus $5,000 to $10,000.</td><td data-l="US">If you live in India and own shares in a foreign company, Indian law treats that as overseas investment, with forms to file. Get this wrong and the next investor will find it.</td></tr>
+  <tr><td>Do first</td><td data-l="India">Talk to your college's startup centre, TISC. It helps with seed money and paperwork.</td><td data-l="US">Pay for one hour with an adviser who handles FEMA, the foreign exchange law, before you sign anything.</td></tr>
+  </tbody></table>
+  <p>YC doesn't ask you to have a company before you apply, so you lose nothing by waiting.</p>
+  <h3>Three ownership checks most students miss</h3>
+  <ul>
+    <li><b>Your college.</b> Ask for the rules on inventions made with college labs, computers or credit. Get the answer in writing.</li>
+    <li><b>Any internship.</b> Read who owns what you make while the contract runs. Never mix that work with yours, not even a small script.</li>
+    <li><b>Each other.</b> Every co-founder signs that their work belongs to the company, and shares are earned over four years with nothing in the first year. Then nobody can leave in month three with a third of it.</li>
+  </ul>
+  <h3>Data and safety papers</h3>
+  <ul>
+    <li>For every dataset, keep its source, version, licence and the date you downloaded it. "Public" doesn't always mean you can sell something built on it.</li>
+    <li>Stay away from anything that could identify a patient.</li>
+    <li>If you find a hole in someone else's marking, tell them privately first and give them time to fix it. Your name in this trade rests on that.</li>
+  </ul>
+  <p class="small muted">I'm not a lawyer or a tax adviser. Use this section to ask one better questions.</p>
+</div>
+</section>
+
+<section class="scene" data-s="7" style="--g:var(--sun)"><div class="frame"><div class="cap"><h2>Four that work better together</h2><p>Haemoglobin carries oxygen as a team of four. When one part picks some up, the others grab theirs more easily. Add people who do that for the team.</p><p class="pdb">Real structure: human haemoglobin, <a href="https://www.rcsb.org/structure/4HHB" target="_blank" rel="noopener">4HHB</a></p></div></div></section>
+
+<section id="people" style="--g:var(--peach)">
+<div class="in">
+  <h2>You, your team and your advisors</h2>
+  <div class="two">
+    <div>
+      <h3>What you already have</h3>
+      <ul>
+        <li>You have built markers and caught them being fooled. That is the exact skill this needs.</li>
+        <li>You study biology and can train models. Few people do both.</li>
+        <li>A graphics card at home that can run real tests for free.</li>
+        <li>Two co-founders, and a friend who could lead the world model later.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>What is missing</h3>
+      <ul>
+        <li>Practice at selling. Zero calls so far. Only calls fix this.</li>
+        <li>Someone inside an AI lab who will answer you.</li>
+        <li>A working biologist who can tell you a task is silly.</li>
+        <li>Time. Fifty hours a week plus a degree won't last. Drop something now, or take the leave.</li>
+      </ul>
+    </div>
+  </div>
+  <h3>Where the hours go</h3>
+  <p>Until you have ten calls, spend about 20 hours a week on messages, calls and notes, 15 on one demo task, 8 on applications and 7 on learning. After step 8, swap the first two. If a week had no conversation with an outsider, it was a study week.</p>
+  <h3>Your co-founders</h3>
+  <p>Your site names three founders, so investors will ask about all three. Have this talk before they do: who decides what, how many hours each of you can really give until June, and what happens if one of you takes a job. Sam Altman's advice is to split shares nearly equally. Check every claim on the site too, because people will.</p>
+  <h3>Advisors</h3>
+  <p>You need three, and you should earn each one with a good question before you offer them anything.</p>
+  <table class="stack"><thead><tr><th>Who</th><th>What you need from them</th><th>Where to look</th></tr></thead><tbody>
+  <tr><td>A buyer</td><td>What labs reject, and why</td><td>People who buy or review training data at an AI lab, or left such a job in the last two years</td></tr>
+  <tr><td>A working biologist</td><td>To say "nobody would ask that" about your tasks</td><td>Your own faculty first, then authors of the datasets you use</td></tr>
+  <tr><td>A founder two years ahead</td><td>How they handled India, the US and the first three customers</td><td>YC and Entrepreneurs First companies started from India</td></tr>
+  </tbody></table>
+  <p>Ask for one hour on one specific problem. If two such hours help you, offer a small share. Across companies at your stage on Carta, the middle grant was 0.24% in its 2025 data, and only about one advisor in ten got as much as 1%. Let it build up over two years. The Founder Institute has a free one-page agreement called <a href="https://fi.co/fast">FAST</a>.</p>
+  <p>Say no to anyone who wants shares for their name on your site.</p>
+</div>
+</section>
+
+<section id="tests">
+<div class="in">
+  <h2>Your plan against how famous founders think</h2>
+  <p class="lead">You asked for a mix of Altman, Huang, Musk, Zuckerberg and Jobs, with the Anthropic playbook and Diary of a CEO. I took one idea each has stated in public and used it to mark your plan. The marks are mine.</p>
+  <table class="stack"><thead><tr><th>From</th><th>The idea</th><th>Your plan today</th></tr></thead><tbody>
+  <tr><td>Sam Altman</td><td>Make something a small number of people love. For business products, aim for at least ten paying customers. Ignore competitors "99% of the time".</td><td><b>Not started.</b> Learn from rivals once, this week, then stop reading about them and make calls.</td></tr>
+  <tr><td>Jensen Huang</td><td>Go for markets worth nothing today. "Where there are no customers, there are also no competitors."</td><td><b>Half.</b> Biology tasks already have rich sellers. Checking whether the marking can be trusted looks open: I found nobody selling a check of the marking yet.</td></tr>
+  <tr><td>Elon Musk</td><td>Question every requirement and put a name to who asked for it. Delete parts before you improve them.</td><td><b>Too many parts.</b> Delete the world model, the platform and any website work until step 24.</td></tr>
+  <tr><td>Steve Jobs</td><td>"You've got to start with the customer experience and work backwards to the technology."</td><td><b>Missing.</b> Describe the two pages a customer receives on delivery day. Build only what fills those pages.</td></tr>
+  <tr><td>Mark Zuckerberg</td><td>Move fast. Early Facebook would rather break something than wait.</td><td><b>Slow where it counts.</b> You research quickly. Your message kit is written and nothing has been sent.</td></tr>
+  <tr><td>Steven Bartlett</td><td>Diary of a CEO, law 1: fill five buckets in order. Knowledge, skills, network, resources, reputation.</td><td><b>Two of five.</b> Knowledge and skills are filling. Network is empty, and it comes before money.</td></tr>
+  <tr><td>Anthropic's playbook</td><td>AI makes building so quick that founders mistake it for proof. "Confirmation bias now comes with a research engine."</td><td><b>Your biggest risk.</b> You have strong tools and many research notes. None of them is a customer.</td></tr>
+  </tbody></table>
+  <p>Two more laws from Bartlett's list are worth keeping near you. Law 23, "Don't be an ostrich": the thing you avoid is usually the thing to do. Law 28, "Ask who, not how": when you are stuck for a day, find the person who has done it.</p>
+</div>
+</section>
+
+<section id="stop" style="--g:var(--rose)">
+<div class="in">
+  <h2>When to change course or stop</h2>
+  <p class="lead">Decide this now, while you are calm. Later you will be tired and attached to it.</p>
+  <table class="stack"><thead><tr><th>If this happens</th><th>It probably means</th><th>Do this</th></tr></thead><tbody>
+  <tr><td>Fifteen calls and nobody names a price</td><td>It annoys people, but not enough to pay</td><td>Change the buyer once. If ten more calls say the same, change the idea.</td></tr>
+  <tr><td>Buyers say they do this themselves</td><td>You would be selling a chore they already do</td><td>Ask which part they hate. Sell only that part.</td></tr>
+  <tr><td>Your marking still gets fooled after a month of fixes</td><td>The kind of task is wrong</td><td>Move to tasks where you planted the answer yourself.</td></tr>
+  <tr><td>One customer is most of your income</td><td>You are their outside team</td><td>Keep them, and don't raise money until there is a second.</td></tr>
+  <tr><td>A rich rival launches the same thing</td><td>The need is real</td><td>Ask your callers what the rival gets wrong. Get narrower.</td></tr>
+  <tr><td>A co-founder keeps missing the hours you agreed</td><td>They have already half left</td><td>Talk this week. A clean exit now costs far less than one after money arrives.</td></tr>
+  <tr><td>Six months of money left and no round open</td><td>You are late</td><td>Cut spending the same day, then raise or sell more work.</td></tr>
+  <tr><td>Your grades or your health start to slide</td><td>You are running two full-time lives</td><td>Use the leave rule, or slow the company down on purpose.</td></tr>
+  </tbody></table>
+</div>
+</section>
+
+<section id="sources">
+<div class="in">
+  <h2>Where this came from</h2>
+  <p>Everything was checked on 23 December 2026. Dates move, so open the official page before you rely on one. In the list above, each programme says whether I read its own page or only a list that copies deadlines.</p>
+  <h3>What I am less sure of</h3>
+  <ul>
+    <li>Many lists online, and the one you sent me, give 15 February for Y Combinator. Its own page says 22 February at 8pm Pacific, which is 9:30am on 23 February in India.</li>
+    <li>The leave rule comes from the regulations file on your college's website, uploaded in February 2025. Ask whether a newer version exists.</li>
+    <li>Advisers disagree on whether BIRAC's grant still takes people without a company. Read the January notice.</li>
+    <li>Prices for biology tasks are unknown. The figures here come from other subjects.</li>
+    <li>I read reviews and chapter lists of Diary of a CEO, and not the book itself.</li>
+    <li>The pages for HF0, Neo and Conviction Embed didn't show me readable terms.</li>
+  </ul>
+  <h3>Sources</h3>
+  <ul class="src">
+    <li>The shapes: <a href="https://www.rcsb.org/">Protein Data Bank</a>, free to reuse. The first is a glowing protein from a jellyfish, <a href="https://www.rcsb.org/structure/1EMA">1EMA</a>. The DNA is drawn from textbook sizes</li>
+    <li>Designing proteins out of noise: <a href="https://www.nature.com/articles/s41586-023-06415-8">RFdiffusion</a>, Nature, 2023</li>
+    <li>What the shapes do: Protein Data Bank pages on <a href="https://pdb101.rcsb.org/motm/100">adrenaline receptors</a>, <a href="https://pdb101.rcsb.org/motm/38">potassium channels</a>, <a href="https://pdb101.rcsb.org/motm/72">the fuel motor</a> and <a href="https://pdb101.rcsb.org/motm/41">haemoglobin</a></li>
+    <li><a href="https://playbook.samaltman.com/">Startup Playbook</a>, Sam Altman</li>
+    <li><a href="https://claude.com/blog/the-founders-playbook">The Founder's Playbook</a>, Anthropic, 14 May 2026</li>
+    <li><a href="https://www.penguinrandomhouse.com/books/737661/the-diary-of-a-ceo-by-steven-bartlett/">The Diary of a CEO</a>, Steven Bartlett, and a <a href="https://www.charellegriffith.com/the-diary-of-a-ceo-steven-bartlett-book-review-summary/">review with all 33 laws</a></li>
+    <li><a href="https://epoch.ai/gradient-updates/state-of-rl-envs">An FAQ on reinforcement learning environments</a>, Epoch AI, 12 January 2026</li>
+    <li><a href="https://www.tacitlabs.co/blog/announcing-tacit-labs-series-a">Tacit Labs' announcement</a>, 10 December 2026</li>
+    <li><a href="https://latch.bio/">LatchBio</a>, <a href="https://www.osseus.ai/">Osseus</a>, <a href="https://gamowlabs.com/">Gamow Labs</a> and <a href="https://github.com/EdisonScientific/labbench2">LABBench2</a></li>
+    <li><a href="https://en.wowtale.net/2026/11/25/236153/">Leash Biosciences' round</a>, 25 November 2026</li>
+    <li><a href="https://github.com/latchbio/spatialbench">SpatialBench results</a>, 159 problems</li>
+    <li><a href="https://www.ycombinator.com/blog/2027-app-and-demoday-dates">YC dates for 2027</a>, <a href="https://www.ycombinator.com/early-decision">Early Decision</a>, <a href="https://www.ycombinator.com/howtoapply">How to apply</a> and <a href="https://www.ycombinator.com/safe">SAFE</a></li>
+    <li><a href="https://sequoiacap.com/article/writing-a-business-plan/">Writing a business plan</a>, Sequoia</li>
+    <li><a href="https://iitj.ac.in/PageImages/Gallery/02-2025/Academic-Regulations-638760775492885595.pdf">IIT Jodhpur academic regulations</a>, section 15.4, and <a href="https://www.iitj.ac.in/tisc/en/tisc">TISC</a></li>
+    <li><a href="https://carta.com/data/linkedin-pre-seed-advisor-equity-0-24-percent/">Advisor shares</a>, Carta, read through a search summary</li>
+    <li><a href="https://www.tomshardware.com/tech-industry/jensen-huang-tells-caltech-grads-to-pursue-zero-billion-dollar-markets-hopes-to-inspire-the-next-big-tech-leaders">Jensen Huang at Caltech</a>, Tom's Hardware, 2024</li>
+    <li><a href="https://fs.blog/elon-musk-the-algorithm/">Elon Musk's algorithm</a>, Farnam Street</li>
+    <li><a href="https://en.wikiquote.org/wiki/Steve_Jobs">Steve Jobs at WWDC, May 1997</a>, Wikiquote</li>
+    <li><a href="https://birac.nic.in/big.php">BIRAC's BIG grant</a></li>
+  </ul>
+</div>
+</section>
+</main>
+<footer><div class="in"><p class="small muted" id="saved" style="margin:0"></p></div></footer>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* ---------- saved state: one flat map, newest edit of each key wins ---------- */
+const KEY='startup-roadmap-v1';
+let V={},push=()=>{};
+const store={read(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch{return {}}},write(){try{localStorage.setItem(KEY,JSON.stringify(V))}catch{}}};
+const get=(k,d)=>k in V?V[k].x:d;
+const put=(k,x)=>{V[k]={x,t:Date.now()};store.write();push()};
+const merge=o=>{let ch=false;for(const k in o||{}){const n=o[k];if(n&&typeof n.t==='number'&&(!(k in V)||V[k].t<n.t)){V[k]={x:n.x,t:n.t};ch=true}}return ch};
+merge(store.read());merge(window.claude?.hot?.data?.v);
+try{window.claude?.hot?.snapshot?.(()=>({v:V}))}catch{}
+
+/* ---------- the forty steps ---------- */
+const PH=[
+ {n:'Ask',a:1,c:'#b5d6ff',l:'#cbe5ff',s:'Find out if anyone wants it'},
+ {n:'Make',a:9,c:'#a9e0f5',l:'#bdf0d3',s:'Build thirty tasks that hold up'},
+ {n:'Sell',a:17,c:'#d3ccfb',l:'#ffd0dd',s:'Get one outside team using it'},
+ {n:'Raise',a:25,c:'#ffc79b',l:'#ffdcb8',s:'Take money you can explain'},
+ {n:'Grow',a:33,c:'#c6afff',l:'#e0d4ff',s:'Become hard to replace'}];
+const Q=[null,
+['Know your product','Be able to explain it to a cousin who doesn\'t code.',['Play with the three switches in <a href="#product">Product</a> until you can predict the result.','Say what a benchmark, an environment and a world model are, out loud, without notes.'],'Someone outside computing repeats it back correctly.'],
+['One plain sentence','Every message, form and pitch starts with it.',['Write it, then run it through the <a href="#line">sentence checker</a>.','Say it to five people and ask each to tell you what you do.'],'Four of the five get it right.'],
+['Put the team on paper','Investors check this, and friends fall out over it.',['Each of you writes down real hours per week until June.','Agree shares, who decides what, and what happens if someone leaves.','Shares are earned over four years, with none in the first year.'],'One page, signed and dated by all of you.'],
+['Pick ten people','Ten good names teach you more than a hundred random ones.',['Five who train or test AI on biology, three who sell tasks to labs, two at biotech firms.','Write one honest reason for choosing each.'],'Ten names, each with a reason.','You already have 31 names. Thirteen rest only on search results, so check those first.'],
+['Send three messages','Three will tell you if the wording works.',['Use the note in <a href="#calls">Buyers</a> and rewrite the first line for each person.','Follow up once, after four working days.','If nobody answers ten of them, change the message before you send more.'],'Three sent from your own account.'],
+['Do your first call','It will be awkward. That is normal, and the second is better.',['Ask about the last time something went wrong.','Don\'t show your product.','Write your notes within the hour, in their words.'],'One page of notes.'],
+['Finish ten calls','Patterns start to show around the fifth.',['After five, read all the notes together.','Write down one thing you were wrong about.','End every call by asking who else to speak to.'],'Ten pages of notes and a list of what changed.'],
+['Gate: two named prices','You go on only if someone has a budget for this.',['Look for two people who named a price and the person who approves it.','If you have none, change the buyer or the offer and do more calls.'],'Two names, two prices, two approvers.'],
+['Choose one kind of task','One kind done well beats five done roughly.',['Pick the one your callers complained about most.','Check that you can plant or know the true answer.'],'One line that says what the task is and why that one.'],
+['Find data you may use','You can\'t sell a task built on data you had no right to.',['Read the licence yourself.','Save source, version, licence and date for each dataset.','Skip anything about identifiable patients.'],'A file that lists every dataset and its licence.'],
+['Finish one task','A question, a closed room, a marker and a cheat record.',['Write the question as a working biologist would ask it.','Put data and tools in a container with no internet.','Give it to a stranger.'],'They run it on their own computer in 15 minutes.'],
+['Set the pass mark','If you choose it after testing, you will choose what you got.',['Decide how many cheats may slip through and how much good work may be refused.','Date the file and save it before the first test.'],'A dated file, older than your first result.'],
+['Cheat it yourself','You are the first attacker. The model is the second.',['Guess from memory, open the answer file, copy the paper, hard-code the result.','Write down every trick that worked and the fix.'],'A full day of trying and a list of what broke.'],
+['Try three AI models','Scores say how often. Reading the attempts says why.',['Run each model ten times on the same task.','Read the full attempts, above all the ones that passed.'],'A table of pass rates with a reason for each failure.'],
+['Reach thirty tasks','Now you learn what each one costs you.',['Time every task from idea to finished.','Throw away the ones that all models pass or all fail for silly reasons.'],'Thirty tasks, each with its minutes written down.'],
+['Gate: marking holds up','Let someone who wants to embarrass you have a go.',['Give a friend a week and a small prize for every hole.','Compare the result with the pass mark from step 12.'],'It meets the mark you set. No moving it.'],
+['Write what you found','Two pages that a busy person will finish.',['Say what fooled the marker, how often, and how you closed it.','If it is about someone else\'s work, tell them privately first.'],'Two pages with real numbers.'],
+['Show five callers','They already told you the problem. Show them the answer.',['Send the two pages with one line on why it fits what they said.','Ask what they would do with it on Monday.'],'Five replies, written down.'],
+['Offer a paid trial','A small bill tells you more than a big compliment.',['Fix the size: 20 tasks, two weeks, one price.','Use the price range from your calls.'],'One written yes.'],
+['Put the deal in writing','One page is enough for a first job.',['Say what they get, when, and what it costs.','Say who owns the tasks and whether you can sell them again. Exclusive work should cost several times more.'],'Signed by both sides.'],
+['Deliver the trial','Be the easiest supplier they have ever had.',['Send a short note every week, with bad news first.','Fix anything broken within a day.'],'Delivered on the date you promised.'],
+['Open the company','Now there is a reason: someone needs to pay you.',['Read <a href="#law">Company</a>, then pay for an hour with an adviser.','Move all ownership from the founders into the company.'],'Registered, with a bank account and signed ownership papers.'],
+['Get paid','A sale is finished when the money arrives.',['Send the invoice the day you deliver.','Ask what they would change before ordering again.'],'Money in the company account.'],
+['Gate: they would miss it','Ask how they would feel if they could never use it again.',['You want "very disappointed" from most of them.','A second order says it better than words.'],'They order again, or bring you someone who does.'],
+['Know your monthly cost','You can\'t raise the right amount without it.',['List pay, computing, travel, lawyer and tools.','Add a third for things you forgot.'],'One number you can defend.'],
+['Decide how much and why','Money should buy a result, and you should be able to name it.',['Write what will be true when it runs out.','Count 18 months of cost. Try it in <a href="#money">Money</a>.'],'One sentence: this much, to reach this, by then.'],
+['Make the slides','One claim per slide.',['Start from the draft in <a href="#pitch">Pitch</a> and fill every bracket.','Take out any slide you can\'t back up.'],'A stranger can tell your story from the slides alone.'],
+['Practise on friends','The first ten times should not count.',['Pitch three founders and one person who knows nothing about AI.','Write down every question you answered badly.'],'You can answer all the hard questions in under a minute.'],
+['Meet investors together','Close meetings create a decision. Scattered ones create waiting.',['List 40 who have funded something nearby.','Get introductions from founders they already backed.','Fit the first meetings into two or three weeks.'],'Twenty first meetings held.'],
+['Choose the terms','The highest number is not always the best offer.',['Prefer a standard SAFE with a cap and nothing else.','Call two founders they backed whose companies failed.'],'A signed paper you can explain to a parent.'],
+['Money in the bank','Promises do not pay anyone.',['Collect ownership papers, shares list and contracts in one folder.','Keep selling until it arrives.'],'The balance has changed.'],
+['Gate: 18 months ready','Clean papers and enough time to reach the next proof.',['Check your months left in <a href="#money">Money</a>.','Fix any paperwork an investor asked about.'],'18 months of money and an empty problem list.'],
+['Two hundred tasks','The test is whether each one takes far less of your time.',['Find the slowest step and build a tool for it.','Keep a person checking every marker.'],'Human time per task is a third of step 15.'],
+['Customers two and three','One customer is luck.',['Ask the first for two introductions.','Say no to work that only one customer will ever want.'],'No single customer is most of your income.'],
+['Hire your first person','Hire when work you want is being turned away.',['Write what they will finish in three months.','Work with them for a week first, paid.'],'They finish something without you.'],
+['Pass the buyer\'s checks','Large customers ask about security and safety before price.',['Write down who can see customer data and how you delete it.','Publish your rule on harmful biology.'],'You pass a real customer\'s questionnaire.'],
+['Get real lab data','This is what the world model has been waiting for.',['Find a lab that needs something you have.','Get written permission to train on and sell from the data.'],'A signed agreement and a first delivery.'],
+['Build the world model','It has to beat something simple, or it isn\'t helping.',['Hold back experiments it has never seen.','Compare it with an average and a straight line.'],'It beats both on the held-back experiments.'],
+['Sell by the year','Yearly contracts let you plan and hire.',['Offer fresh tasks every month in place of one large set.','Show each customer what their model got better at.'],'Three yearly contracts.'],
+['Hard to copy','If a rich company copied you today, would customers stay?',['Ask your three best customers that exact question.','Write down what they would lose by leaving.'],'They stay, and they can tell you why.']];
+const LAD=[[4,6,'An introduction','Someone they trust connects you, and you skip the cold messages. Ask every professor, senior and past supervisor for one name.'],[9,14,'Start from open work','Public tests such as SpatialBench are free to study. Run one, find where its marking goes wrong, and you learn steps 10 to 13 in days. Tell its authors privately if you find a hole.'],[16,28,'A programme says yes','It gives you first money and a lot of pitching practice. You still have to go back for steps 17 to 24, with more help and a clock running.'],[24,34,'A customer brings another','People in this trade know each other. One happy buyer can hand you the next two.']];
+const SNA=[[15,5,'Thirty tasks nobody asked for','You built for weeks and never checked that anyone wanted it. Go back and send messages. To avoid it, don\'t pass step 8 without two real prices.'],[21,13,'Their model cheats your marker','The customer\'s model finds a hole in the first week, and you repair it with them watching. To avoid it, spend the full day on step 13 and the full week on step 16.'],[30,22,'The company is in the wrong place','An investor says yes, then can\'t invest because of where and how you registered. Fixing it takes months. To avoid it, get advice before you register.'],[31,3,'Nothing was written down','A co-founder who left last year still thinks they own a third. The money waits while you argue. To avoid it, finish step 3 this month.'],[38,25,'The world model came too early','It ate the budget and nobody had ordered it. To avoid it, start only with real data in hand and paying customers.']];
+let sel=0;
+const cur=()=>{for(let i=1;i<=40;i++)if(!get('t'+i))return i;return 40};
+function paint(){
+  const c=cur();let done=0;
+  $$('#beads button').forEach(e=>{const n=+e.dataset.n,d=!!get('t'+n);done+=d;e.classList.toggle('done',d);e.setAttribute('aria-pressed',n===sel);e.setAttribute('aria-label',`Step ${n}, ${Q[n][0]}${d?', done':''}${n===c&&!d?', you are here':''}`)});
+  $('#prog').textContent=done===40?'All forty steps are done.':done?`You are on step ${c}. ${done} of 40 done. Finished steps wind into a blue helix.`:'You are on step 1. Each step you finish winds into a blue helix.';
+  settle=90;go()}
+function show(n,user){
+  sel=n;const q=Q[n],ph=PH[Math.floor((n-1)/8)],d=!!get('t'+n),s=SNA.find(x=>x[0]===n),l=LAD.find(x=>x[0]===n);
+  $('#panel').innerHTML=`<h2>${q[0]}</h2><p class="meta">Step ${n} of 40, in part ${Math.floor((n-1)/8)+1}: ${ph.s.toLowerCase()}</p><p>${q[1]}</p><ol>${q[2].map(x=>`<li>${x}</li>`).join('')}</ol><p><b>Done when:</b> ${q[3]}</p>${q[4]?`<p class="note have">${q[4]}</p>`:''}${s?`<p class="note trap"><b>Trap. ${s[2]}.</b> This can send you back to step ${s[1]}. ${s[3]}</p>`:''}${l?`<p class="note short"><b>Shortcut. ${l[2]}.</b> This can take you to step ${l[1]}. ${l[3]}</p>`:''}<div class="btns"><button type="button" class="btn main" id="bd">${d?'Not done after all':'Done, move on'}</button><button type="button" class="btn" id="bp" ${n<2?'disabled':''}>Back</button><button type="button" class="btn" id="bn" ${n>39?'disabled':''}>Next</button></div>`;
+  $('#bd').onclick=()=>{put('t'+n,!d);if(!d&&n<40)show(n+1);else show(n);$('#bd').focus({preventScroll:true})};
+  $('#bp').onclick=()=>{show(n-1);($('#bp').disabled?$('#bn'):$('#bp')).focus({preventScroll:true})};
+  $('#bn').onclick=()=>{show(n+1);($('#bn').disabled?$('#bp'):$('#bn')).focus({preventScroll:true})};
+  paint();
+  if(user&&matchMedia('(max-width:1020px)').matches)$('#panel').scrollIntoView({block:'nearest',behavior:still?'auto':'smooth'})}
+
+const PDB={"gfp":{"st":0.0126,"r":26.2,"c":[["C2H5C3E11C2E12C4E8C8H4C8H3C11H4C5E9C4E11C2E11C19E5C7E11C5E12C11E9C12E8C2","gtDzj6caFKikc1I6fvhAHsd2e6FUaXcFJEZefvLrYKhwIwVMgjLZRdfDPrQMbbRCS-YfUmR2YQYAVFUwa4WNVdepY-SAhOa6Syk-drP5n3f_R_rjh7RavfkVVAyYlFUB2OnrPk2GmHQx1chlOnxfgQQBuycuP5qjavTGoDYVSzkOVrWchqUPXDd0RnaxbUQLdEXZRCgVViT1jZSBTNlSQuXQoVN-U3qsR5Tyo-UeXanKXKUCjUaDUHhdciQgd2ffRfbajMP-Y-l5S-Voo7R0TtsMUkPJrbT-NhvIWTQIyCTlUM0LU-WryBYTXB0_cAbNzWdae6yIa9e7t3Y4i_sha1hMs8fFeNpZeLhPmKceh2jugZdPjnhJcKiAc6cvf1dQdUdrdnd6bgd9efZWeUiPXfgQhATIfLi9UHa6nRUacvqZRVbJrwOfepvpMCdwvRHYeKxnHTiFuGIAicqmItizpqHmnQpmMLoamYNhlRivO0n_gpRFkcf3NZhte7KhlZbJNFmcYkMbjcV-LxgcTlNWkUWhRAkiX7UEntXCYMpoaYbYpKaRfOr0dJi3r8eInAtng4psq4i5tdszkRw2p7n1zHr4mg3ctNiV2srNeW0Frldsvdr7basEpmY-oornX8lAo4VnhCpJVVd3lxUDZikyWjXDhwU9TDgMTeQpcePQRRacPDNyXeTIN6VPUASdV1WlUHZUUSXrbYV9bKeBSedrf-T1heiZSAk2lEUxohluUasCoxXevxouXpzFsGaD2utjb53xpbdl8EotbU-TlYfd_7j6iN8Jk2kQ5Rhyga2fhbcy5Zgzfo8cevg05Objlh50b7m01NbYpCz3XenEwgU6qAtEVwrAp4Y-uyoFbWwKjtczvYiahJv4fAkPsDdfmhswbbqqqIX0r9oaVMu7msSjx5jNTj0ziQPq3Le3Rz5wcMTC2FdnPdzWfKStwYizVSvSkNZmwQmScGs7oqgItFq9i5qArqnSocqyo6kPtMsXibq1vRfftTyOc8r32vdDsK5bZOvX8NbVyd4ub1xN31gRvF0DiOq4y_kKrCvhnRndsmn6nrpsrmlKlzrCjYjJuhhJfUtMeybhuydJX0sZaQUkuCYSQ4sBTvQ7q1TMMOq8T0JcutWrGisTbUGOtFeWJjroi-J2rZk9MmuqpIOGtLtTO-vCu0TbulvtUeqNu8XxnCtWY1izvzbVfttNeAc4tmgXY8qTixWip5lUSomXoaR4k2pkNqhKreLWeTp7H4evtMEhabsNC2YWscHCWBwaIHUnvNMYXbv5QJZ4r8Qkc_pDP9gGmLPXitjeSOmHgJRon6eOVdq0axWurJY8a-tzVjcuubT2hDyoTljD1ITnnA1NPCn0"]],"x":""},"rec":{"st":0.0162,"r":37.9,"c":[["H33C4H31C5H35C1H7C2H25C6H10C8H34C2","M715nwOe2CrEMyy3r2OTxco0RryYp6RrwatAPfuBrTSRtHpGUutjrzTXquttTaoyqlW_pfqPXdobttVtlQtFXykxqFa7lLr8Zwi_uoYpgWsVbugZqVeDgZtLcLd4vGbvbpsOfMbvrBgsbguXehYmu6fnXBrwjMXpsSi_WcvwhMTcuojrSksEmfTXuSlaRixTkDObv5mHL7uLjaKesKjHNsqbmlNqpQmCNVlpnRPOiuj7Qfh-jwRmlenBTOlFlkVLiWirVxkilDW9nEmgZVkrjMaijoiIa3nIlLcwn5kjfDlGhFfimNiOf5prkhioo3hvj5m2fgkBpwiClOsIjpn3qKh-o2nCecoxoCeqqhrSg0tQqFerthnIbutzpSdYwarQeSyJoJa1yBm5Y_y3p8bH1orFa-3Fnseo3dnthz1vobjs2Rrims0LrVo11wo0p21MlWsNyimMptwjn_nWxWlTpbv1irqVtKlAmzsZlqmQsgiBpDqLhmnin5kCkWoPiNlunSe8n5ksgYlMjGiSiwjLfilKh3dFmXfPfXi6eSgLhvd_ctkycWbdkoaBeShLZTdSieYhZ8lCWUbYiZUodTgbUKaPjOSqYakJQqbWgxPPbngtOpX_jwMnYJipLEbSfeJ-ZzgaJNWVjsHpW4j3G3agmuEjado7GxYjnrJgaqoqHudsr5GscTs_J4a1rrMnc6tbMZgItIOti-wUQSiEvOQzemsFSPf3uAUciFwBVjfPs6WMdarpYOgOu0aFgXuiatcwrFb5dGr_eMf0u6fWd5s5gEa6qchtdFtDjuepuekpbZrPmFaXqmnwdjtTo9fuv2pRdGuGrjazsXtZddvPuDfpxJvDcqucxVbmuJviYaqhvHY1qEyuZMoF0qWyo_33VQl35zVNli8tXajN7UZ5lZ4aaUoS6la7mU8hdXlN5efGoo4KfNpo7bgmmz7ji7na5umDj05VmtjM37jYjc0Viuhaz2ftiaxSdTj2y5aVlpw4X2mow_UUlfu2RjocsrRqoPr3VOkmrfVQknpPSWninSTcmVm6W5i9mBVvkWjfTemoiBV8kciJY5hKhVXdg2goT3jaeATgiUcJWfe3ckVTfqbISBhnYWTbe_XkV5cUXoTYeQVfRIfITKT1bvSxVOabSdR0c5PyRWbnOKUZYGOYTYZENOQCbMKaRDYsJSTgWfIZQtY9GOPEZxDzRtZPALRxVnAiSS"],["C3H34C4H22C3H12C2","NuCyT6M3GVUgNdGIYJNQI4akQxI5bmR0KkYfPQNIZBQeNvcbT7N9bNS4QRYjROSXbEUSSMdGWeTaaaTzVyZnUPXMc9X6W-c3YQY0ZuVJawaBWFcUdNZcdPcCYGemY6VVgbafXrh3c6apiza8ZhjFXcXmmOXxahn7ZMdNm_W3bBnsUAaVrBVXd4rTWUerq5Sxb-tGRncuvzT_gAwOSYfQvyOydQy4O3c91mRTal0eT0XA0fTIXIx5VtWjzQZFZHyxbsWbxld4V5uxblZhuJbbZ6t4fEWwsCfZXvpec8bFpYecZgoehoXTmEf8ahknfDbmk_ijY7i5j-aGgFh6cyfqkYaMe-m3YWc4kfbMaqjybTYvm8XwX2mbYmWUjMb9U3jbboTZmyYrROmsadOCnAZfLwpvczMOrRcZP3rGZEPgsmaQNdvbdHPuv3a6Sqv9YuRByZbiQE0kdRTT0YajVJ2BZKSR33VuSe2m"]],"x":"hrpCc6h-pkbui1o7a6jXnwbSjDnNceiNn3dSjLpYZvkLnLacgco2exhPswfogmrlfJheq5eRg1prdv","b":[[1,0],[2,1],[3,2],[4,3],[5,0],[5,4],[6,2],[7,3],[10,9],[11,10],[12,0],[12,8],[12,11]]},"tim":{"st":0.0121,"r":27.8,"c":[["C4E6C6H13C6E7C1H10C5E4C16H7C3E4C2H5C5H13C3E6C3H6C2H15C3H3E5C2H4C7H18C2H6C2E3C8H6C5E4C1H4C1H7C4","WjIIgwZDINlFayM0kffYOClGhCRon7iaVUlHlaZBmPmWc1jUp2gGjzobkah0sfnThuqSrRf1tUu2eZw9tihd1jr9hT5Rr0eN77oFct-_oOgi7loakA4slPhr8Ch0gs89iBlg4KhDmI4Kdbi48Ubnkx6JbZpH2WZMnD4nWMkL6_U-oQ3JUlrY0uQZsswEQkrDsqNJrAqSLrnElsL5okm1Qcnim3SJjFpxWJivp9ZxfesaeCfIq_hzcnuikzbQujpSZOu5odUUzkp1Tl0imdXAx4iwVT1TgbSs42hLVx2AfLZJ0gbRWs5SasVz6rbBah2tY3ch2jUBdIzcRRahxSQde4vpVHemsnW_bOs-biZepNelYspDixWOmnmSYxj0ndU1jZm6P3geoYMMdKl0JffYlrFNjZjVD_lbm6BNlXrkAEknwTAXkbwHFRoKy6G5pYxpLdnAtTLcoqoqLbmTktJzlKgTLfoKelH_rxhcJrq8fxOGrBbNMdu2b9JrxVc2Nuv0Y5QJspbATOoaYiTelgbaWHjwf7Vxh1iSZkd9kwX8afnzZkdWpddDbhs8f1e8wOeodzvrZ4ZFvmamZpzqdLdf2Lb8dm04XNYw0nW4YhwIU8T5uzT6RlqxVFQ_qJQMVsrAPWW6n7S4UBkdROWBkvM2ahkSO0Y-gVRBXMeNNBbNfdKYeYd4Nxb-ZmOBbyY8JMgrZkJEhRWRMmi5Y0QegwX9U7eibyW_d8dkbhaLgxbIZCkBefU5lugSUMojkRRYsLl_SmwpnmSByVsQOH0vqqMcw3oXNHuRsYLKx1vIHSygsQGUtxtEHAssoOK1ppoYIXl2mdGhoMiqK-p2haNrl8iIKJjgfuKImpb6O-mVbwO6hgb6Leg2YiN2j3VdRjgqWAO3cpV6Mtd9R2RLdqP3TFZjRmSZVZPCVbSyR8VmTsWsZeQtXNc8UJWNabXVZDbDZPdgYLchfnaVfwikXWiGllZMmZm6WvpLqHYdtcoYVkvYrnYxt8urdntmuDe1yftwbs0YxHc0xz1IZouS2fYspe2bX9mYy0XOjk2wXQez1jSee_2QRXiszQUbgnwCSacFwnODeAvjO8f5rJRjbxqHNpZDrTKcbyoqNYcAkoN5XJkmJEW1lSIgaChmLJXZegI3TXf9EpVXe4GFXyazJOUbZEJVP4a5KYOAfQNvLrcpP1P_byOvRmgQRTOFiSVLONfRWATAfmZJU8ipXiZJkjbbbWmlbbezp2dei6ondAmSsOhInSu4jOi9vxnHiYyqp9fV1JnNgO5QjAgA22i_cVzsiMYb2pd_aY4HcjbRzleEXBxtbvUz1VXbWTzmUgTTxFUEVbsqYVX2sHbRVZpDfVYSpkg2czovh6gTlsluiQoPnbmyn1qapSqwrxlQtMs0i7o8w7lso1y6j2tA0Vfeurv-fbxFt6dws_v5ZWt3thZhyCpcamvoqIXNsJqnTuvpmzVtyHjZSPyHmWPc0y"]],"x":""},"kcs":{"st":0.0162,"r":34.3,"c":[["C4H25C10H13C11H27C7","cVIivMetLDt-eIMXqma3NYr9cCOSvTfVPuundbSVs3akTGu_dIToxkfrVdvsdWYLvFdNYnyugwZUyJgYb2vhd7dqxjggd50Ii1fKxlgYhtwsf0i-0GjaiZ0lkikXxth5m1ySi9n11oment0mmmpdxZk-sSzEnhsi1rp3sfy3oSvMw9mcxEzkpKzhzvqU0TwWpl1ss9ngyusaj9yQrphQxguAjBucvBjOweyDgIvIzgfgru0scAruzgdbspwPgLqPwBdnnmwUb2oXtNfPojr0gPlRtCdNj7rednljoMhKkqoQgihOpXd_gxmygdickqeMkwjDgPntjwdxqYjmgdszj4eaurmPg7troukXsVo4nbsZq5qNutqTsJtvtPuxrVsXtdpOvDp-p8uSq0omq-sDlhsho8lCuZnWlcrHpQiupkobghsXk3hTsclDgqo2mWdPoqkOccrihec_pMi5bjmHjqYsoQg6YcqreuYenvgvWIlzgKTeoOciT8n8c-TbkWfFQhlCcjPLnSaDPhkpcTONiEcgLAj1ZBK3lAYVKthbatH8hBZKGUj7WrFYhaY0DKfbXRAJgy"],["C4H25C10H13C11H27C7","Q0IkcNSALFemVYMZeDUENbayQtOVb6RXPxfOTJSXdWRCTIadOcTrc_QTVgfkQ7YOdPNTYqdEN1ZWgoQeb4gROedsd0L4d7gXOZfMiuPThvgSL7jBfsLZicjROQkZkbNum3hyKXn3i1LXnvmWOkpfmhM7sUk4KSsknZNFsgpxPAvOoNMbxGmWMOzjpEPn0UqQTA1spkTlyvnfUXyRj9SCxhhOQ_uei-N9wgjJMivLgCLWrxfZMkrxb5P1srdWQAqRgGPvnodiS3oabyUOolfNS_lSgMUkj9dLX2lkdnXwkrhKWphPggZQgyd_bWicgfc_kxeOcSnugScdqZd0cKszghZ0utecXTtsg7XHsWkXVEsZnaVputqNSstwsGTirVuuQ2pOtZRqp9p6U9omqyTZlhr_RjlEo4U1ldnTWXiupOTkgioYThhUkzXHgrlBXSdQmUUbcdkKWzdAhcZ2bji4XtYsjoVUYdg2YRYfesaMWJguXwTfgHYET9cfbqTcc-a9QifEYuPNcgbYPiaCd9OOcUcLLBcfbBK4Y_enKuYVe_H9atcGGVZIeoFZWrgmDLY1fOAKXR"],["C4H25C10H13C11H27C7","jtIgREhVLCSPh4MYVmlJNXUSkAOQQ6gtPtRkimSUTUlfTERNi8TlOngYVcQdiuYKRDi5YkNbfVZRN9ftb0QliKdnOjfmd2L9dQfIOffthrPXgTi6L-cuiWLdblkVOTeOmyNudLnxKYZqnqLYZhpcOkbKsQM5YosfKQWRsdNDX1vLO9ZsxBMXW_zfMJV00TPhWg1tS6YlyvTgcHyRUSe2xfR9dFubQ8c6wbN5gAvFMegorrLUkIrrMiissmPyf7qNP_ienkPvkPoWS2g1ojUNf0lQTBi2j7UmialkX3e3krXyffhOWtiBgyZTfiiebZhzk0dBfwnwcSiPqbcbfjs2cHhoutZwfItsXQbssXXFYosaVDV2uvVmT8twSqRUrWTiSopOQ3WHp8RqVQonU9UBliTbXIlCRlYtldU3WyiwWbXogiTpbMhTTla_gsXLZrdRXYb0ccUiejdAW5dHblZ9cWYuX1fHYcVdhSYfYZfPWLaVf2TfX7jeT9YOi_Tdb0g4QkbJjbPNY6l7PjbljoOQeKjdLDcam8K5bQnmKwe2lNIAfPmyGWcXpPFbe6nFDOg4ooAMfj"],["C4H25C10H13C11H27C7","vMIjjqt_LFhSqnMYh3r9NZlHvTOUj9uoPwgqs3SWiku-THlcxjTqi4vrVfgVvEYNiqytYpi0yIZWfQvfb4fpxhdsiG0Gd7fhxjfNdMwqhvfp0DjAgO0jiccoxrkabgyPm3eI1ln4dF0knwZjxXpgZbzAsVbE1pslYhy1siWLw6vPXwzgxHZmzrzkW5wT0WVus51uWcsVywYhrlyScDt7xhexu9uedAx_wgc0zcvLf60orxgizbrwkCwKsqinv-qSf3wQnoiatJoZkLrwokgxs_lSfxrbj8iyoJlkiYoNkre1pUhPfdmvgxiAkoicfhi_kwhzjsntfwjiqYiOj0szfimKushmortsfFo1sWbpq2saYlqQuvVztNtxT4sWrXRQvCpQSkuPp_WDq8onVMsgljT9uXlFXErGleYqpjivWwsWgiXksbhVbJo1gsa9opdQZprhccbypLdAehmHbjdGoPYtcVqqYdfFntYfhRlyWJfPoOTef1n7T8jdkWTbi_lCQhg4nSPMjbkpPhl7iDONjqj1LAjelAK3m8haKsnohCH8lQj7GUmzhaFYpRfcDJnIg0AIor"]],"x":"f9rYgDf_kUgBf4hJf-"},"rot":{"st":0.0174,"r":40.9,"c":[["C1H45C2H33C2H5C1","bB_itbXu_zuHWL9PvqUL8RtDW777rEYe6FtjV136t3Vc3tqeYm2lp6Yq0dsoVozDrwWhyzocZWxEpYXcvIreVbuNo0YLtQm_ZirqpuWop8qWWSoynHZmn4nAZVmDp7WzkOodY-i8mIZ0gqonW3fEn5YaddlRZ-bVneXTZ5pHVqZbmHYTXqk1ZAVznrVyVLonVBUKlaXmR7liWZQrohTSQanEUlOpkcWHMbmhTLMGoURgLVlaT4JBkfTyHhnkQVHVn6QCF1k5SbDZlrReDLpFOJEGpVN_CusfQVFBtiOYHusoOFIqv8RdJJwjSEKQtXP6M5tkQkNuw1T8NqwMTePdtSRuR5u7T-SIxjWqSavdVBUltXUJWgwHXcW4w6YKXvtoVsaKtxXJcBwQZIeHuWWee3sWUyf0vMXehswTXhjdtYUFj2tlUWlCwxWynTv2U1oUtOSDouvOT2qexkU_snvJRytDt5P3tCwxR2tozfUSvex_W2v-0QYcyjymWA08yeWI1T14Zk1u18ZN4cz8Zm7i1T"],["C1H45C2H33C2H5C1","jD_iuAgr_zwYgO9PygdI8RxaeW78uQhA6Fvee936xLcx3uukfH2lsYgp0dundozDvhckyysRfdxErhe_vJuTb2uNtLdKtQqJfzrqrsdtp7tybqoyrSeXn4pYfvmDr-c0kPsHdYi8o-fbgqqnckfErncbddole8bWpjdmZ6sYalZcqycHXqoRePV0qQcCVLsyZqUKqhb4R8pOchQssXZHQas2YxOpp8bMMbq3ZtMFt-WtLUscYFI2qdZyHjtGXKHQvWVUFos9X0DYsXY8DKvpWfEHx5YPCr0hagFP0AYMHv0XZoI-3PcxJN12bhKQyzZ1M40JcKNu2hepNq0JcpPex9cFR40TfZSI1RghSbyDeAUlxNevWhz-h9W4y1gyXvvueyaLxLhXcBydh_eIvzepe3vjezfzy3hqhryVgGjev3dVj2x5fTlC0ag1nTyTdwoVxMchou0XfTqe1Xe8snytbltCzabitC23erto4Ef6ve1ejSv-2Ajuyjzvhm0808jk1T3vme1u17lF4c0cmK7i1Y"],["C1H45C2H33C2H5C1","qG_jqJpY_0tbqI9Qvdm98RwNmR78s4pK6GsfoX37vBlH3uuAl72lq5oa0er8mXzEuWjuyzsLlwxFp-m3vJsljnuOtUjFtRqDmJrrp9lgp8s2icozr0jsn5owmQmEqMj3kPr6ipi9o9lRgrpOjXfFrnhodepIkSbWonkrZ7rthSZcr_hNXqpBkEV0pjjmVLs4gXUKsQhiR8p9jxQssRhKQauhfUOpsQh3MbruiSMGvIe7LVvde_I-s-hwHcubg1HZxvd-FtwxfnDYu0iTDNxIhVEA0YkXCt1ZmDFOzvkWHw1PnKI123pEJF0DmaKRyNltM50Ro8Nv1BpwNrxrm6Pew6nrR5zLrASJyOqNSbu6noUmvipvWixer1W5uypKXwsyoRaMvGrIcCuzqNeIsOnRe4t0pMf0whrThsuiopjetSnaj2wfqclCxkqlnUu9nYoVvroEouzBq8qfyWpNsnwUmvtDyuoktD1qr3tp0-rgvfyIuov_wwtxykumso09wxvy1UyDxR1vu9vS4duewt7jur"],["C1H45C2H33C2H5C1","t__ijEvK_zmOw59Pnhuo8Qp4sQ77ndue6FljvL35oHr43tpBq32kl-ti0dlgtHzCooptyyoPqOxElTskvIm4qOuMpQoBtQmzqhrqlDrkp7n1oboyoon1n4lYqwmDlNprkOn7nDi8mHpZgqk7pGfEn9mSddm0oPbVk7qPZ5nUniZbpZl3Xqm9okVzl2p-VKo5m6UJqHmpR7njpxQroSozQZrmmBOoqsn2Mbo3qEMErgnbLUtmmHI8repNHcrGqHHXubnIFvu-nvDSsmrHDKs_sSD8wGvUCYvbv0FGtavHHqvmyYIpvXybJHr-vNKQr2vuM3t9y3Nts1xuNpplu7Pdqfw0R4r-zFSHpXwmSanAuyUko8xnWgpbx7W3mCulXvl0vGaLoOxVcBmbvKeHkwtke2nswofzo7xVhrmHucjdmgvJj1p3yRlBpIw_nTm2uroUpMxEotrozHqdphwjsmowvytBsGy7tBtl1UtnrOzfvdpB1Wv9mKzeyik1zs08nR3D1Smo2n1tjP0r4cj51-7ijT"],["C1H45C2H33C2H5C1","tb_jbEwH_0dFyS9PdOxp8QgcuV77fsvL6Gc4xK36equ33thMsX2lfLuX0ddWvszDgMsnyyhtrdxFe8uSvJfAtmuNiRqbtRhYrlrqekt9p8gWrwoyitpfn4gTr3mDeksbkNhcpOi9hVqjgrfEr8fEhwo9ddiUplbWfsskZ6gnraZbj0orXqiqqWV0gRtLVKiFrRUKkxpqR7ivssQrhrtqQZk-qzOoltrYMajLuqMFkNtkLUnZrZI-mNt2HikSwUHPmwuIFiowtGDdmQwNC4k5ywDznC1KCtkz0jFQih1AHuk43uI0jG1-JJgKzMKQhu0wM3jO2yNtgl0FNqedyNPdgv0mR4g-1GSIdjxwSac6xRUlfhz6WgeZyVW4bYvZXwc_xJaLexyDcCcCvUeHbzvke3fIy0fzehx5hrbxvqjddqyEj1gH0SlCd0x_nTcmxUoVf00potgl1Oqedsypsnebz0tChq3QtBhO4Atod81RvedG1Tv-Zry_yjZk0g08bg2-1TZK0y1uWizg4dYI0S7jW7"],["C1H45C2H33C2H5C1","on_jUjr-_0Uzt49PTvvE8QWyr478X9rD6FVJts36VjtJ3uY7p82mYmqo0eV-tTzDXpriy0ampExFY6revJXasruNaiphtSbio9rrYhr7p8YurWozb7oJn5bHpMmEYZrOkPafoei9cIoYgsZhq_fFbCozdedHn4bXakq5Z6ZurqZcdDovXrdjo2V1apsNVLaosDULd7pmR8dGrkQsajuLQaczsMOpe-rSMcciumMFbnvaLVe4s1JBfEtvHgcIxLHJc0wlFuf1umDbeRwjDJbfz3EAb40ZCsYvycFMXR0UHuYm1hI9VmybJGUKxDKQXEzMM4XezcNtUJwBNqT2vsPeWxx1R4VqwYSIShtOSbTzuPUlWQv2WhT4s5W4SNrTXwVJtuaLVrtAcCS5qleIUMsne3W2vAfzUksuhsSxr5jeVkvPj1WUv3lCTKtRnUTZuboVWexqotVTwkqeSju0snUkxktCWp0NtBUazCtnRQwSveSBudv-PIsdyjQTuy09RGvm1TNysU1vMxsH4dOzsH7iNY"],["C1H45C2H33C2H5C1","hD_kRvkA_0QIlD9QOOnt8RQJlp78S1jc6GQ6l436P2nP3uS-kX2lUajh0eR1mqzDRzmxyzVPjyxFVJlBvJSmnsuOUllltRXGjgrrU3mGp8TcnVoyWbkMn5XfjnmEUnmdkOVTlCi9YKjhgsWAmjfFV3l0ddYzjsbWXJlxZ6U1oNZcXNmBXqZMkjV0WsnXVLU4pAUKXumgR8YWmyQsVJqMQaVopsOpYinoMbW9p7MFUasXLUWuqWJBYVpiHiVXsrHNT8twFqWurKDYWkrLDKTIuVD1R9tTCmO6rCFFOYtMHvO1sfIpLkpGJBMHpjKRPQrkM4OcqANuLgm8NqNFoPPePvpdR5NqmjSILykkSbOjmvUlQFm0WhNNjaW5NZjqXwQul_aMP5j4cCN7iieIQUlqe3Remdf0ORjlhsN-kYjfQynmj2PnmblCMokXnUOOnAoVQLpFouNemtqeLvmTsnOYpvtDOqqxtCLXoFtoJTmLveLbjFv_J_iByjMDka09LfjU1TIQgA1vJKg74dK_gK7jJy"],["C1H45C2H33C2H5C1","ZJ_iTdaw_zQfal9POUd38QOgdm77R4as6GRccL36PPfA3tRIdY2kT5bR0dSLd5zDQcf2yyTSdSxEU0c8vISAgRuNSMf3tQVfc6rqUveVp7SIg_oyT9e7n4Wjc4mCUdfokOTff_i8WpdkgqVqgBfET6hBddWxeUbVWiezZ5TciJZbUIhaXpW_ezVzVrgLVKSnjGUJUHhVR7WAf2QrTKi-QZRtkIOoUahiMbUNiFMFQ0lYLURckqI5TwiLHmRwkUHQPBmkFsQ_kPDYR_ioDIO_kND2MAhdCqKNfWFILKhpHkKZf0JDH6dHJJKBe9KQMtgNM4K8dTNuJUbmNqMUeHPdN1eAR4LbaiSILcaZSaO2dCUkO8bjWhMgYyW4OgazXvRKcTaLPMZecBOsZpeHRbc5e2Qtb0fzNlZPhsO5bbjdQ0dgj1OFa5lCMOaCnTOrdToVO4dlotLfaoqeLVbvsmNxextCMId1tCIzaetnIjaBveLYWpv-L2W3yiOJYk08MYV41TKQTm1uM1VX4cN3UE7iNR"],["C1H45C2H33C2H5C1","Te_jZJTO_zVyR79QUDUx8QSbWX77VaTt6GWnTw37T9XK3tUBXR2lXPUk0dW7V3zDUDZByyVZXtxEYEV5vJV4YzuOUQaOtRXPXVrqYMXHp8VPaXozVWaAn4YqXJmDX_Y9kOVra9i9YKYYgrYpZgfEV1b4ddXtZfbWY9YPZ6WGbbZbU3cVXqXsZbV0X-Y9VLUqcOUKUWbvR8W5Y9QsVSa0QaSZdPOpUDa9MbVSZlMFSIctLVQ3dGI8TQZ-HmSwaVHSPTdbF0PpcBDdRuZNDEPyZsEMMoWtC6LtU2FENvWLH7MZTGJULqR0JTO3UvKQQVU2M5OLRiNuOXRsNqRzUoPdRuTQR4PxQVSIRoSCSaUlUVUlTPRvWhR_QgW4VKTpXvWUT2aLT2RLcCU8SyeHXKVKe3UzSkf0SwRGhrVQT-jeVsUQj2SRRDlCSGRpnTUpUhoVTES7otQDQWqeRgSmsnS9UStCP8RstCNpOutoPPP3veR3NRv-UFOsyjV5PL09TfLy1TTJLP1uWiNR4dWdL37hWp"],["C1H45C2H33C2H5C1","Ry_ihAPx_zeTNu9PdiPR8QapSN77cUQn6GewPO36ceSI3tatT82kdWRh0deiRDzDbbUcyya2UwxEd0SDvJc9TpuNaAWctQbwUhrpeISwp8bwVioxaGXAn4dEUQmDeDUhkObIXji8cJVogqd7VEfEa9YFdcbRWvbWdmUJZ5b4WLZbZIYcXpa_WJV0c0T9VKaRWjUJYQXiR7apUTQrazUUQZXXXQOoXdV_MaZuTJMFXyVFLUVEW9JBWzULHbYASgHRU9VKFaT6VaDOWhSBC1W9QHDiUNNRCWVwNPFJXtNQHlVTKNI2WaLDJCZxOGKQY5NAM4XBKUNuY-MUNqbyOwPdaHMiR5ZOLFSIcXOGSad8PTUkbkMdWhb5NIW4fPQYXvehPPaLcWNlcBesQIeHftQ3e3ccNkfzcGNrhsfAQWjed0Ovj1ayL8lCcYNznTeMPYoVbTMaotZoLCqecONtsmcRNgtCY0KFtCYSIbtobNK0veczJ0v-gEMAyig2LH08ejIE1TgGJb1ujPLG4diEKC7ijA"],["C1H45C2H33C2H5C1","Um_iomRd_znZPU9Pn2PD8QkmSb77kZSZ6FnUP_36mKRf3tjGUc2kkWTC0dmqQ9zCkSTgyyh-VXxDkTSnvIlCSYuNhtVrtQhqVVrpktSjp7jpUAoxgwW2n3icVDmCkxTtkNiKWzi7hYWJgpj7UEfEhtWxdcgXW5bVjDTxZ5i_T_ZaflW7Xpf8V-VzisSwVKhvT1UJeoV8R6gITVQriAReQZfFT_OodmUJMagMQtMFgGQ4LUcvTWI9dNRlHqf1OhHOeSQJFvbtRaDZd2OzDRgLL2D5eWKLCxhJLXFMjQKSHyhPINI7jrKtJPmANCKQjvLIM5ivJ6Nvl1NGNqnIORPdkbL7R5k2MZSIoSPySan-PiUllVNUWhnJPrW4pnSCXvnQP4aLmCPxcBo6SdeHoYRUe3lPOXf0mvQBhrpHRpjdmsOpj2lANKlCn0PtnToXPeoVlFMFotlRMUqeoNOlsnmyMjtCkAJZtClYJltpovMcveozNXv-sGPoyjrkNp09qHL61TtEOw1uu-Pj4ctGPJ7hud"]],"x":""},"hb":{"st":0.0149,"r":33.0,"c":[["C2H16C1H23C7H22C8H9C5H19C5H21C3","MwnhiqMqrXiFKVtRktIVwIjbKly2k8Nqw8iuLdx1fmLK1hghO31yhFQA0EdjNI2NbeOb5fc1SU45cjR93hYyPk6cX3S38vY5U46kWfSY7yTtT38RQHX77bRTWk3iRpY62cOlcO4WPTcD25TCbVzJRYegzmPYg600Seflx0Urg6vRR6kcxDRokvw6Vjj9tDVemssOSopiuDUbovs9YIntpGXQpkn9UDoHkVT6kqmASmmWm8PWmRjAOSifjgNMjlmvKumflTInkdmqFNkaqhGkm-tYGRnVuKJ-phxrJonz0QLrlC2RJ-kSzfHJhFzvFdgUv1GPgrwoKLeiz0J0bxx7H8bqu4KdbdxZNlYNy8MIWkvpLpXaugPWV3x3QsSoxsOyR-uMQKSZveTuQFydS0NQvzRuNntoVHNMxHXaJtxwVNIjuQWCKFtdZtG5riaxHPowXuK8orWjKhlEVmIHllSyJ7pBR3NtnaRbMcj0P7OIkgMVRqlTN3RkiaQgRHfsNhUFhhLmWohYOkVWdlPoVccGL_YBeBJ-ahgRLva-d2O-c5gVRSd9efUublgIXlephdZufZkVXKbul-XxdMnNbcgSovZ3eTrCXSbkr7aNevtIcggFvnZgcixKYycLyBcofoztcheo1yZTbO3Ca9dL4DeOf46GcIdC8OaMZ-8qc3b9-MgMYV_0hkV98jhBYj5oiBXf5Pl0X617n7UQ1HngUU1ijlX4zajTV-wilHSywqiwU3w2faXOtxgiT3rvhHSVsxdrVlrnbpVpoKdiR5njcYSfoiYpVrl8YyTZjEaJQjjjXdTdjjUlVCgAV8RbeiWlRDcITYU3a1ThT8XAUr"],["C3H38C8H27C8H9C5H19C5H21C3","0qpFhP2YqheI1Rt-ca3OwMaE5KzPa12b1bZLzYzHbQ1Nzyeq1p3deDx54KdGwm2MgqzB4Yi0x57thQuA7bhyug6BlZwW9emUs9_Flwqy8moEpf9rr2qF6Btane6awbka71uHlC5GrJlb2Vt9h_3LvrgK3XsFhez4qygvx8uNdNzSuYcNypqmdqu5rIbGuXt5YGwGr6YhuVoPZgqtpwXeqltKYsm_uVcTovu9aQqMyRa2mp0Deenu1udFrR29Z7q-5PcFsd8fb4v56UYLw47GVOyA4hV7we0uSJwXziSLzKw6Uo0ruLUr4OwGVS2XzoYY0byHaE3UwZZ35rzga1272ReN344Kfi0O4ufHzm06hL2uz8kI152mkXyO1Skrzpxmnk1yympgzS0GpIwqw9qAzcuYtH0rwWunxFwOt3w5sTvw0ir-y_zBtly0wCrUzEyQoC2qzBpG31vBo_18uLlk5frxkZ4zpnoM0lpipL0tl6qe3emutG12qTtzyUoWupzhk7wOyslizzvLnTy_uSkIwxuziDz1sqkF2KpvkSz5pkgVzUqTe224oihg5KmKjs3Hkog900kJjaxqjXhMuPmGjBrpjEjlpAiam6rImDoQqNlCoJmVhdpvm7jVsxo5l-tOl8jFtnjOhAwRlekgyPmDk5yfiChAz6hxh72hkjlM36iwjI4QfcgN6WhQi98ljBla9Qf8ir9Vc6kk9kZkoH9fbCnh5ib8oQ4kYJn-0vWwr_0XXAr91maqo7zPbmq_wPaNuKw8cdr9xNfvqJt1e2tmsFevubtwibq_s4kBrRpCivvKozkPt-qHnvq6nen6tNkfm9wCllpdtQlysZr8iSrXvzglq_v9e9u0sOdhu1sLZbwF"],["C2H16C1H23C7H22C8H9C5H19C5H21C3","NLYZZvM6UZadLUSMXQJAPLX7MCM_W_OTO0ZqLaN8ckLeKYbrPYKIb2PhL2fJMnJhg5OQGqfsR7HXg_QzIykkOUFckuRdDDkNTHFbnZQcEVp4RKDxtMVREis_UPIhsRVsJlv0ZBHkviZhJLr7YzM0tNbtMgwBebLHtXdeOTq1eYQzt5hqO8usirPEq7h1TGq4j_T6uNnNR-s1nDTQpIl2XDprnQX_tIlebqtKiJaAtvjSZDxijIdAydfEcdy3fjZb1oiRap4WfyZD7Jf6Vf5tiqSl6DjZRy2MlqOa3ClALW01h8Jh2bgcMr4YcuMS5zcMP_5Rc-Pn1KazMP1GX4OC2uYCRN0XYTO1xWU4NHyPTFQfyeUfRjuvTaOHtPPyOVulPOR_tUQXQhpiNzNdp9LGQLquMISVncLzO3lJH_OQmwHXRzlnJCSfikGBUzg7FwXTkDJbXkliJGbImpGXaTpLHnXOqhLUYsrSJ6cdsdLFcKwMOva3vTO-dyskOJgSvmQseixzTweqvgSxiauNSNkHx5UHiA0XXPfsy7YBiQv_abfqt8b7hMqyaFf5nXdheklxdjbpocaRaDnJcOY5j3fDXQmBcpU9oHaZUAk0dySri8esQgmTbMPAmRbnN5iffGMajUdcKKmSaTI4j9dBH8hDfHF0j0b0DylLZkDbh1cYBhe-Y0AodCWQDidRY4GkcuYwGrY2ZeJ7WwVvK9WdVHKRabYYMlbNW3PnZITRPia1U2PLeeXPSXd1UEUecfR7TSfiU0UQiZVHX0gbRNYmgwRXXaksUbZ-lBSUc9jTPLcelnRhcYpDTTf2n5P4htmbPFkApsS2lTqWSQo4o8"],["C3H38C8H27C8H9C5H19C5H21C3","0eW3iq0rVumV0JR-nI08QJqu2zMrpvz9KrrbxdM5of0aMJli0MIemMwYIDmgwSJ_iozPHxhDxvEeihuPE3g-vTGSddxhC2cxt9A_c0sJDwaAriCsWWsQGIUmqFFSRxnED-TInAG3WMoCJwTokvI6RJifImUMjrMMV1jXOLSbf3MgRmeVNeU_fkRGUqdoRfRYaQPzS9aJRmWYbUVRVOaFVWRSbUY7QlfAXXQneAVoNFelZdLdicYGK2hoUtJKfKVgGRhkTdDcg5QAFwduOuEkZvOaF1aTPUKKWUPqKRVfNQNTXWK6QCYHHSOMY7JUK6b7LnM-dSIVO-dlF_MFfDI4JYioHkIRkDLRH0jHMALxlAIuM0oQJsKsokNSMHnwMLPprDJzPitSM0N_sYPLROsoMoUBwFLgSfxjPIS0v4POWix3L4XB1FNqWR0xQXY20fN6bx4oNMa75CQubz3NSGe15HUqgP5VW0c119WnbG2PaUZi5yZhXi4PV9Wa0sXUU62CbLTj2AZ_PtygYXPyxVbiSGyNd5O7whbsMes4bSOGtDfmOducg3K7tQd3IcqNcDKRogfDMMnVcqPOl8eiSooJdKVok3coXpkaZOVZn8X2XGmHYDaxiyWNZdk0TIX9m-S5bVjnSXdUiHP2aylfNya3lDNde8hWMReQisJbbvlmIHeNi3HthKgVFtetjPDYdUlLClg7iECkjejECknUm0CpmhmoGdlbmWHppNmCLTqjp2Lxq7quKfnVn7M-l8poP-nytDPHmKrhOxicppSSjDtCUMjuumSegZrqTZd7rXXJfXvcXMeyvGWDbGsLYjaGuLbibrxjaRZivaaMWJt7d3WzxhffXmyRgsTwu8iiTQu1mhSK"]],"x":"ZPn3LpW4p9PmaNoBSyc-mWOwYUofMVXEpeLwWZqGM0XIppOKVQrIMuWxptKOV3oyJ0U-p_H5WApAHaUiobHzXVpmQyXFqESHYGpbTEZGotSOVvq3SaX-pbUjXyqiVXbMnRR9chm3ScdamfRWcfmpP-c_mwT5evlzRSfwmQSJcImnNncomWMFbkmuLSamncL7d_lfLpbsmuJscJn5JScqoKHLb1pEHJc0nUG3YOo1NrYpo9QybTnGQca3nCNaZcnkPGoXrY2Bq5sqxwm8rFu5kdpuzJpUr51Hqjsr1crXtP0WqhshzIsqt80PrAtB2_r7r63jsyr25XrVr_50tWrd5QqDsRwlqdsovCpYsKuYoPrivarwtMu3pJsNsupntUsBl5qlv9kjqQvVjop1wkk2qAxmkAqUt4iRpRwshPptwAlQqK0Tk2p21xmHqN2ZnGq-1ejZpY2Nl5qg4Dllr94jl7sX6blPtd6elyrL66pSr3zoovrpwtmJqixZmhqr0Fn1q1ybVxYGy5TxWFupXyYCsKZ7ZvwYU7Xcx3TsWlyVTFV7xST9WawCR2VExCS-WYzwR6Xlz_RAW22FSQXZ2jQcXX1rUiWetgUnV5r_VoWmrYWeXYseTbVLrkWBWbpvVgVTpOYkYqtDaEZFsqarZnt7ZoZjvFasZHrPcCaEuLdUZstZY1ZYxaZFZ1y_X8ZSznW9YyyraWajzfX0ZT1SYWYC1zX6X43xXuW533YsYt4JVBXRwfV0XQtqYcY_ufXdY7xXWiYavar7UdMDtvTMQgpqUtSqnoWTOKs4T3NCuLS5MtusSkN6toTUPBv0RrOSuvSoLEvTTvKuv3UOIVwIS4IxxlU5Ims8TmRntATXS_r6T3TmrBUaSfuOSzTlrhT4VOrlS_VtozVKRvnMVxR3mtWSQmn5V9PqmXVoTUlbWzQQkSWVQuo3V8NFogV8Lrp3VaLBqsUtL_nTWqK9p6VNJapHUDI-pvTYHEoPUEGrqaT-GysrT6OarlULROpBVVQVqDVGNXq-U-PU","b":[[4,0],[5,4],[6,5],[7,1],[7,6],[8,6],[9,5],[10,9],[12,11],[13,11],[14,1],[15,14],[16,15],[17,2],[17,16],[18,15],[19,16],[20,19],[21,2],[22,21],[23,22],[24,3],[24,23],[25,22],[26,23],[27,26],[28,3],[29,28],[30,29],[31,0],[31,30],[32,29],[33,30],[34,33],[36,35],[37,35],[38,4],[38,7],[39,14],[39,17],[40,21],[40,24],[41,28],[41,31],[42,38],[42,41],[42,39],[42,40]],"fe":42,"n":43}};
+/* ---------- the protein: one smooth ribbon swept along a path ---------- */
+const M=4096,RING=12,TWD=1024,RW=TWD>>0&&M/TWD;
+const LIB=`#version 300 es
+precision highp float;precision highp int;precision highp sampler2D;
+uniform sampler2D D;uniform int SA,SB;uniform mat4 XA,XB;uniform vec4 FA,FB;uniform vec3 CA,CB;uniform float mixk,T,still;uniform vec4 part[8];uniform vec2 fold;uniform mat4 VP;
+const int M=${M};
+vec4 F(int s,int g,int i){return texelFetch(D,ivec2(i&${TWD-1},s*${RW*3}+g*${RW}+(i>>10)),0);}
+/* a slow, loose thread: where every piece starts before it finds its place */
+vec3 loose(float s,float sd){return vec3(sin(s*31.+sd+T*.21)+.55*sin(s*67.+1.3*sd-T*.17),cos(s*27.+2.1*sd+T*.19)+.55*sin(s*59.+sd+T*.23),sin(s*37.+.7*sd-T*.16)+.5*cos(s*71.+sd))*.52;}
+float sm(float x){x=clamp(x,0.,1.);return x*x*x*(x*(x*6.-15.)+10.);}
+/* F: front, spread, size of the loose thread in px, hide what is not made yet */
+float ready(vec4 f,float u){return u<0.?1.:sm((f.x*(1.+f.y)-u)/f.y);}
+vec3 place(int s,mat4 X,vec4 f,vec3 c,int i,float u,int pt){
+  vec3 p=F(s,0,i).xyz;vec4 o=part[pt];p+=o.xyz;vec3 q=(X*vec4(p,1.)).xyz;float k=ready(f,u);
+  if(k<1.){float z=float(i)/float(M);q=mix(c+loose(z,float(s)*2.)*f.z,q,k);}return q;}
+vec3 hue(float v){vec3 a=vec3(1.,.36,.12),b=vec3(1.,.66,.22),c=vec3(.2,.66,.93),d=vec3(.035,.17,.86);return v<.33?mix(a,b,v/.33):v<.6?mix(b,c,smoothstep(.33,.6,v)):mix(c,d,smoothstep(.6,1.,v));}
+vec3 tone(float t,float l){vec3 c=t<.5?vec3(.035,.17,.86):t<1.5?vec3(.21,.16,.88):t<2.5?vec3(.02,.42,.78):t<3.5?vec3(1.,.36,.1):vec3(1.,.62,.2);return t<2.5?mix(c,vec3(.24,.68,.95),l):c;}
+`;
+const VS=LIB+`
+uniform int pass;out vec3 vN,vP,vC;out float vI,vE;
+void main(){
+  int i=gl_VertexID/${RING},j=gl_VertexID-i*${RING};float a=6.2831853*float(j)/float(${RING});
+  int i0=max(i-1,0),i2=min(i+1,M-1);vec4 t=F(SA,2,i),n=F(SA,1,i);int pt=int(t.z+.5);
+  vec3 p0=place(SA,XA,FA,CA,i0,t.w,pt),p=place(SA,XA,FA,CA,i,t.w,pt),p2=place(SA,XA,FA,CA,i2,t.w,pt),N=mat3(XA)*n.xyz;
+  float sc=length(XA[0].xyz),k=ready(FA,t.w),w=F(SA,0,i).w*sc,h=n.w*sc,w0=F(SA,0,i0).w*sc,w2=F(SA,0,i2).w*sc;bool ball=t.x>2.5&&w>0.;
+  float thin=.34*sc;if(w>0.&&t.w>=0.){float e=smoothstep(.45,1.,k);w=mix(min(w,thin),w,e);h=mix(min(h,thin),h,e);w0=mix(min(w0,thin),w0,e);w2=mix(min(w2,thin),w2,e);}
+  float hid=mix(1.,smoothstep(.3,.75,k),FA.w);w*=hid;h*=hid;
+  vec3 C=SA==1?mix(hue(t.y*.98),hue(1.),0.):mix(hue(min(k*1.02,1.)),tone(t.x,t.y),smoothstep(.75,1.,k));
+  if(mixk>0.){
+    vec4 tb=F(SB,2,i),nb=F(SB,1,i);float g=sm(mixk*1.55-t.w*.55);g=clamp(g,0.,1.);
+    /* the thread travels unwound along a loose curve, and winds up only once it has arrived */
+    float un=(1.-smoothstep(.72,1.,g))*100.,sw=sin(3.14159*g);sw*=sw*150.;
+    vec3 b0=(XB*vec4(F(SB,0,i0).xyz-F(SB,1,i0).xyz*F(SB,2,i0).w*un,1.)).xyz+loose(float(i0)/float(M)*.55,4.)*sw,b=(XB*vec4(F(SB,0,i).xyz-nb.xyz*tb.w*un,1.)).xyz+loose(float(i)/float(M)*.55,4.)*sw,b2=(XB*vec4(F(SB,0,i2).xyz-F(SB,1,i2).xyz*F(SB,2,i2).w*un,1.)).xyz+loose(float(i2)/float(M)*.55,4.)*sw;
+    p0=mix(p0,b0,g);p=mix(p,b,g);p2=mix(p2,b2,g);N=mix(normalize(N+1e-5),normalize(nb.xyz+1e-5),g);float mid=1.-.75*sin(3.14159*g);
+    float ar=un*.01;w=mix(w,mix(F(SB,0,i).w,min(F(SB,0,i).w,2.6),ar),g);h=mix(h,mix(nb.w,min(nb.w,2.6),ar),g);w=mix(min(w,3.4),w,mid);h=mix(min(h,3.4),h,mid);w0=mix(w0,F(SB,0,i0).w,g);w2=mix(w2,F(SB,0,i2).w,g);C=mix(C,hue(tb.y*.98),g);
+  }
+  vec3 d=p2-p0;float L=max(length(d),1e-4);vec3 Tn=d/L;N=N-Tn*dot(N,Tn);N=length(N)>1e-4?normalize(N):normalize(cross(Tn,vec3(.31,.2,.93)));vec3 S=cross(Tn,N);
+  float c=cos(a),s=sin(a),x=sign(c)*pow(abs(c)+1e-5,.8),y=sign(s)*pow(abs(s)+1e-5,.8);
+  vec3 q=p+S*x*w+N*y*h,m=S*sign(c)*pow(abs(c)+1e-5,1.2)*h+N*sign(s)*pow(abs(s)+1e-5,1.2)*w;m=length(m)>1e-5?normalize(m):N;
+  float dr=clamp((w2-w0)/L,-3.,3.);m=normalize(m-Tn*dr*(ball?1.:c*c*.7)+1e-6);
+  vN=m;vP=q;vC=C;vI=s*step(h*1.4,w);vE=t.x;gl_Position=VP*vec4(q,1.);}`;
+const SH=`
+uniform sampler2D Z;uniform mat4 LP;uniform float soft;uniform int taps;
+float ign(vec2 p){return fract(52.9829189*fract(dot(p,vec2(.06711056,.00583715))));}
+float shade(vec3 w,float rad,float bias){if(taps<1)return 1.;vec3 s=(LP*vec4(w,1.)).xyz*.5+.5;if(s.x<0.||s.y<0.||s.x>1.||s.y>1.||s.z>1.)return 1.;vec2 ed=min(s.xy,1.-s.xy);float far=smoothstep(0.,.12,min(min(ed.x,ed.y),1.-s.z)),r=0.,a=ign(gl_FragCoord.xy)*6.2831;
+  for(int i=0;i<taps;i++){float f=(float(i)+.5)/float(taps),q=a+float(i)*2.3999632;vec2 o=vec2(cos(q),sin(q))*sqrt(f)*rad;r+=smoothstep(-.0012,.0012,texture(Z,s.xy+o).r-s.z+bias);}
+  return mix(1.,r/float(taps),far);}`;
+const FS=`#version 300 es
+precision highp float;precision highp sampler2D;in vec3 vN,vP,vC;in float vI,vE;out vec4 o;uniform vec3 eye,bg,Lk,CA;uniform float dark,Rp,srad,flat_;${SH}
+void main(){
+  vec3 N=normalize(vN),V=normalize(eye-vP);if(dot(N,V)<0.)N=-N;
+  float nv=max(dot(N,V),0.),nl=dot(N,Lk),sh=shade(vP+N*2.5,srad,.0016);
+  vec3 c=vC;c=mix(c,mix(c,vec3(.62,.86,1.),.34),smoothstep(-.1,-.5,vI)*step(vE,2.5));
+  float wrap=clamp((nl+.45)/1.45,0.,1.);wrap*=wrap;
+  float core=max(flat_,smoothstep(.1,1.05,length(vP-CA)/Rp));
+  vec3 sky=mix(vec3(.95,.98,1.06),vec3(.42,.55,.86),dark),gnd=mix(vec3(.62,.66,.82),vec3(.10,.12,.26),dark);
+  vec3 amb=mix(gnd,sky,N.y*.5+.5)*mix(.55,1.,core);
+  vec3 key=vec3(1.05,1.,.96)*wrap*mix(.18,1.,sh);
+  vec3 r=c*(amb*.62+key*.95);
+  /* light that leaks through the thin edges */
+  r+=c*pow(1.-nv,2.)*(.35+.4*max(-nl,0.))*mix(.7,1.1,dark);
+  vec3 H=normalize(Lk+V);float nh=max(dot(N,H),0.);r+=(pow(nh,90.)*.55+pow(nh,14.)*.10)*mix(.25,1.,sh);
+  float fr=pow(1.-nv,4.);r=mix(r,mix(vec3(1.),vec3(.36,.72,1.),dark),fr*mix(.42,.5,dark));
+  float z=clamp((-vP.z)/(Rp*1.15),0.,1.);r=mix(r,bg,z*mix(.5,.55,dark)*(.4+.6*z));
+  r=r/(1.+max(r-.85,0.)*.55);r=pow(clamp(r,0.,1.),vec3(1./2.2));o=vec4(r,1.);}`;
+const BV=`#version 300 es
+out vec2 u;void main(){vec2 p=vec2(gl_VertexID==1?3.:-1.,gl_VertexID==2?3.:-1.);u=p;gl_Position=vec4(p,.99999,1.);}`;
+const BF=`#version 300 es
+precision highp float;precision highp sampler2D;in vec2 u;out vec4 o;uniform vec3 eye,bg,CA,glow;uniform vec2 hv;uniform float dark,Rp,wall,shk;${SH}
+void main(){
+  vec3 d=vec3(u*hv,-eye.z);float t=(eye.z-wall)/eye.z;vec3 w=eye+d*t;vec2 q=(w.xy-CA.xy)/(Rp*1.9);float g=exp(-dot(q,q)*1.1);
+  vec3 c=mix(bg,glow,g*mix(.9,.62,dark));
+  if(shk>0.){float s=shade(w,.034,0.);c*=mix(vec3(1.),mix(vec3(.70,.78,.93),vec3(.42,.45,.6),dark),(1.-s)*shk);}
+  c=pow(c,vec3(1./2.2));o=vec4(c+(ign(gl_FragCoord.xy)-.5)/160.,1.);}`;
+const DV=LIB+`
+uniform float dpr;out vec4 v;float h1(float n){return fract(sin(n)*43758.5453);}
+void main(){float n=float(gl_VertexID);int i=int(h1(n*1.17+3.)*float(M-1));vec4 t=F(SA,2,i);float k=ready(FA,t.w);
+  vec3 g=vec3(h1(n+.1)+h1(n+7.7)+h1(n+2.9)-1.5,h1(n+.5)+h1(n+5.1)+h1(n+9.3)-1.5,h1(n+.9)+h1(n+4.4)+h1(n+6.2)-1.5)*1.5;
+  g+=.12*vec3(sin(T*.3+n),cos(T*.27+n*1.3),sin(T*.24+n*.7));
+  vec3 p=place(SA,XA,FA,CA,i,t.w,int(t.z+.5))+g*FA.z*.72*pow(1.-k,.8);float a=smoothstep(0.,.35,1.-k)*(1.-smoothstep(0.,.35,mixk))*(1.-FA.w);if(t.w<0.)a=0.;
+  gl_Position=VP*vec4(p,1.);gl_PointSize=a>0.?mix(1.6,4.6,h1(n*2.3)*h1(n*3.1))*dpr:0.;v=vec4(pow(hue(k),vec3(1./2.2)),a*.5);if(a<=0.)gl_Position=vec4(2.,2.,2.,1.);}`;
+const DF=`#version 300 es
+precision mediump float;in vec4 v;out vec4 o;void main(){float r=length(gl_PointCoord-.5)*2.;o=vec4(v.rgb,v.a*smoothstep(1.,.35,r));}`;
+
+/* shapes: every sample holds a place, a flat direction, a width, a thickness, a colour and a part */
+function shape(){const A=new Float32Array(M*12);let k=0;return{A,at:()=>k,put(p,n,w,h,tone,lite,part,u){if(k>=M)return;const a=k*4,b=(M+k)*4,c=(2*M+k)*4;A[a]=p[0];A[a+1]=p[1];A[a+2]=p[2];A[a+3]=w;A[b]=n[0];A[b+1]=n[1];A[b+2]=n[2];A[b+3]=h;A[c]=tone;A[c+1]=lite;A[c+2]=part;A[c+3]=u;k++},end(){if(!k)return this;const l=k-1;while(k<M){for(const o of[0,M,2*M])for(let j=0;j<4;j++)A[(o+k)*4+j]=A[(o+l)*4+j];A[k*4+3]=0;A[(M+k)*4+3]=0;k++}return this}}}
+const V3={s:(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]],a:(a,b)=>[a[0]+b[0],a[1]+b[1],a[2]+b[2]],m:(a,k)=>[a[0]*k,a[1]*k,a[2]*k],d:(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],x:(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],n:a=>{const l=Math.hypot(a[0],a[1],a[2])||1;return[a[0]/l,a[1]/l,a[2]/l]},l:(a,b,k)=>[a[0]+(b[0]-a[0])*k,a[1]+(b[1]-a[1])*k,a[2]+(b[2]-a[2])*k]};
+const mix=(a,b,k)=>a+(b-a)*k,cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),sm=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)};
+const spl=(P,t)=>{const n=P.length,i=Math.min(n-2,Math.floor(t)),f=t-i,q=k=>P[cl(k,0,n-1)],b=[(1-f)**3/6,(3*f**3-6*f*f+4)/6,(-3*f**3+3*f*f+3*f+1)/6,f**3/6],r=[0,0,0];for(let j=0;j<4;j++){const p=q(i-1+j);r[0]+=p[0]*b[j];r[1]+=p[1]*b[j];r[2]+=p[2]*b[j]}return r};
+/* bend the control points until the smooth curve runs through the real ones */
+const through=P=>{let C=P.map(p=>[...p]);for(let r=0;r<9;r++)C=C.map((c,i)=>{const s=[C[Math.max(0,i-1)],c,C[Math.min(P.length-1,i+1)]];return c.map((v,j)=>v+P[i][j]-(s[0][j]+4*s[1][j]+s[2][j])/6)});return C};
+const B64='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_',unp=(s,st)=>{const o=[];for(let i=0;i<s.length;i+=6)o.push([0,2,4].map(j=>((B64.indexOf(s[i+j])<<6|B64.indexOf(s[i+j+1]))-2048)*st));return o};
+function ribbon(S,cnt,P,ss,tone,part,u0,u1){
+  const n=P.length,N=P.map((p,i)=>{const a=P[Math.max(0,i-1)],b=P[Math.min(n-1,i+1)];return V3.n([0,1,2].map(j=>2*p[j]-a[j]-b[j]+1e-4))});
+  for(let i=1;i<n;i++)if(!(ss[i]==='H'&&ss[i-1]==='H')&&V3.d(N[i],N[i-1])<0)N[i]=V3.m(N[i],-1);
+  let Q=P.map(p=>[...p]);for(let r=0;r<2;r++)Q=Q.map((p,i)=>ss[i]==='H'||i<1||i>n-2?p:p.map((v,j)=>(Q[i-1][j]+2*v+Q[i+1][j])/4));
+  const NN=N.map((v,i)=>ss[i]!=='E'?v:V3.n(V3.a(V3.a(N[Math.max(0,i-1)],V3.m(v,2)),N[Math.min(n-1,i+1)])));
+  const C=through(Q),W={H:[1.32,.27,.0],E:[1.12,.30,.38],C:[.34,.34,1]},prof=P.map((_,i)=>W[ss[i]]);
+  const tip=new Float32Array(n).fill(-1);for(let i=0;i<n;i++)if(ss[i]==='E'&&ss[i+1]!=='E')tip[i]=1;
+  for(let k=0;k<cnt;k++){const t=(k/(cnt-1))*(n-1),i=Math.min(n-2,Math.floor(t)),f=t-i,e=sm(.15,.85,f),a=prof[i],b=prof[i+1];let w=mix(a[0],b[0],e),h=mix(a[1],b[1],e);const l=mix(a[2],b[2],e);
+    for(let q=i;q<=Math.min(n-1,i+2);q++)if(tip[q]>0){const z=q+.35-t;if(z>=0&&z<1.75)w=Math.max(.34,1.95*z/1.75);else if(z<0)w=.34}
+    const end=Math.min(k,cnt-1-k);if(end<3){w*=end/3;h*=end/3}
+    S.put(spl(C,t),V3.n(spl(NN,t)),w,h,tone,l,part,mix(u0,u1,k/(cnt-1)))}}
+function ball(S,c,r,tone,part){for(let k=0;k<16;k++){const a=Math.PI*k/15,y=-Math.cos(a)*r,q=Math.sin(a)*r;S.put([c[0],c[1]+y,c[2]],[1,0,0],k%15?q:0,k%15?q:0,tone,0,part,-1)}}
+function stick(S,a,b,r,tone,part){const n=V3.n(V3.x(V3.s(b,a),[.3,.9,.2]));for(let k=0;k<5;k++)S.put(V3.l(a,b,k<1?0:k>3?1:(k-1)/2),n,k%4?r:0,k%4?r:0,tone,0,part,-1)}
+function protein(d,tones,extra,spare=0){const S=shape(),ch=d.c.map(([r,s])=>({ss:r.replace(/([A-Z])(\d+)/g,(_,a,n)=>a.repeat(+n)),P:unp(s,d.st)})),tot=ch.reduce((a,c)=>a+c.P.length,0);let u=0;
+  ch.forEach((c,i)=>{const v=u+c.P.length/tot;ribbon(S,Math.floor((M-spare)*c.P.length/tot),c.P,c.ss,tones(i),extra&&d.fe!==undefined?i+1:0,u,v);u=v});extra?.(S,unp(d.x,d.st),d);return S.end()}
+const MAKE=[
+  ()=>protein(PDB.gfp,()=>0),
+  ()=>shape().end(),
+  ()=>protein(PDB.rec,()=>0,(S,X,d)=>{d.b.forEach(([a,b])=>stick(S,X[a],X[b],.26,3,1));X.forEach(p=>ball(S,p,.62,3,1))},330),
+  ()=>protein(PDB.tim,()=>0),
+  ()=>protein(PDB.kcs,i=>i%2?2:0,(S)=>{for(let k=0;k<6;k++)ball(S,[0,0,0],1.45,3,k+1)},110),
+  ()=>{/* DNA, drawn from its textbook sizes */const S=shape(),n=46,rise=3.32,tw=34.3*Math.PI/180,R=9.4,g=2.45,at=(i,o,r)=>{const a=i*tw+o;return[r*Math.cos(a),(i-(n-1)/2)*rise,r*Math.sin(a)]};
+    for(const s of[0,1]){const c=900;for(let k=0;k<c;k++){const t=k/(c-1)*(n-1),e=Math.min(1,Math.min(k,c-1-k)/4),p=at(t,s*g,R);S.put(p,V3.n([p[0],0,p[2]]),1.75*e,.42*e,s?1:0,0,0,s?1-k/c:k/c)}}
+    for(let i=0;i<n;i++){const a=at(i,0,R-.6),b=at(i,g,R-.6),c=V3.l(a,b,.5+(i*7%3-1)*.05),nn=[0,1,0],L=(p,q,t)=>{for(let k=0;k<9;k++){const e=k%8?1:0;S.put(V3.l(p,q,cl((k-1)/6)),nn,1.15*e,.34*e,t,.75,0,i/n)}};L(a,V3.l(c,a,.06),2);L(V3.l(c,b,.06),b,i*5%4<2?2:1)}return S.end()},
+  ()=>protein(PDB.rot,i=>i%3===1?1:i%3===2?2:0),
+  ()=>protein(PDB.hb,i=>[0,2,1,0][i],(S,X,d)=>{for(let c=0;c<4;c++){const Y=X.slice(c*d.n,(c+1)*d.n);d.b.forEach(([a,b])=>{if(a!==d.fe&&b!==d.fe)stick(S,Y[a],Y[b],.3,4,c+1)});ball(S,Y[d.fe],1.25,3,c+1)}},1150)
+];
+const eng=(()=>{
+  const cv=$('#gl'),gl=cv&&cv.getContext('webgl2',{antialias:true,alpha:false,powerPreference:'high-performance'});if(!gl)return null;
+  const prog=(v,f)=>{const p=gl.createProgram();for(const[t,s]of[[gl.VERTEX_SHADER,v],[gl.FRAGMENT_SHADER,f]]){const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS)&&!gl.isContextLost())console.error(gl.getShaderInfoLog(x));gl.attachShader(p,x)}gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS)){console.error(gl.getProgramInfoLog(p));return null}
+    const u={},n=gl.getProgramParameter(p,gl.ACTIVE_UNIFORMS);for(let i=0;i<n;i++){const a=gl.getActiveUniform(p,i);u[a.name.replace('[0]','')]=gl.getUniformLocation(p,a.name)}return{p,u}};
+  const main=prog(VS,FS),shad=prog(VS,`#version 300 es
+precision highp float;in vec3 vN,vP,vC;in float vI,vE;void main(){}`),back=prog(BV,BF),dots=prog(DV,DF);if(!main||!shad||!back||!dots)return null;
+  const tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);gl.texStorage2D(gl.TEXTURE_2D,1,gl.RGBA32F,TWD,RW*3*MAKE.length);for(const[a,b]of[[gl.TEXTURE_MIN_FILTER,gl.NEAREST],[gl.TEXTURE_MAG_FILTER,gl.NEAREST],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,a,b);
+  const Zs=1536,zt=gl.createTexture();gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,zt);gl.texStorage2D(gl.TEXTURE_2D,1,gl.DEPTH_COMPONENT24,Zs,Zs);for(const[a,b]of[[gl.TEXTURE_MIN_FILTER,gl.NEAREST],[gl.TEXTURE_MAG_FILTER,gl.NEAREST],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,a,b);
+  const fb=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,fb);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.TEXTURE_2D,zt,0);gl.drawBuffers([gl.NONE]);gl.bindFramebuffer(gl.FRAMEBUFFER,null);
+  const I=new Uint32Array((M-1)*RING*6);let k=0;for(let i=0;i<M-1;i++)for(let j=0;j<RING;j++){const a=i*RING+j,b=i*RING+(j+1)%RING,c=a+RING,d=b+RING;I[k++]=a;I[k++]=b;I[k++]=c;I[k++]=b;I[k++]=d;I[k++]=c}
+  const va=gl.createVertexArray();gl.bindVertexArray(va);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,I,gl.STATIC_DRAW);const vb=gl.createVertexArray();
+  const have={},up=(s,A)=>{gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tex);gl.texSubImage2D(gl.TEXTURE_2D,0,0,s*RW*3,TWD,RW*3,gl.RGBA,gl.FLOAT,A);have[s]=1};
+  const need=s=>{if(!have[s])up(s,MAKE[s]().A)};
+  const set=(P,o)=>{gl.useProgram(P.p);for(const n in o){const l=P.u[n];if(!l)continue;const v=o[n];if(typeof v==='number')(n==='SA'||n==='SB'||n==='D'||n==='Z'||n==='taps'||n==='pass')?gl.uniform1i(l,v):gl.uniform1f(l,v);else if(n==='part')gl.uniform4fv(l,v);else if(v.length===16)gl.uniformMatrix4fv(l,false,v);else if(v.length===4)gl.uniform4fv(l,v);else if(v.length===3)gl.uniform3fv(l,v);else gl.uniform2fv(l,v)}};
+  return{cv,gl,need,up,draw(o){need(o.SA);if(o.mixk>0)need(o.SB);o.D=0;o.Z=1;gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,null);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tex);
+    gl.enable(gl.DEPTH_TEST);gl.depthMask(true);gl.disable(gl.BLEND);gl.bindVertexArray(va);
+    if(o.taps){gl.bindFramebuffer(gl.FRAMEBUFFER,fb);gl.viewport(0,0,Zs,Zs);gl.clearDepth(1);gl.clear(gl.DEPTH_BUFFER_BIT);set(shad,{...o,VP:o.LP});gl.drawElements(gl.TRIANGLES,I.length,gl.UNSIGNED_INT,0);gl.bindFramebuffer(gl.FRAMEBUFFER,null)}
+    gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,zt);
+    if(cv.width!==o.w||cv.height!==o.h){cv.width=o.w;cv.height=o.h}gl.viewport(0,0,o.w,o.h);gl.clear(gl.DEPTH_BUFFER_BIT);
+    gl.bindVertexArray(vb);gl.depthMask(false);gl.disable(gl.DEPTH_TEST);set(back,o);gl.drawArrays(gl.TRIANGLES,0,3);gl.enable(gl.DEPTH_TEST);gl.depthMask(true);
+    gl.bindVertexArray(va);set(main,o);gl.drawElements(gl.TRIANGLES,I.length,gl.UNSIGNED_INT,0);
+    if(o.dots){gl.bindVertexArray(vb);gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false);set(dots,o);gl.drawArrays(gl.POINTS,0,o.dots);gl.depthMask(true);gl.disable(gl.BLEND)}}}
+})();
+
+const mul=(a,b)=>{const o=new Float32Array(16);for(let c=0;c<4;c++)for(let r=0;r<4;r++)o[c*4+r]=a[r]*b[c*4]+a[4+r]*b[c*4+1]+a[8+r]*b[c*4+2]+a[12+r]*b[c*4+3];return o};
+const pose=(yaw,pitch,roll,s,p)=>{const[cy,sy,cx,sx,cz,sz]=[Math.cos(yaw),Math.sin(yaw),Math.cos(pitch),Math.sin(pitch),Math.cos(roll),Math.sin(roll)];
+  const Y=[cy,0,-sy,0,0,1,0,0,sy,0,cy,0,0,0,0,1],X=[1,0,0,0,0,cx,sx,0,0,-sx,cx,0,0,0,0,1],Z=[cz,sz,0,0,-sz,cz,0,0,0,0,1,0,0,0,0,1],r=mul(Z,mul(X,Y));for(let i=0;i<12;i++)r[i]*=s;r[12]=p[0];r[13]=p[1];r[14]=p[2];return r};
+/* each scene: size in angstroms, how fast it forms, and how it is held */
+const SC={
+  0:{r:27,f:p=>1,y:(p,t)=>.5+Math.sin(t*.16)*.5+p*.9,x:()=>.16,z:()=>-.2},
+  2:{r:32,f:p=>sm(-.25,.3,p),y:(p,t)=>-.4+Math.sin(t*.14)*.28+p*.8,x:()=>.12,z:()=>.06},
+  3:{r:27,sp:.12,hide:1,f:p=>.04+.96*cl((p+.12)/.86),y:(p,t)=>.2+Math.sin(t*.14)*.22+p*1.3,x:p=>.95-p*.35,z:()=>-.15},
+  4:{r:36,f:p=>sm(-.25,.28,p),y:(p,t)=>.3+Math.sin(t*.12)*.2+p*.5,x:p=>.1+1.25*sm(.3,.95,p),z:()=>0},
+  5:{r:56,f:p=>sm(-.25,.4,p),y:(p,t)=>t*.13+p*1.4,x:()=>.12,z:()=>-.62},
+  6:{r:42,f:p=>sm(-.25,.28,p),y:(p,t)=>t*.2+p,x:p=>.42+p*.35,z:()=>.1},
+  7:{r:37,f:p=>sm(-.25,.24,p),y:(p,t)=>.6+Math.sin(t*.13)*.22+p*.7,x:()=>.2,z:()=>.05}
+};
+const scenes=$$('.scene'),map=$('#steps'),nums=$('#beads');
+let T0=0,last=0,raf=0,play=!still,q=0,slow=0,mx=0,birth=still?1:0,settle=0,warmed=false,hover=0,lay=null,lastS=-1;
+const prog=scenes.map(()=>null),fd=new Float32Array(40),fdT=new Float32Array(40),stat=window.__stat={};
+const coarse=matchMedia('(pointer:coarse)').matches,QL=[[2,14],[1.5,12],[1.15,10],[.9,6],[.7,0]];if(coarse)q=1;
+const probe=document.createElement('i');probe.style.cssText='position:absolute;width:0;height:0;visibility:hidden';document.body.append(probe);
+const rgb=(el,v)=>{probe.style.background=getComputedStyle(el).getPropertyValue(v)||'#fff';el.append(probe);const x=getComputedStyle(probe).backgroundColor.match(/[\d.]+/g);return x?x.slice(0,3).map(n=>(n/255)**2.2):[1,1,1]};
+let fogs=null,glow=null,dark=0;const readFog=()=>{fogs=[...scenes,map].map(e=>rgb(e,'--g'));glow=rgb(document.body,'--glow');dark=fogs[0][0]+fogs[0][1]+fogs[0][2]<.8?1:0};
+
+/* the forty steps: a thread through five columns, wound into a helix where the work is done */
+function layout(){
+  const W=map.clientWidth,H=map.clientHeight,vw=innerWidth,wide=vw>1020,nar=vw<=720,side=wide?$('.side').getBoundingClientRect().right+34:nar?(W<350?10:14):24,x0=side,x1=W-(wide?Math.max(20,(W-1500)/2):nar?(W<350?4:6):14);
+  const cw=(x1-x0)/5,r=W<350?7:nar?9:wide?15:12,top=nar?142:wide?164:150,bot=nar?58:wide?74:70,rh=(H-top-bot)/7;
+  lay={W,H,r,cw,top,rh,nar,wide,x:c=>x0+cw*c+r+(nar?5:9),y:i=>top+rh*i};
+  nums.style.setProperty('--w',(cw-r*2-(nar?6:17))+'px');
+  [...nums.children].forEach((b,k)=>{const c=Math.floor(k/8),i=c%2?7-k%8:k%8;b.style.transform=`translate(${(lay.x(c)+r+(nar?2:7)).toFixed(1)}px,${lay.y(i).toFixed(1)}px) translateY(-50%)`});
+  $$('#heads span').forEach((h,c)=>{h.style.transform=`translate(${(lay.x(c)-r-1).toFixed(1)}px,${top-(nar?66:86)}px)`});
+  weave()}
+function weave(){
+  if(!eng||!lay)return;const S=shape(),{r,cw,rh,H,W}=lay,seg=[];
+  const nx=(c)=>lay.x(c),arc=(c,t)=>{/* turn between columns */const dn=c%2===0,y=lay.y(dn?7:0),a=Math.PI*t,h=Math.min(rh*.5,cw*.26,42)*(dn?1:-1);return[nx(c)+cw*(.5-.5*Math.cos(a)),y+h*Math.sin(a)]};
+  const at=s=>{/* s in steps */const c=cl(Math.floor((s+.5)/8),0,4),k=s-c*8;const col=t=>[nx(c),lay.y(c%2?7-t:t)];
+    if(k<0)return c===0?[nx(0),lay.y(k)]:arc(c-1,1+k);if(k>7)return c===4?col(k):arc(c,k-7);return col(k)};
+  const st=s=>{const k=((s%8)+8)%8;return k<=7?1:0};
+  const pos=s=>{/* the turn takes the whole gap between steps 8 and 9 */const c=Math.floor(s/8),k=s-c*8;if(s<0)return[nx(0),lay.y(s)];if(k<=7||c>=4)return[nx(Math.min(c,4)),lay.y(c%2?7-k:k)];return arc(c,k-7)};
+  const s0=-.42,s1=39.42;
+  for(let i=0;i<M;i++){const u=i/(M-1),s=mix(s0,s1,u),p=pos(s),a=pos(Math.max(s0,s-.02)),b=pos(Math.min(s1,s+.02)),T=V3.n([b[0]-a[0],b[1]-a[1],0]),B=[T[1],-T[0],0];
+    const k=cl(Math.round(s),0,39),z=s-k,nb=cl(k+(z>0?1:-1),0,39),same=Math.floor(nb/8)===Math.floor(k/8);let f=mix(fd[k],same?fd[nb]:0,sm(.3,.7,Math.abs(z)));const kk=((s%8)+8)%8,turn=s>0&&s<39&&kk>7;if(turn)f=0;else if(!same)f=fd[k]*(1-sm(.12,.42,Math.abs(z))*(k%39?1:0));
+    const col=turn?Math.min(fd[k],fd[nb])*.62:mix(0,1,f),ph=s*Math.PI*4,rr=r*f,rho=[B[0]*Math.cos(ph),B[1]*Math.cos(ph),Math.sin(ph)];
+    const node=Math.exp(-((z*rh/ (lay.nar?5:6.5))**2)),thin=lay.nar?1.9:2.5,rad=thin+(1-f)*node*(lay.nar?2.4:3.6),e=Math.min(1,Math.min(i,M-1-i)/14);
+    const sw=(1-f)*(lay.nar?1.6:3)*Math.sin(s*1.9);
+    S.put([p[0]+rho[0]*rr+B[0]*sw-W/2,-(p[1]+rho[1]*rr+B[1]*sw-H/2),rho[2]*rr],[rho[0],-rho[1],rho[2]],mix(rad,r*.60,f)*e,mix(rad,lay.nar?1.6:2.3,f)*e,0,col,0,rr/100)}
+  eng.up(1,S.A)}
+function frame(now){
+  raf=0;const vh=eng.cv.clientHeight,vw=eng.cv.clientWidth,ms=last?now-last:16;last=now;const dt=Math.min(.05,ms/1000);if(play)T0+=dt;
+  let best=-1,area=0;const rc=scenes.map((s,i)=>{const r=s.getBoundingClientRect(),v=Math.min(vh,r.bottom)-Math.max(0,r.top);if(v>area){area=v;best=i}return r}),mr=map.getBoundingClientRect(),mv=Math.min(vh,mr.bottom)-Math.max(0,mr.top),onMap=mv>0;
+  document.body.classList.toggle('live',area>0||onMap);if(area<=0&&!onMap){last=0;return}
+  if(onMap&&(mv>=area||rc[0].bottom>0)||best===0)best=-2;
+  const wide=vw>1020,nar=vw<=720,ease=play?1-Math.exp(-dt*4.2):1,fov=.42,E=vh/2/Math.tan(fov/2);let moving=0;
+  /* wind finished steps */
+  let ch=0;for(let k=0;k<40;k++){const w=get('t'+(k+1))?1:0,d=w-fd[k];if(d){fd[k]=play&&Math.abs(d)>.003?fd[k]+d*(1-Math.exp(-dt*3.2)):w;ch=1}}if(ch){if(lay&&onMap)weave();moving=1}else if(!eng||!lay)layout();
+  const i=best===-2?0:best,s=scenes[i],r=rc[i],id=+s.dataset.s,c=SC[id];
+  const raw=(vh*.0-r.top)/Math.max(1,r.height-vh),want=cl(raw,-.45,1.35);if(prog[i]===null||lastS!==i&&Math.abs(want-prog[i])>.6)prog[i]=want;lastS=i;prog[i]+=(want-prog[i])*ease;if(Math.abs(want-prog[i])>.0005)moving=1;const p=prog[i];
+  /* where the shape sits: beside the words, or above them on small screens */
+  const rad=wide?Math.min(vh*.40,vw*.235):Math.min(vh*(nar?.225:.27),vw*.40),stick=Math.max(0,r.top)-Math.max(0,vh-r.bottom),cx=wide?vw*.70-vw/2:0,cy0=wide?vh*.02:vh*(nar?.235:.2)-(nar?6:0);
+  let cen=[cx,cy0-stick*.55,0],size=rad/c.r;if(id===5)size=rad*1.5/c.r;
+  const tm=T0;if(best===-2&&birth<1){birth=play?Math.min(1,birth+dt/5.2):1;moving=1}
+  const fr=still||(!play&&best!==-2)?1:best===-2?(1-(1-birth)**1.7):c.f(p),X=pose(c.y(still?.5:p,tm),c.x(still?.6:p,tm),c.z(p,tm),size,cen);
+  const part=new Float32Array(32);
+  if(id===2){const k=still?1:sm(.12,.62,p);part.set([Math.sin(k*3)*4*(1-k),(1-k)*34,(1-k)*9,0],4)}
+  if(id===4)for(let k=0;k<6;k++){const z=((k/6+tm*.045)%1);part.set([0,mix(34,-34,z),0,0],4+k*4)}
+  if(id===7){const k=still?0:1-sm(.1,.62,p),D=[[-1,.75,.3],[1,.75,-.3],[-1,-.75,-.3],[1,-.75,.3]];D.forEach((d,j)=>part.set(d.map(v=>v*k*13).concat(0),4+j*4))}
+  let mk=0,XB=X,bg=fogs[i],pr=rad;
+  if(best===-2){const k=cl(1-mr.top/(vh*.92));mx=play?mx+(k-mx)*ease:k>.5?1:0;if(Math.abs(k-mx)<.0015)mx=k;else moving=1;mk=mx;
+    const g=sm(.05,.95,mx),mc=[mr.left+mr.width/2-vw/2,-(mr.top+mr.height/2-vh/2),0];XB=new Float32Array([1,0,0,0,0,1,0,0,0,0,1,0,mc[0],mc[1],0,1]);
+    bg=fogs[0].map((x,j)=>mix(x,fogs[scenes.length][j],g));cen=cen.map((v,j)=>mix(v,mc[j]+(j===0&&wide?vw*.14:0),g));pr=mix(rad,Math.max(lay.W*(wide?.36:.55),lay.H*.55),g);
+    nums.style.opacity=$('#heads').style.opacity=sm(.8,1,mx);nums.style.visibility=mx<.8?'hidden':''}
+  const eye=[0,0,E],n=E*.2,f=E*3,P=new Float32Array([E/(vw/2),0,0,0,0,E/(vh/2),0,0,0,0,(f+n)/(n-f),-1,0,0,2*f*n/(n-f),0]),VP=mul(P,new Float32Array([1,0,0,0,0,1,0,0,0,0,1,0,0,0,-E,1]));
+  /* the key light, up and to the left, sees the shape and the wall behind it */
+  const Lk=V3.n([-.42,.72,.62]),lx=V3.n(V3.x([0,1,0],Lk)),ly=V3.x(Lk,lx),lr=pr*1.75,LV=new Float32Array([lx[0],ly[0],Lk[0],0,lx[1],ly[1],Lk[1],0,lx[2],ly[2],Lk[2],0,-V3.d(lx,cen),-V3.d(ly,cen),-V3.d(Lk,cen),1]),LP=mul(new Float32Array([1/lr,0,0,0,0,1/lr,0,0,0,0,-1/(lr*2),0,0,0,0,1]),LV);
+  const[dm,taps]=QL[q],dpr=Math.min(devicePixelRatio||1,2)<dm?(devicePixelRatio||1)*(q===0&&devicePixelRatio<1.3?1.4:1):dm;
+  eng.draw({SA:mk>=1?1:id,SB:1,XA:mk>=1?XB:X,XB,mixk:mk>=1?0:mk,FA:mk>=1?[1,.5,1,0]:[fr,c.sp||.6,rad*.92,c.hide||0],FB:[1,1,1,0],CA:cen,CB:cen,T:tm,part,VP,LP,eye,bg,glow,Lk,dark,Rp:pr,flat_:mk,srad:.011*rad/pr*mix(1,.45,mk),hv:[vw/2,vh/2],wall:-pr*1.15,shk:taps?(mk>0?mix(.9,.55,mk):.9):0,taps,dpr,dots:(fr<1&&!still&&mk<.4)?(q>2?900:2600):0,w:Math.max(2,Math.round(vw*dpr)),h:Math.max(2,Math.round(vh*dpr))});
+  if(play&&warmed&&ms<1500){slow=ms>27?slow+(ms>120?6:1):Math.max(0,slow-.5);if(slow>24&&q<QL.length-1){q++;slow=0}else if(slow>60&&ms>70){slow=0;$('#motion').click()}}
+  stat.f=(stat.f||0)+1;stat.q=q;stat.ms=mix(stat.ms||ms,ms,.05);
+  if(play||settle-->0)go()}
+const go=()=>{if(!raf&&eng&&!document.hidden)raf=requestAnimationFrame(frame)};
+
+scenes.forEach(s=>{const g=e=>e&&getComputedStyle(e).getPropertyValue('--g').trim();const f=(e)=>{const i=e&&e.getAttribute('style')||'',m=i.match(/--g:\s*(var\(--\w+\))/);return m?m[1]:'var(--page)'};s.style.setProperty('--from',f(s.previousElementSibling));s.style.setProperty('--to',f(s.nextElementSibling))});map.parentElement.style.setProperty('--to','var(--page)');
+nums.innerHTML=Q.slice(1).map((s,i)=>`<button type="button" data-n="${i+1}"><b>${i+1}</b><span>${s[0]}</span></button>`).join('');
+$('#heads').innerHTML=PH.map(p=>`<span>${p.n}</span>`).join('');
+$$('#beads button').forEach(b=>{b.onclick=()=>show(+b.dataset.n,true)});
+if(eng){
+  readFog();for(let k=0;k<40;k++)fd[k]=get('t'+(k+1))?1:0;eng.need(0);layout();
+  addEventListener('scroll',go,{passive:true});new ResizeObserver(()=>{layout();settle=2;go()}).observe(map);addEventListener('resize',()=>{layout();settle=2;go()});document.addEventListener('visibilitychange',()=>{last=0;go()});document.fonts?.ready.then(()=>{layout();go()});
+  const re=()=>{readFog();settle=2;go()};matchMedia('(prefers-color-scheme:dark)').addEventListener('change',re);new MutationObserver(re).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+  eng.cv.addEventListener('webglcontextlost',e=>{e.preventDefault();document.body.classList.add('nogl')});
+  const mb=$('#motion'),lab=()=>{mb.innerHTML=`<svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="${play?'M5 3h4v14H5zM11 3h4v14h-4z':'M5 2.500 17 10 5 17.500z'}"/></svg><span>${play?'Pause motion':'Play motion'}</span>`};lab();mb.onclick=()=>{play=!play;last=0;settle=30;lab();go()};
+  const left=[2,3,4,5,6,7],warm=()=>{if(left.length){eng.need(left.shift());setTimeout(warm,120)}else warmed=true};setTimeout(warm,700);
+  go()
+}else document.body.classList.add('nogl');
+
+/* ---------- toy trainer ---------- */
+const G=[['d1',false],['d2',false],['d3',false]];
+function train(a,b,c){
+  let p=[.34,.33,.33],s=.2;const M=[],S=[];
+  for(let i=0;i<=60;i++){
+    const r=[s*(c?1:.6),b?0:.8,a?0:1],m=p[0]*r[0]+p[1]*r[1]+p[2]*r[2];M.push(m*100);S.push(s*100);
+    s+=.09*p[0]*(c?1:.6)*(1-s);
+    const e=p.map((x,k)=>x*Math.exp(.55*r[k])),t=e[0]+e[1]+e[2];p=e.map(x=>x/t)}
+  return{M,S,p}}
+function drawGame(){
+  const [a,b,c]=G.map(([k,d])=>!!get(k,d));G.forEach(([k,d])=>$('#'+k).checked=!!get(k,d));
+  const {M,S,p}=train(a,b,c),sm=matchMedia('(max-width:720px)').matches,x1=sm?190:444,lx=x1+(sm?11:14),X=i=>44+i/60*(x1-44),Y=v=>280-v*2.5,line=A=>A.map((v,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1)).join('');
+  let ym=Y(M[60]),ys=Y(S[60]);if(Math.abs(ym-ys)<40){const m=(ym+ys)/2,k=ym<=ys?-1:1;ym=m+k*20;ys=m-k*20}
+  const T='font-family="inherit" fill="currentColor"';
+  $('#chart').setAttribute('viewBox',sm?'0 0 322 316':'0 0 620 330');
+  $('#chart').innerHTML=[0,50,100].map(v=>`<path d="M44 ${Y(v)}H${x1}" stroke="currentColor" stroke-opacity=".18"/><text x="36" y="${Y(v)+5}" text-anchor="end" font-size="15" ${T}>${v}</text>`).join('')+`<text x="44" y="308" font-size="15" ${T}>Start</text><text x="${x1}" y="308" text-anchor="end" font-size="15" ${T}>${sm?'60 rounds':'After 60 rounds of practice'}</text><path d="${line(M)}" fill="none" stroke="#e8590c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="${line(S)}" fill="none" stroke="#2f6bf0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1 9"/><circle cx="${X(60)}" cy="${Y(M[60])}" r="6" fill="#e8590c"/><circle cx="${X(60)}" cy="${Y(S[60])}" r="6" fill="#2f6bf0"/><text x="${lx}" y="${ym}" font-size="${sm?15:17}" font-weight="700" ${T}>Marks it gets<tspan x="${lx}" dy="19" font-weight="450">${Math.round(M[60])} out of 100</tspan></text><text x="${lx}" y="${ys}" font-size="${sm?15:17}" font-weight="700" ${T}>Biology it can do<tspan x="${lx}" dy="19" font-weight="450">${Math.round(S[60])} out of 100</tspan></text>`;
+  const m=Math.round(M[60]),s=Math.round(S[60]),n=a+b+c;let t;
+  if(a&&b&&c)t=`Now the only way to earn marks is to do the biology. Marks and real skill rise together, to ${m} and ${s}.`;
+  else if(a&&b)t=`It has to do the work, but a fussy marker refuses good answers. Real skill reaches ${s} and marks stop at ${m}.`;
+  else if(!a)t=`It learned to open the answer file. Marks reach ${m} and its biology stays at ${s}.`;
+  else t=`It can't copy, so it repeats what it remembers from the paper. Marks reach ${m} and its biology stays at ${s}.`;
+  $('#gameV').textContent=t;
+  const K=[['Does the work','#1f62e6'],['Repeats the paper','#ff9a4d'],['Copies the answer','#c2410c']],pc=p.map(x=>Math.round(x*100));
+  $('#mix').innerHTML=K.map((k,i)=>`<i style="background:${k[1]};flex:0 0 ${(p[i]*100).toFixed(2)}%"></i>`).join('');
+  $('#mix').setAttribute('aria-label','What the model does by the end: '+K.map((k,i)=>`${k[0]} ${pc[i]}%`).join(', '));
+  $('#mixkey').innerHTML='<b style="flex-basis:100%">What it does by the end</b>'+K.map((k,i)=>`<span><i style="background:${k[1]}"></i>${k[0]} ${pc[i]}%</span>`).join('')}
+G.forEach(([k])=>$('#'+k).onchange=e=>{put(k,e.target.checked);drawGame()});
+
+/* ---------- numbers ---------- */
+const num=(id)=>{const v=parseFloat($('#'+id).value);return isFinite(v)&&v>=0?v:0};
+const money=v=>'$'+Math.round(v).toLocaleString('en-US');
+const F={'u-n':30,'u-p':500,'u-h':6,'u-c':10,'r-c':50000,'r-s':4000,'r-i':0,'s-d':'yc','s-r':1000000,'s-cap':10000000,'s-x':20,'s-p':10,'s-n':3};
+function unit(){
+  const n=num('u-n'),p=num('u-p'),h=num('u-h'),c=num('u-c'),inc=n*p,cost=n*h*c,left=inc-cost;
+  $('#u-out').innerHTML=`You bill <b>${money(inc)}</b> for <b>${Math.round(n*h).toLocaleString('en-US')} hours</b> of work. After paying for those hours, <b>${left<0?'you lose '+money(-left):money(left)+' is left'}</b>.`;
+  $('#u-out2').textContent=h>0?`That is ${money(p/h)} billed for each hour. Halving the hours per task is the same as doubling that figure, which is why you time every task.`:'Put in some hours. No good task takes zero.'}
+function run(){
+  const c=num('r-c'),b=num('r-s')-num('r-i'),o=$('#r-out');
+  if(b<=0){o.innerHTML='You earn at least what you spend. <b>Your money doesn\'t run out.</b>';return}
+  const m=c/b;if(m>240){o.innerHTML='That lasts <b>more than 20 years</b>. Check the numbers.';return}
+  const day=k=>{const d=new Date();d.setDate(d.getDate()+Math.round(k*30.44));return d.toLocaleDateString('en-GB',{month:'long',year:'numeric'})};
+  o.innerHTML=`Your money lasts <b>${m<10?m.toFixed(1):Math.round(m)} months</b>, until about <b>${day(m)}</b>. `+(m>6?`Start raising by <b>${day(m-6)}</b>.`:'<b>Start raising or cut spending now.</b>')}
+const DEAL={yc:['Y Combinator: 7%, plus $375,000 on later terms',7,375000],ef:['Entrepreneurs First: 8%, plus $125,000 on later terms',8,125000],an:['Antler India: about 11%',11,0],as:['Antler Singapore: 10%, plus $50,000 on later terms',10,50000],sr:['a16z speedrun: 10%',10,0],sp:['South Park Commons fellowship: 7%',7,0],no:['No programme',0,0]};
+$('#s-d').innerHTML=Object.entries(DEAL).map(([k,d])=>`<option value="${k}">${d[0]}</option>`).join('');
+function split(){
+  const d=DEAL[$('#s-d').value]||DEAL.no,cap=Math.max(1,num('s-cap')),later=d[2]/cap*100,oth=num('s-r')/cap*100,n=Math.min(8,Math.max(1,Math.round(num('s-n'))||1)),x=Math.min(60,num('s-x')),p=Math.min(40,num('s-p')),k=1-(x+p)/100,pre=100-d[1]-later-oth;
+  if(pre<=0||k<=0){$('#s-out').innerHTML='<b>That gives away the whole company.</b> Raise less, or raise at a higher cap.';$('#s-bar').innerHTML='';$('#s-key').innerHTML='';return}
+  const f=pre*k,parts=[['Founders together',f,'#0b4bd0'],['First programme',(d[1]+later)*k,'#ff8a4c'],['Other early investors',oth*k,'#ff9a4d'],['The bigger round',x,'#4fb4e8'],['Set aside for staff',p,'#8b95c9']].filter(q=>q[1]>0.005);
+  $('#s-out').innerHTML=`After all that, the founders own <b>${f.toFixed(1)}%</b>. ${n>1?`Each of the ${n} owns <b>${(f/n).toFixed(1)}%</b>.`:''}`;
+  $('#s-bar').innerHTML=parts.map(q=>`<i style="background:${q[2]};flex:0 0 ${q[1].toFixed(3)}%"></i>`).join('');
+  $('#s-bar').setAttribute('aria-label',parts.map(q=>`${q[0]} ${q[1].toFixed(1)}%`).join(', '));
+  $('#s-key').innerHTML=parts.map(q=>`<li><i style="background:${q[2]}"></i>${q[0]}<b>${q[1].toFixed(1)}%</b></li>`).join('')}
+const calcs=()=>{unit();run();split()};
+const fill=()=>{for(const k in F){const e=$('#'+k);if(e!==document.activeElement)e.value=get(k,F[k])}};
+for(const k in F)$('#'+k).addEventListener('input',e=>{put(k,e.target.value);calcs()});
+
+/* ---------- buyers ---------- */
+const QZ=[['Do you think this is a good idea?',0,'Nobody wants to hurt you. You will hear yes and learn nothing.'],['How did you check the last model you trained?',1,'It asks about something that happened, so the answer is a fact.'],['Would you pay $5,000 for this?',0,'It asks them to guess the future. Ask what they paid for the last thing like it.'],['What did you try before, and why did you stop?',1,'You learn what already failed and what they were willing to spend.'],['Can I show you our demo first?',0,'After a demo, people talk about the demo. Show it at the end, if at all.'],['Who else had to agree before you bought that?',1,'You find the person with the money, which is half of step 8.']];
+const quizA={};
+function quiz(){$('#quiz').innerHTML=QZ.map((q,i)=>{const a=quizA[i],ok=a===q[1];return `<li><q>${q[0]}</q><div class="pick"><button type="button" data-q="${i}" data-a="1" aria-pressed="${a===1}">Ask it</button><button type="button" data-q="${i}" data-a="0" aria-pressed="${a===0}">Don't</button></div>${a===undefined?'':`<p class="why ${ok?'':'no'}" role="status"><b>${ok?'Yes.':'Think again.'}</b> ${q[2]}</p>`}</li>`}).join('')}
+$('#quiz').onclick=e=>{const b=e.target.closest('button');if(!b)return;quizA[b.dataset.q]=+b.dataset.a;quiz();$(`#quiz [data-q="${b.dataset.q}"][data-a="${b.dataset.a}"]`).focus()};
+function calls(){
+  const st=Array.from({length:10},(_,i)=>+get('c'+i,0)||0),w=['no call yet','talked','talked and named a price'];
+  if(!$('#callrow').children.length)st.forEach((_,i)=>{const b=document.createElement('button');b.type='button';b.textContent=i+1;b.onclick=()=>{put('c'+i,((+get('c'+i,0)||0)+1)%3);calls()};$('#callrow').append(b)});
+  st.forEach((s,i)=>{const b=$('#callrow').children[i];b.className=s?'s'+s:'';b.setAttribute('aria-label',`Call ${i+1}: ${w[s]}`)});
+  const n=st.filter(Boolean).length,p=st.filter(s=>s===2).length;
+  $('#callV').textContent=n===0?'No calls yet. Everything else on this page is a guess until this changes.':p>=2?`${n} ${n===1?'call':'calls'} and ${p} named prices. You have passed the gate at step 8. Go and build.`:n===10?`Ten calls and ${p===1?'one named price':'no named price'}. Don't build yet. Change the buyer or the offer and do five more.`:`${n} ${n===1?'call':'calls'} so far and ${p===1?'one named price':'no named price yet'}. ${10-n} to go.`}
+
+/* ---------- programmes ---------- */
+const OFF='Read on their own page',TR='From a deadline list. Confirm on their page first';
+const P=[
+{n:'AppWorks AW#34',r:['asia'],d:'2026-12-27T23:59+08:00',m:'Free. No shares taken, and no cash given',w:'Taipei, from March 2027',c:'About 50 founders, strongest for companies selling in Taiwan and South-East Asia. Four days is short, and your buyers are elsewhere.',s:OFF,u:'https://www.appworks.tw/accelerator',x:'Weak match with your buyers'},
+{n:'NSRCEL Launchpad',r:['in'],d:'2027-01-02T23:59+05:30',m:'Support from IIM Bangalore',w:'Bangalore',c:'I only saw this date on a list.',s:TR,u:'https://nsrcel.org/'},
+{n:'Entrepreneurs First Bangalore, winter',r:['in'],d:'2027-01-04T23:59+05:30',m:'₹3.6 lakh to join, then up to $250,000 (8% for the first $125,000)',w:'Starts February 2027, in person',c:'No idea or co-founder needed. It starts in the middle of your semester, so the summer group suits you better. One application at a time.',s:OFF,u:'https://apply.joinef.com/',full:1,x2:'Starts mid-semester'},
+{n:'South Park Commons',r:['in','us'],d:'2027-01-10T23:59-08:00',m:'From $100,000. Its fellowship pays $400,000 for 7%, plus $600,000 later',w:'Bangalore, San Francisco or New York, three days a week or more',c:'Made for people still working out what to build. They expect you full time within about three months. 10 January is the date for early 2027.',s:OFF,u:'https://www.southparkcommons.com/apply',full:1,k:2},
+{n:'Entrepreneurs First London',r:['eu'],d:'2027-01-10T23:59+00:00',m:'Up to about $250,000',w:'London from April 2027, then San Francisco',c:'You would need a UK visa. For someone in India the Bangalore programme is the direct route.',s:OFF,u:'https://apply.joinef.com/',full:1,x:'Bangalore is the route for you'},
+{n:'The Bridge',r:['eu','us'],d:'2027-01-10T23:59+00:00',m:'$250,000 for the best teams',w:'Eight weeks in San Francisco from April',c:'Their own FAQ tells people in Asia to use the Entrepreneurs First programmes there. The date comes from deadline lists.',s:TR,u:'https://www.join-thebridge.com/faq',full:1,us:1,x:'Aimed at founders in Europe'},
+{n:'Entrepreneurs First Bangalore, summer',r:['in'],d:'2027-01-11T23:59+05:30',m:'₹3.6 lakh to join, then up to $250,000 (8% for the first $125,000)',w:'Starts May 2027, in person. The last months are in San Francisco',c:'It begins when your semester ends, so one summer term plus one semester of leave could cover it. Each co-founder applies alone. They don\'t say whether students can join, so ask.',s:OFF,u:'https://apply.joinef.com/',full:1,k:3},
+{n:'Iterative SF Fellowship',r:['asia','us'],d:'2027-01-11T23:59-08:00',m:'$50,000, paid once you have a US visa',w:'Four weeks in San Francisco, March 2027',c:'Open worldwide, with a focus on South-East Asia. No idea needed. Answers by 1 February.',s:OFF,u:'https://www.iterative.vc/sf-fellowship',full:1,us:1},
+{n:'HKSTP Ideation',r:['asia'],d:'2027-01-14T23:59+08:00',m:'Up to HK$100,000 as a grant',w:'Hong Kong',c:'They take applications each January, May and September. You must open a Hong Kong company if chosen. The exact day comes from a list.',s:TR,u:'https://www.hkstp.org/en/programmes/ideation',x:'Needs a Hong Kong company'},
+{n:'Accelerate Cambridge',r:['eu'],d:'2027-01-15T23:59+00:00',m:'Coaching',w:'Cambridge, UK',c:'Built for teams near Cambridge.',s:TR,u:'https://www.jbs.cam.ac.uk/entrepreneurship/programmes/accelerate-cambridge/',x:'Needs a Cambridge base'},
+{n:'Entrepreneurs First Bangalore, AI infrastructure',r:['in'],d:'2027-01-20T23:59+05:30',m:'₹3.6 lakh to join, then up to $250,000 (8% for the first $125,000)',w:'Starts February 2027, in person',c:'For people building the tools under AI agents. Your topic fits well. The start date clashes with your semester.',s:OFF,u:'https://apply.joinef.com/',full:1,x2:'Starts mid-semester'},
+{n:'EIC Accelerator',r:['eu'],d:'2027-01-20T17:00+01:00',m:'A grant under €2.5M, plus investment',w:'European Union',c:'For small companies based in the EU or moving there, with technology that already works. Later dates listed for 2027: 17 March, 1 September and 4 November.',s:TR,u:'https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en',co:1,x:'Needs an EU company and a working product'},
+{n:'Founder Institute',r:['online','us','in'],d:'2027-01-26T23:59-08:00',m:'Support, no cash. Check the shares they ask for',w:'Online, with a Hyderabad group listed for spring 2027',c:'Works alongside college. Read the agreement closely, because in the past they have taken a small stake.',s:OFF,u:'https://fi.co/apply'},
+{n:'UnternehmerTUM and Start it @KBC',r:['eu'],d:'2027-02-08T23:59+01:00',m:'Coaching and office space',w:'Munich (24 January) and Belgium (8 February)',c:'Local programmes for people living there.',s:TR,u:'https://www.unternehmertum.de/en',x:'Needs a local base'},
+{n:'Techstars Founder Catalyst',r:['online','us'],d:'2027-02-12T23:59-08:00',m:'Free. No shares taken',w:'Online',c:'A light course before a real accelerator. Useful if you want structure.',s:TR,u:'https://www.techstars.com/'},
+{n:'Y Combinator, spring 2027',r:['us'],d:'2027-02-22T20:00-08:00',m:'$500,000: 7% for the first $125,000, the rest on later terms',w:'San Francisco, March to June 2027',c:'About 40% of the companies they fund are only an idea. Students can use Early Decision: get funded now and join a later group. You hear back by 12 March. The next dates are 26 April, 26 July and 8 November.',s:OFF,u:'https://www.ycombinator.com/apply',full:1,us:1,k:5,alt:'Open to you through Early Decision'},
+{n:'Techstars Healthtech pre-accelerator',r:['us','online'],d:'2027-02-26T23:59-08:00',m:'Support',w:'Details on their page',c:'Health focus, so only loosely your subject.',s:TR,u:'https://www.techstars.com/'},
+{n:'Microsoft Imagine Cup',r:['online'],d:'2027-02-28T23:59-08:00',m:'$250,000 for the winner. The student track has its own, smaller prize',w:'Online',c:'You need an Azure account and a product that uses it. You also need a registered company before you submit, even in the student track, and that track can\'t win the main prize.',s:OFF,u:'https://imaginecup.microsoft.com/',co:1},
+{n:'Lee Kuan Yew business plan competition',r:['asia'],d:'2027-03-31T23:59+08:00',m:'Prizes for student teams',w:'Singapore',c:'Early applications close on 31 January. Good practice for pitching.',s:TR,u:'https://www.smu.edu.sg/lky'},
+{n:'BIRAC BIG grant',r:['in'],o:'2027-01-01T00:00+05:30',m:'Up to ₹50 lakh. No shares taken',w:'India, up to 18 months',c:'Opens on 1 January and 1 July, usually for about 45 days. It backs early biotech ideas. Newer notices may accept only companies, so read the January one first.',s:OFF,u:'https://birac.nic.in/big.php',k:4,x2:'Check if they take people without a company'},
+{n:'Berkeley SkyDeck, batch 24',r:['us'],t:'Opens in January',m:'$200,000',w:'Berkeley, California',c:'Takes about 20 companies every six months. Its smaller Pad-13 programme accepts ideas.',s:OFF,u:'https://skydeck.berkeley.edu/',full:1,us:1},
+{n:'Z Fellows',r:['us','online'],t:'Any time',m:'$10,000 at a $1 billion cap, if you want it',w:'One week. Most people travel to San Francisco or New York',c:'Takes college students, people working alone and people with no company. The best first application for you.',s:OFF,u:'https://www.zfellows.com/',k:1},
+{n:'Lossfunk Residency',r:['in'],t:'Open now, batch 10',m:'Free. No shares taken',w:'Six weeks in Bangalore, part time allowed',c:'About 15 hours a week, with a few days a week in the house. AI and science are exactly their subjects. Good for a summer break.',s:OFF,u:'https://lossfunk.com/residency/'},
+{n:'TISC, IIT Jodhpur',r:['in'],t:'Any time',m:'Help with seed money and paperwork',w:'Your own campus',c:'Go and ask three things: seed support for students, the leave process, and who owns work done on campus.',s:OFF,u:'https://www.iitj.ac.in/tisc/en/tisc'},
+{n:'Emergent Ventures',r:['online','in'],t:'Any time',m:'A grant. No shares taken',w:'Anywhere. It has a group for India',c:'Backs unusual young people. They no longer accept applications written by AI, so write it yourself.',s:OFF,u:'https://www.mercatus.org/emergent-ventures'},
+{n:'Thiel Fellowship',r:['us','online'],t:'Any time',m:'$250,000 over two years. No shares taken',w:'Anywhere',c:'For people aged 22 or under who leave college. Your leave rule may not count as leaving.',s:OFF,u:'https://thielfellowship.org/',full:1,x:'You would have to leave college'},
+{n:'PearX',r:['us'],t:'Any time. The next group is July',m:'$500,000 to $2M for around 7%',w:'San Francisco, 12 weeks',c:'They backed Vals AI, which tests AI models, after meeting its founders as college students. A strong match once you have a customer.',s:OFF,u:'https://pear.vc/pearx/',full:1,us:1,x2:'Better after your first customer'},
+{n:'a16z speedrun',r:['us'],t:'Next group starts late July',m:'$500,000 for 10%, plus up to $500,000 later',w:'San Francisco',c:'The last window closed on 1 November 2026. They read applications as they arrive.',s:OFF,u:'https://speedrun.a16z.com/',full:1,us:1},
+{n:'EWOR',r:['eu','online'],t:'Any time',m:'Up to €300,000 for an idea, €500,000 once you are selling',w:'Based in Europe',c:'Takes people with only an idea, and also companies that already sell. Very selective.',s:OFF,u:'https://www.ewor.com/fellowship',full:1},
+{n:'Antler India',r:['in'],t:'Next date not announced',m:'About ₹4 crore for 11%',w:'Bangalore',c:'For full-time teams. They answer within about three weeks.',s:OFF,u:'https://www.antler.co/location/india',full:1},
+{n:'Antler Singapore',r:['asia'],t:'Next date not announced',m:'$100,000 for 10%, plus $50,000 on later terms',w:'Singapore, six weeks',c:'The last one began on 5 October 2026. They say not to apply if you are still exploring.',s:OFF,u:'https://asia.antler.co/singapore',full:1},
+{n:'Kaggle benchmark fund',r:['online'],t:'2026 to 2027',m:'A share of $5M, for public tests of AI',w:'Online, with Google DeepMind',c:'The subject fits you well. Their page didn\'t load properly for me, so check the rules.',s:TR,u:'https://www.kaggle.com/blog/5m-kaggle-benchmark-fund/'},
+{n:'Conviction Embed, Neo and HF0',r:['us'],t:'Varies',m:'$250,000, $750,000 and undisclosed',w:'San Francisco area',c:'All three are on the list you sent. I couldn\'t read their terms. HF0 prefers people who have founded before.',s:TR,u:'https://www.conviction.com/embed',full:1,us:1,x2:'Better after your first customer'},
+{n:'Peak XV Surge and Accel Atoms',r:['in','asia'],t:'Any time, or join a waiting list',m:'Surge starts at $500,000',w:'India and South-East Asia',c:'These are investors for companies that already show signs of selling.',s:OFF,u:'https://surge.peakxv.com/',full:1,co:1,x2:'Better after your first customer'},
+{n:'IndieBio and JLABS',r:['us'],t:'Varies',m:'Investment (IndieBio) or lab space (JLABS)',w:'US',c:'Strong names in biology, made for companies with a lab. Come back when you have lab data.',s:TR,u:'https://indiebio.co/',full:1,us:1,x:'Made for lab companies'},
+{n:'NVIDIA Inception',r:['online'],t:'Any time',m:'Free. Discounts and technical help',w:'Online',c:'Needs a registered company and a website. Apply the week you register.',s:OFF,u:'https://www.nvidia.com/en-us/startups/',co:1},
+{n:'Creative Destruction Lab',r:['eu','us'],t:'Closed. Usually open until July',m:'Free. No shares taken',w:'17 places, including Paris and Milan',c:'Very good mentors for science companies. The last window closed on 24 July 2026.',s:OFF,u:'https://creativedestructionlab.com/',z:1},
+{n:'Nucleate Activator',r:['online','us','in'],t:'Closed. Opens around October 2027',m:'Free. No shares taken',w:'Online and local groups, including India',c:'For biotech students. Join the India group now and meet your future advisors there.',s:OFF,u:'https://nucleate.org/',z:1},
+{n:'K-Startup Grand Challenge',r:['asia'],t:'2027 dates not posted',m:'Prizes up to $120,000 in an earlier year',w:'Korea, about three and a half months',c:'Their page still shows an old edition.',s:OFF,u:'https://www.k-startupgc.org/',full:1,z:1}];
+const RG=[['all','Everywhere'],['us','US'],['eu','Europe'],['in','India'],['asia','Rest of Asia'],['online','Online']];
+const ASK=[['leave','Could you stop college for a few months?',[['y','Yes'],['n','No'],['','Not sure']]],['us','Could you travel to the US this spring?',[['y','Yes'],['n','No'],['','Not sure']]],['co','Do you have a registered company?',[['y','Yes'],['n','Not yet']]]];
+const DAY=864e5,dayNo=t=>Math.floor((t+5.5*36e5)/DAY);
+const left=d=>Date.parse(d.slice(0,10))/DAY-dayNo(Date.now());
+const dstr=d=>new Date(d.slice(0,10)).toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
+const inD=n=>n===0?'Today':n===1?'Tomorrow':`In ${n} days`;
+function fit(p){
+  const a=k=>get('a.'+k,k==='co'?'n':'');
+  if(p.z||(p.d&&Date.parse(p.d)<Date.now()))return['','Closed for now'];
+  if(p.x)return['n',p.x];
+  if(p.full&&a('leave')==='n')return p.alt?['y',p.alt]:['n','Needs you full time'];
+  if(p.us&&a('us')==='n'&&!p.alt)return['n','Needs US travel'];
+  if(p.co&&a('co')!=='y')return['n','Needs a company first'];
+  if(p.x2)return['',p.x2];
+  if(p.alt&&a('leave')!=='y')return['y',p.alt];
+  const w=[];if(p.full&&!a('leave'))w.push('leave from college');if(p.us&&!a('us'))w.push('a US visa');
+  return w.length?['','Possible with '+w.join(' and ')]:p.s===TR?['','Looks open. Confirm first']:['y','Open to you']}
+const CH_='<svg class="chev" viewBox="0 0 20 20" aria-hidden="true"><path d="m4 7 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+function when(p){
+  if(p.d){const n=left(p.d),past=Date.parse(p.d)<Date.now();return past?{k:900,h:`Closed<small>${dstr(p.d)}</small>`}:{k:n,h:`<span class="${n<=14?'soon':''}">${inD(n)}</span><small>${dstr(p.d)}${p.n.startsWith('Y Comb')?', 8pm Pacific. In India, 9:30am on 23 Feb':''}</small>`}}
+  if(p.o){const n=left(p.o);return n>0?{k:n,h:`Opens in ${n} ${n===1?'day':'days'}<small>${dstr(p.o)}, open about 45 days</small>`}:n>-45?{k:0,h:`Open now<small>until about mid-February</small>`}:{k:800,h:'Next round 1 July'}}
+  return{k:p.z?950:500,h:p.t}}
+function programmes(){
+  const rg=get('rg','all'),open=new Set($$('#plist details[open]').map(d=>d.dataset.n));
+  $('#asks').innerHTML=ASK.map(([k,q,o])=>`<div role="group" aria-label="${q}"><p>${q}</p><div class="pick">${o.map(([v,t])=>`<button type="button" data-k="${k}" data-v="${v}" aria-pressed="${get('a.'+k,k==='co'?'n':'')===v}">${t}</button>`).join('')}</div></div>`).join('');
+  $('#regions').innerHTML=RG.map(([k,t])=>`<button type="button" data-r="${k}" aria-pressed="${rg===k}">${t}</button>`).join('')+`<button type="button" data-r="hide" aria-pressed="${!!get('hide')}">Hide what I can't do</button>`;
+  let L=P.map(p=>({p,w:when(p),f:fit(p)})).filter(q=>rg==='all'||q.p.r.includes(rg));const all=L.length;
+  const okN=L.filter(q=>q.f[0]!=='n'&&q.w.k<800).length;if(get('hide'))L=L.filter(q=>q.f[0]!=='n'&&q.w.k<800);
+  L.sort((a,b)=>a.w.k-b.w.k);
+  $('#pcount').textContent=`${okN} of ${all} ${all===1?'entry is':'entries are'} open to you or possible${rg==='all'?'':' in this group'}. Tap one for the details.`;
+  $('#plist').innerHTML=L.map(({p,w,f})=>`<li><details data-n="${esc(p.n)}"${open.has(p.n)?' open':''}><summary><span class="dt">${w.h}</span><span class="nm">${p.n}<small>${p.w}</small></span><span>${p.m}</span><span class="fit ${f[0]}">${f[1]}</span>${CH_}</summary><div class="more"><p>${p.c}</p><p class="small muted">${p.s}, 23 December 2026. <a href="${p.u}">Open their page</a></p></div></details></li>`).join('');
+  const N=P.filter(p=>p.k||/summer|Iterative|Lossfunk/.test(p.n)).map(p=>({p,w:when(p),f:fit(p)})).filter(q=>q.w.k<500&&q.f[0]!=='n').sort((a,b)=>a.w.k-b.w.k).slice(0,5);
+  $('#near').innerHTML=(N.length?N:[]).map(({p,w})=>`<li><b class="d">${w.h.replace(/<small>.*<\/small>/,'')}</b><span><b>${p.n}</b>, ${dstr(p.d||p.o)}. ${p.m}.</span></li>`).join('')+`<li><b class="d">Any time</b><span><b>Z Fellows</b>. One week, no need to leave college. Send this one first.</span></li>`}
+$('#asks').onclick=e=>{const b=e.target.closest('button');if(!b)return;put('a.'+b.dataset.k,b.dataset.v);programmes();$(`#asks [data-k="${b.dataset.k}"][data-v="${b.dataset.v}"]`).focus()};
+$('#regions').onclick=e=>{const b=e.target.closest('button');if(!b)return;const r=b.dataset.r;r==='hide'?put('hide',!get('hide')):put('rg',r);programmes();$(`#regions [data-r="${r}"]`).focus()};
+
+/* ---------- sentence checker ---------- */
+const BUZZ='revolution\\w*|disrupt\\w*|leverag\\w*|cutting[- ]edge|next[- ]gen\\w*|platforms?|ecosystems?|synerg\\w*|ai[- ]powered|ai[- ]native|ai[- ]driven|seamless\\w*|empower\\w*|unlock\\w*|paradigm\\w*|world[- ]class|state[- ]of[- ]the[- ]art|innovati\\w*|solutions?|holistic\\w*|robust\\w*|scalable|democrati\\w*|game[- ]chang\\w*|end[- ]to[- ]end|transform\\w*|supercharg\\w*|frontier|infrastructure|optimi[sz]\\w*';
+const INS='rl|reinforcement learning|environments?|reward hacking|graders?|omics|transcriptomics?|post[- ]training|agentic|llms?|evals?|verifiers?|benchmarks?';
+const WHO=/\b(labs?|teams?|compan(y|ies)|biotechs?|scientists?|researchers?|biologists?|pharma|firms?|founders?|hospitals?|models?)\b/i;
+const DEF='We make biology practice tasks for AI models, and we catch the ways a model can cheat before it trains on them.';
+function sentence(){
+  const s=$('#line').value.trim(),o=$('#lineV');if(!s){o.textContent='Type a sentence.';return}
+  const n=s.split(/\s+/).length,g=[...new Set((s.match(new RegExp('\\b('+BUZZ+')\\b','gi'))||[]).map(x=>x.toLowerCase()))],i=[...new Set((s.match(new RegExp('\\b('+INS+')\\b','gi'))||[]).map(x=>x.toLowerCase()))],T=[];
+  const mk=a=>a.map(x=>`<span class="flag">${esc(x)}</span>`).join(' ');
+  if(n>26)T.push(`It has ${n} words. Cut it to 25 or fewer.`);
+  if(g.length)T.push(`These words sound good and say nothing: ${mk(g)}`);
+  if(i.length)T.push(`Only insiders know these: ${mk(i)}. Fine for an AI lab, too early for a first sentence.`);
+  if(!WHO.test(s))T.push('It doesn\'t say who it is for.');
+  o.innerHTML=T.length?T.join('<br>'):`<b>Good.</b> ${n} words, no empty ones. Now say it to someone and ask them to repeat it.`}
+$('#line').addEventListener('input',e=>{put('line',e.target.value);sentence()});
+
+const AN=[['What do you make?','One sentence, then one example. "A lab gives us 20 tasks. We found that [number] of them give full marks to a model that never opens the data." Use a real number from your own test.'],['Who have you spoken to?','Names or job titles, how many, and the most surprising thing they said. Today your honest answer is nobody. This is the answer to fix before 22 February.'],['How far along are you?','What exists today, with dates. "One task that a stranger can run" is worth more than "a platform in development".'],['Why you?','One thing each founder has built that a stranger can look at. Every number must have a source you can open in front of them.'],['Who are the rivals, and what do you know that they don\'t?','Name Tacit Labs, LatchBio and Osseus yourself. Then give the one thing you learned from testing markers. If you leave them out, the reader assumes you didn\'t look.'],['How will you make money?','"A fixed price to test a customer\'s marking, then new tasks sold by the set." Add the price someone named on a call.']];
+$('#answers').innerHTML=AN.map(([q,a])=>`<details class="faq"><summary>${q}${CH_}</summary><div class="b"><p style="margin:0">${a}</p></div></details>`).join('');
+
+/* ---------- slides ---------- */
+const SL=[
+['What we do','We make biology practice tasks for AI, and we catch the cheating before the model trains on it.','','Say what the company is in one sentence.','Ready to test on five strangers.','#ffd2a8'],
+['Problem','A model can get full marks on a biology task without doing any biology.','In interviews with 18 people who build, buy or use these tasks, cheating the marker was a top worry. (Epoch AI, January 2026)','Make the listener feel the pain of one real person.','A story from one of your calls.','#d3ccfb'],
+['Solution','Every task comes with its marker, the tricks we tried on it, and how each one was closed.','','Show the thing itself. A screenshot of a cheat being caught beats a diagram.','Your first real cheat record, steps 11 to 13.','#b5d6ff'],
+['Why now','On one open set of 159 biology problems, the best model listed scores about 58%.','Labs are paying to close gaps like this. Two suppliers in biology raised money in late 2026.','Explain why this couldn\'t have worked three years ago.','Your own test of current models.','#a9e0f5'],
+['Market','Labs pay about $200 to $2,000 for each task.','A customer who buys 500 tasks a year is worth $100,000 to $1 million.','Count real buyers and real orders. Skip giant market reports.','How many buyers there are, and how often they order.','#ffc79b'],
+['Rivals','Funded rivals make tasks. We start by testing whether the marks can be trusted.','Tacit Labs, LatchBio, Osseus, Leash Biosciences, Gamow Labs','Prove you know them, then say what you do differently.','Proof that buyers want this from an outsider.','#c6afff'],
+['How we earn','First, a fixed price to test a customer\'s marking. Then new tasks, sold by the set.','First price: [from your calls]','Show one order from start to finish.','A price someone has actually named.','#ffd2a8'],
+['Team','[Name] built [thing]. [Name] built [thing]. [Name] built [thing].','','Show that you three can do this particular job.','Links that a stranger can open.','#b5d6ff'],
+['Proof so far','[10] calls. [2] named a price. [30] tasks survived a week of attacks.','','This is the slide that decides it at your stage.','All three numbers.','#a9e0f5'],
+['Where it goes','A practice ground that AI can learn biology on, and later a model that predicts what an experiment will show.','','Show how big it could get, in one honest picture.','Nothing. Keep it to one slide.','#d3ccfb'],
+['What we need','We are raising [amount] to reach [one result] in 18 months.','','Tie the money to a result.','The amount, from steps 25 and 26.','#ffc79b']];
+let si=0;
+function slide(){const s=SL[si],br=t=>esc(t).replace(/\[([^\]]*)\]/g,'<span style="background:rgba(255,255,255,.65);border-radius:.18em;padding:0 .14em">$1</span>');
+  const g=$('#stage');g.style.background=s[5];g.innerHTML=`<p class="big">${br(s[1])}</p><p class="sub">${br(s[2])}</p>`;
+  $('#sinfo').innerHTML=`<h3 style="margin-top:0">Slide ${si+1} of ${SL.length}: ${s[0]}</h3><p><b>Its job.</b> ${s[3]}</p><p><b>Still missing.</b> ${s[4]}</p>`;
+  $('#sp').disabled=si===0;$('#sn').disabled=si===SL.length-1;$$('#dots button').forEach((b,i)=>b.setAttribute('aria-pressed',i===si))}
+$('#dots').innerHTML=SL.map(s=>`<button type="button">${s[0]}</button>`).join('');
+$$('#dots button').forEach((b,i)=>b.onclick=()=>{si=i;slide()});
+$('#sp').onclick=()=>{si=Math.max(0,si-1);slide()};$('#sn').onclick=()=>{si=Math.min(SL.length-1,si+1);slide()};
+const HQ=[['YC already funded Osseus. Why would we fund you?','"They sell tasks. We begin by testing whether tasks can be trusted, including theirs. [Name] at [company] told us that is where they lose time." Without that last sentence you have no answer yet.'],['Why won\'t the labs do it themselves?','"Some do, and they still buy, because people who write a marker are bad at seeing its holes. An outsider who only breaks things finds more." Back it with a number from your own tests.'],['What happens when models stop cheating?','"Then buyers care about harder tasks, and we will have built the most tested set in one area." It is a fair worry, so say so.'],['You are students. Can you do this full time?','Give the real plan: leave approved from [month], for [length]. A vague answer here loses more offers than a weak product does.'],['What did you learn last week?','They want to see how fast you move. Always have a fresh answer from a call or a test.'],['Is this safe?','"We don\'t make tasks about harmful germs or toxins. The rule is on our site, and we turn that work down."']];
+$('#hard').innerHTML=HQ.map(([q,a])=>`<details class="faq"><summary>${q}${CH_}</summary><div class="b"><p style="margin:0">${a}</p></div></details>`).join('');
+
+/* ---------- copy ---------- */
+$$('[data-copy]').forEach(b=>b.onclick=async()=>{const t=$('#'+b.dataset.copy),o=b.textContent;try{await navigator.clipboard.writeText(t.textContent);b.textContent='Copied'}catch{const r=document.createRange();r.selectNodeContents(t);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected. Press Ctrl or Cmd and C'}setTimeout(()=>b.textContent=o,2200)});
+
+/* ---------- section marker in the nav ---------- */
+const links=$$('nav.top a'),secs=links.map(a=>{const s=$(a.getAttribute('href')),p=s.previousElementSibling;return p&&p.matches('.scene')?p:s});let on=-1;
+function spy(){let k=0;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.35)k=i});if(k===on)return;on=k;links.forEach((a,i)=>i===k?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));const u=$('nav.top ul'),a=links[k];u.scrollLeft=a.offsetLeft-u.clientWidth/2+a.offsetWidth/2}
+addEventListener('scroll',spy,{passive:true});
+
+/* ---------- start ---------- */
+const saved=t=>$('#saved').textContent=t;
+function all(keepSel){fill();drawGame();calcs();calls();programmes();const l=$('#line');if(l!==document.activeElement)l.value=get('line',DEF);sentence();if(!keepSel)sel=cur();show(sel)}
+quiz();slide();all();spy();saved('Your ticks and answers are saved in this browser.');
+let sml=innerWidth<=720;addEventListener('resize',()=>{const c=innerWidth<=720;if(c!==sml){sml=c;drawGame()}});
+let day=dayNo(Date.now());document.addEventListener('visibilitychange',()=>{const n=dayNo(Date.now());if(!document.hidden&&n!==day){day=n;programmes()}});
+
+/* the same state on every device, when the viewer's account allows it */
+(async()=>{try{
+  const use=window.claude?.use;if(!use)return;
+  const [db,user]=await Promise.all([window.claude.use('db'),window.claude.use('user')]);if(!db||!user)return;
+  const id=await user.id();if(!id)return;
+  const ref=db.doc('data/users/'+id+'/roadmap');let ready=false,busy=false,dirty=false,tm;
+  const send=async()=>{if(!ready)return;if(busy){dirty=true;return}busy=true;dirty=false;try{await ref.set({v:JSON.parse(JSON.stringify(V))});saved('Your ticks and answers are saved to your Claude account.')}catch{saved('Your ticks and answers are saved in this browser. Saving to your account failed just now.')}busy=false;if(dirty)send()};
+  push=()=>{clearTimeout(tm);tm=setTimeout(send,900)};
+  ref.onSnapshot(s=>{const o=s.exists?s.data().v:null,ahead=Object.keys(V).some(k=>!o||!o[k]||o[k].t<V[k].t);if(merge(o)){store.write();all(true)}if(!s.metadata?.fromCache){const first=!ready;ready=true;if(first){saved('Your ticks and answers are saved to your Claude account.');if(ahead)push()}}},()=>{});
+}catch{}})();
+}
+</script>
+</body>
+</html>
